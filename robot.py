@@ -4,6 +4,7 @@ import json, math, datetime as dt, io, urllib.request
 import pandas as pd
 import yfinance as yf
 from alertas import semaforo, alertas
+from sentimiento import sentimiento
 from fundamentales import datos_empresa, nota
 
 CFG = json.load(open("config.json"))
@@ -115,6 +116,7 @@ def main():
     res["amplitud_sectores_sobre_media200_pct"] = r(100 * sum(sobre) / len(sobre)) if sobre else None
     for nombre, serie in CFG["fred"].items():
         res["macro"][nombre] = fred(serie)
+    res["sentimiento"] = sentimiento()
     try:
         res["semaforo"] = semaforo(res)
         res["alertas"] = alertas(res, CFG)
