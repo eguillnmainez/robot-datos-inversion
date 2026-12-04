@@ -1,21 +1,26 @@
-"""Sentimiento del mercado: índice Miedo y Codicia de CNN (0-100) y sus 7 componentes.
-Es informativo: no está probado como señal. Extremos (<25 miedo extremo, >75 codicia extrema)
-se citan en el semáforo como contexto contrario."""
-import json, urllib.request
+"""Termómetro de sentimiento propio (0-100, 0 = miedo extremo, 100 = codicia extrema), hecho con
+datos que el robot ya baja: VIX, % de sectores sobre su media de 200 sesiones, S&P 500 frente a su media
+de 200 y diferencial high yield. Es informativo: NO está probado como señal. (El índice de CNN bloquea robots.)"""
 
-def sentimiento():
-    url = "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
-    try:
-        d = json.load(urllib.request.urlopen(req, timeout=30))
-    except Exception as e:
-        return {"error": str(e)}
-    fg = d.get("fear_and_greed", {})
-    out = {"fuente": "CNN Fear & Greed", "valor": round(fg.get("score", 0), 1) if fg.get("score") is not None else None,
-           "etiqueta": fg.get("rating"), "fecha": fg.get("timestamp"),
-           "hace_1_semana": fg.get("previous_1_week"), "hace_1_mes": fg.get("previous_1_month"),
-           "hace_1_ano": fg.get("previous_1_year"), "componentes": {}}
-    for k, v in d.items():
-        if isinstance(v, dict) and k != "fear_and_greed" and "score" in v:
-            out["componentes"][k] = {"valor": round(v["score"], 1) if v.get("score") is not None else None, "etiqueta": v.get("rating")}
-    return out
+def sentimiento(res):
+    m = {x["nombre"]: x for x in res.get("mercado", [])}
+    partes = {}
+    vix = m.get("VIX", {}).get("valor")
+    if vix is not None:  # VIX 12 -> 100 (codicia), 35 -> 0 (miedo)
+        partes["volatilidad_vix"] = max(0, min(100, (35 - vix) / 23 * 100))
+    amp = res.get("amplitud_sectores_sobre_media200_pct")
+    if amp is not None:
+        partes["amplitud_sectores"] = amp
+    sp = m.get("S&P 500", {})
+    if sp.get("var_1m") is not None:  # -8 % en un mes -> 0, +8 % -> 100
+        partes["impulso_sp500_1m"] = max(0, min(100, (sp["var_1m"] + 8) / 16 * 100))
+    hy = res.get("macro", {}).get("Diferencial high yield EE. UU.", {})
+    if hy.get("valor") is not None:  # 2,5 puntos -> 100, 7 -> 0
+        partes["credito_high_yield"] = max(0, min(100, (7 - hy["valor"]) / 4.5 * 100))
+    if not partes:
+        return {"error": "sin datos"}
+    v = round(sum(partes.values()) / len(partes), 1)
+    etiqueta = ("miedo extremo" if v < 25 else "miedo" if v < 45 else "neutral" if v <= 55 else
+                "codicia" if v <= 75 else "codicia extrema")
+    return {"fuente": "termómetro propio del robot", "valor": v, "etiqueta": etiqueta,
+            "componentes": {k: round(x, 1) for k, x in partes.items()}}
