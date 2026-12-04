@@ -116,8 +116,8 @@ def main():
     res["amplitud_sectores_sobre_media200_pct"] = r(100 * sum(sobre) / len(sobre)) if sobre else None
     for nombre, serie in CFG["fred"].items():
         res["macro"][nombre] = fred(serie)
-    res["sentimiento"] = sentimiento()
     try:
+        res["sentimiento"] = sentimiento(res)
         res["semaforo"] = semaforo(res)
         res["alertas"] = alertas(res, CFG)
     except Exception as e:
