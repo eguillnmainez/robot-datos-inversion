@@ -13,7 +13,6 @@ USD = ["V", "MA", "MSFT", "AAPL", "GOOGL", "AMZN", "JNJ", "PG", "KO", "PEP", "CO
 BENCH = "IWDA.AS"  # iShares MSCI World en euros (desde 2009)
 INICIO = "2010-01-01"
 COSTE = 0.005      # 0,5 % por operación: 1 € de comisión en compras de ~200 €
-STOP = 0.12
 
 
 def bajar(ts):
@@ -40,7 +39,7 @@ def stats(serie, bench=None):
     return out
 
 
-def estrategia(px, n, usar_stop, filtro=True):
+def estrategia(px, n, stop=None, filtro=True):
     dias = px.index
     fin_mes = set(px.resample("ME").last().index.map(lambda d: px.index[px.index <= d][-1]))
     m200 = px.rolling(200, min_periods=150).mean()
@@ -48,9 +47,9 @@ def estrategia(px, n, usar_stop, filtro=True):
     curva = []
     for i, d in enumerate(dias):
         p = px.loc[d]
-        if usar_stop:
+        if stop:
             for t in list(pos):
-                if pd.notna(p[t]) and p[t] <= pos[t][1] * (1 - STOP):
+                if pd.notna(p[t]) and p[t] <= pos[t][1] * (1 - stop):
                     caja += pos[t][0] * p[t] * (1 - COSTE); n_ops += 1; del pos[t]
         if d in fin_mes and i >= 260:
             hace12, hace1 = px.iloc[i - 252], px.iloc[i - 21]
@@ -82,22 +81,40 @@ def main():
     bench = bajar([BENCH]).iloc[:, 0].reindex(px.index).ffill()
     rango = px.index >= INICIO
     res = {"periodo": f"{px.index[rango][0].date()} a {px.index[-1].date()}", "universo": len(px.columns),
-           "coste_por_operacion_pct": COSTE * 100, "stop_pct": STOP * 100,
+           "coste_por_operacion_pct": COSTE * 100, "stops_probados_pct": [12, 20, 30],
            "aviso": "Universo elegido hoy entre empresas que han ido bien: favorece a todo lo que lo usa. La prueba justa de las reglas es compararlas con comprar y mantener ese mismo grupo.",
            "resultados": {}}
     res["resultados"]["Índice mundial MSCI World (comprar y mantener)"] = stats(bench[rango])
     igual = px[rango].pct_change().mean(axis=1).fillna(0).add(1).cumprod()
     res["resultados"]["Mismo grupo de empresas, comprar y mantener a partes iguales"] = stats(igual, bench[rango])
     for n in (2, 4):
-        for stop in (True, False):
+        for stop in (0.12, 0.20, 0.30, None):
             c, ops = estrategia(px, n, stop)
             c = c[rango] / c[rango].iloc[0]
-            nombre = f"Reglas: {n} acciones con tendencia y momentum{' + stop -12 %' if stop else ' sin stop'}"
+            nombre = f"Reglas: {n} acciones con tendencia y momentum" + (f" + stop -{round(stop*100)} %" if stop else " sin stop")
             r = stats(c, bench[rango]); r["operaciones"] = ops
             res["resultados"][nombre] = r
-            if n == 2 and stop:
+            if n == 2 and stop == 0.12:
                 mezcla = 0.7 * bench[rango] / bench[rango].iloc[0] + 0.3 * c
-                res["resultados"]["Cartera tipo: 70 % índice + 30 % reglas (2 acciones + stop)"] = stats(mezcla, bench[rango])
+                res["resultados"]["Cartera tipo: 70 % índice + 30 % reglas (2 acciones + stop -12 %)"] = stats(mezcla, bench[rango])
+    # Suerte de elegir solo 2 empresas: 1000 parejas al azar del grupo, compradas en 2010 y mantenidas
+    import random
+    random.seed(1)
+    base = px[rango]
+    validos = [t for t in base.columns if pd.notna(base[t].iloc[0])]
+    anos = (base.index[-1] - base.index[0]).days / 365.25
+    b_cagr = (bench[rango].iloc[-1] / bench[rango].iloc[0]) ** (1 / anos) - 1
+    cagrs = []
+    for _ in range(1000):
+        a, b2 = random.sample(validos, 2)
+        fin = 0.5 * base[a].ffill().iloc[-1] / base[a].iloc[0] + 0.5 * base[b2].ffill().iloc[-1] / base[b2].iloc[0]
+        cagrs.append(fin ** (1 / anos) - 1)
+    cagrs.sort()
+    res["dos_empresas_al_azar_comprar_y_mantener"] = {
+        "parejas": 1000, "rentab_anual_mediana_pct": round(cagrs[500] * 100, 2),
+        "peor_10pct_pct": round(cagrs[100] * 100, 2), "mejor_10pct_pct": round(cagrs[900] * 100, 2),
+        "ganan_al_indice_pct": round(100 * sum(c > b_cagr for c in cagrs) / 1000, 1),
+        "nota": "Mismo sesgo del grupo elegido hoy: la realidad sería peor."}
     json.dump(res, open("backtest.json", "w"), ensure_ascii=False, indent=1)
     print(json.dumps(res, ensure_ascii=False, indent=1))
 
