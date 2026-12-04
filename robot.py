@@ -3,6 +3,7 @@ calcula indicadores y escribe ultimo.json. Lo ejecuta GitHub Actions cada día l
 import json, math, datetime as dt, io, urllib.request
 import pandas as pd
 import yfinance as yf
+from fundamentales import datos_empresa, nota
 
 CFG = json.load(open("config.json"))
 AHORA = dt.datetime.now(dt.timezone.utc)
@@ -87,7 +88,15 @@ def main():
         if moneda == "USD": conv = fx
         elif moneda == "DKK": conv = pd.Series(7.46, index=h.index)  # corona danesa ligada al euro
         m = metricas(h, conv, bench)
-        res["valores"][v["id"]] = {"nombre": v["nombre"], "isin": v["isin"], "grupo": v["grupo"], "moneda_original": moneda, **m}
+        fila = {"nombre": v["nombre"], "isin": v["isin"], "grupo": v["grupo"], "moneda_original": moneda, **m}
+        if v["grupo"] != "fondos":
+            try:
+                f = datos_empresa(v["yahoo"])
+                fila["puntuacion"], fila["puntuacion_bloques"] = nota(f, m)
+                fila["empresa"] = f
+            except Exception as e:
+                fila["puntuacion_error"] = str(e)
+        res["valores"][v["id"]] = fila
     for x in CFG["mercado"]:
         h = historial(x["yahoo"], "2y")
         if h is None: continue
