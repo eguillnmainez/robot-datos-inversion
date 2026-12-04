@@ -99,6 +99,30 @@ def prueba_nota_tendencia(px, bench):
                       "ganan_al_indice_pct": round(100 * sum(x > 0 for x in v) / len(v), 1)}
     return out
 
+def prueba_vix(bench):
+    """Miedo del mercado: cada fin de mes, nivel del VIX y lo que hizo el índice mundial (en €)
+    los 6 y 12 meses siguientes. ¿Comprar con miedo (VIX alto) fue mejor?"""
+    vix = bajar(["^VIX"]).iloc[:, 0].dropna()
+    b = bench.dropna()
+    fines = [b.index[b.index <= d][-1] for d in b.resample("ME").last().index]
+    tramos = {"VIX < 15 (calma)": [], "VIX 15-20": [], "VIX 20-30 (nervios)": [], "VIX > 30 (pánico)": []}
+    for d in fines:
+        if d < pd.Timestamp(INICIO): continue
+        v = vix[vix.index <= d]
+        if not len(v): continue
+        v = v.iloc[-1]; i = b.index.get_loc(d)
+        if i + 252 >= len(b): continue
+        r6 = (b.iloc[i + 126] / b.iloc[i] - 1) * 100; r12 = (b.iloc[i + 252] / b.iloc[i] - 1) * 100
+        k = "VIX < 15 (calma)" if v < 15 else "VIX 15-20" if v < 20 else "VIX 20-30 (nervios)" if v <= 30 else "VIX > 30 (pánico)"
+        tramos[k].append((r6, r12))
+    out = {}
+    for k, xs in tramos.items():
+        if xs:
+            out[k] = {"meses": len(xs), "indice_6m_medio_pct": round(sum(x[0] for x in xs) / len(xs), 2),
+                      "indice_12m_medio_pct": round(sum(x[1] for x in xs) / len(xs), 2),
+                      "12m_positivo_pct": round(100 * sum(x[1] > 0 for x in xs) / len(xs), 1)}
+    return out
+
 def main():
     fx = bajar(["EURUSD=X"]).iloc[:, 0]
     e = bajar(EUR); u = bajar(USD); k = bajar(DKK) / 7.46
@@ -128,6 +152,7 @@ def main():
                 mezcla = 0.7 * bench[rango] / bench[rango].iloc[0] + 0.3 * c
                 res["resultados"]["Cartera tipo actual: 70 % índice + 30 % reglas (4 acciones + stop -25 %)"] = stats(mezcla, bench[rango])
     res["nota_tendencia"] = prueba_nota_tendencia(px[px.index >= "2009-01-01"], bench)
+    res["miedo_vix"] = prueba_vix(bench)
     # Suerte de elegir solo 2 empresas: 1000 parejas al azar del grupo, compradas en 2010 y mantenidas
     import random
     random.seed(1)
