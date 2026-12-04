@@ -1,4 +1,4 @@
-"""Robot de datos de QUIQUE: baja precios gratis (Yahoo Finance y FRED),
+"""Robot de datos de mercado: baja precios gratis (Yahoo Finance y FRED),
 calcula indicadores y escribe ultimo.json. Lo ejecuta GitHub Actions cada día laborable."""
 import json, math, datetime as dt, io, urllib.request
 import pandas as pd
@@ -64,7 +64,9 @@ def fred(serie):
         df = pd.read_csv(io.BytesIO(urllib.request.urlopen(url, timeout=30).read()))
         df = df[pd.to_numeric(df.iloc[:, 1], errors="coerce").notna()]
         v = df.iloc[:, 1].astype(float)
-        hace3m = v.iloc[-64] if len(v) > 64 else None
+        fechas = pd.to_datetime(df.iloc[:, 0])
+        antes = v[fechas <= fechas.iloc[-1] - pd.Timedelta(days=91)]
+        hace3m = antes.iloc[-1] if len(antes) else None
         return {"valor": r(v.iloc[-1], 3), "fecha": df.iloc[-1, 0], "hace_3m": r(hace3m, 3)}
     except Exception as e:
         return {"error": str(e)}
