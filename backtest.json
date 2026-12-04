@@ -2,20 +2,24 @@
  "periodo": "2010-01-04 a 2026-12-04",
  "universo": 49,
  "coste_por_operacion_pct": 0.5,
- "stop_pct": 12.0,
+ "stops_probados_pct": [
+  12,
+  20,
+  30
+ ],
  "aviso": "Universo elegido hoy entre empresas que han ido bien: favorece a todo lo que lo usa. La prueba justa de las reglas es compararlas con comprar y mantener ese mismo grupo.",
  "resultados": {
   "Índice mundial MSCI World (comprar y mantener)": {
-   "rentab_anual_pct": 12.34,
+   "rentab_anual_pct": 12.33,
    "caida_maxima_pct": -33.6,
    "volatilidad_pct": 15.1,
-   "1000_eur_se_convierten_en": 7157
+   "1000_eur_se_convierten_en": 7147
   },
   "Mismo grupo de empresas, comprar y mantener a partes iguales": {
    "rentab_anual_pct": 18.63,
    "caida_maxima_pct": -29.9,
    "volatilidad_pct": 15.2,
-   "1000_eur_se_convierten_en": 17987,
+   "1000_eur_se_convierten_en": 17990,
    "meses_ganando_al_indice_en_12m_pct": 87.0
   },
   "Reglas: 2 acciones con tendencia y momentum + stop -12 %": {
@@ -26,12 +30,28 @@
    "meses_ganando_al_indice_en_12m_pct": 45.3,
    "operaciones": 338
   },
-  "Cartera tipo: 70 % índice + 30 % reglas (2 acciones + stop)": {
-   "rentab_anual_pct": 11.48,
+  "Cartera tipo: 70 % índice + 30 % reglas (2 acciones + stop -12 %)": {
+   "rentab_anual_pct": 11.47,
    "caida_maxima_pct": -31.8,
    "volatilidad_pct": 15.1,
-   "1000_eur_se_convierten_en": 6281,
+   "1000_eur_se_convierten_en": 6274,
    "meses_ganando_al_indice_en_12m_pct": 45.3
+  },
+  "Reglas: 2 acciones con tendencia y momentum + stop -20 %": {
+   "rentab_anual_pct": 11.6,
+   "caida_maxima_pct": -36.1,
+   "volatilidad_pct": 24.4,
+   "1000_eur_se_convierten_en": 6401,
+   "meses_ganando_al_indice_en_12m_pct": 48.4,
+   "operaciones": 318
+  },
+  "Reglas: 2 acciones con tendencia y momentum + stop -30 %": {
+   "rentab_anual_pct": 12.34,
+   "caida_maxima_pct": -31.0,
+   "volatilidad_pct": 24.8,
+   "1000_eur_se_convierten_en": 7162,
+   "meses_ganando_al_indice_en_12m_pct": 48.4,
+   "operaciones": 318
   },
   "Reglas: 2 acciones con tendencia y momentum sin stop": {
    "rentab_anual_pct": 12.62,
@@ -49,6 +69,22 @@
    "meses_ganando_al_indice_en_12m_pct": 52.1,
    "operaciones": 556
   },
+  "Reglas: 4 acciones con tendencia y momentum + stop -20 %": {
+   "rentab_anual_pct": 13.17,
+   "caida_maxima_pct": -31.4,
+   "volatilidad_pct": 21.6,
+   "1000_eur_se_convierten_en": 8112,
+   "meses_ganando_al_indice_en_12m_pct": 55.2,
+   "operaciones": 528
+  },
+  "Reglas: 4 acciones con tendencia y momentum + stop -30 %": {
+   "rentab_anual_pct": 14.21,
+   "caida_maxima_pct": -29.9,
+   "volatilidad_pct": 22.2,
+   "1000_eur_se_convierten_en": 9468,
+   "meses_ganando_al_indice_en_12m_pct": 55.7,
+   "operaciones": 524
+  },
   "Reglas: 4 acciones con tendencia y momentum sin stop": {
    "rentab_anual_pct": 14.21,
    "caida_maxima_pct": -29.9,
@@ -57,5 +93,13 @@
    "meses_ganando_al_indice_en_12m_pct": 55.7,
    "operaciones": 524
   }
+ },
+ "dos_empresas_al_azar_comprar_y_mantener": {
+  "parejas": 1000,
+  "rentab_anual_mediana_pct": 16.98,
+  "peor_10pct_pct": 11.77,
+  "mejor_10pct_pct": 24.11,
+  "ganan_al_indice_pct": 85.2,
+  "nota": "Mismo sesgo del grupo elegido hoy: la realidad sería peor."
  }
 }
