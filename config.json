@@ -1,0 +1,42 @@
+{
+  "_nota": "Valores que sigue el robot. 'yahoo' es el código de Yahoo Finance. Añadir o quitar líneas es lo único que hay que tocar.",
+  "benchmark": "VWCE.DE",
+  "valores": [
+    {"id": "itx",  "nombre": "Inditex",              "yahoo": "ITX.MC",   "isin": "ES0148396007", "grupo": "cartera"},
+    {"id": "v",    "nombre": "Visa",                 "yahoo": "V",        "isin": "US92826C8394", "grupo": "cartera"},
+    {"id": "ai",   "nombre": "Air Liquide",          "yahoo": "AI.PA",    "isin": "FR0000120073", "grupo": "vigilancia"},
+    {"id": "asml", "nombre": "ASML",                 "yahoo": "ASML.AS",  "isin": "NL0010273215", "grupo": "vigilancia"},
+    {"id": "ibe",  "nombre": "Iberdrola",            "yahoo": "IBE.MC",   "isin": "ES0144580Y14", "grupo": "vigilancia"},
+    {"id": "novo", "nombre": "Novo Nordisk",         "yahoo": "NOVO-B.CO","isin": "DK0062498333", "grupo": "vigilancia"},
+    {"id": "vwce", "nombre": "FTSE All-World (Acc)", "yahoo": "VWCE.DE",  "isin": "IE00BK5BQT80", "grupo": "fondos"},
+    {"id": "emim", "nombre": "MSCI EM IMI",          "yahoo": "EMIM.AS",  "isin": "IE00BKM4GZ66", "grupo": "fondos"},
+    {"id": "eqqq", "nombre": "Nasdaq-100 (EQQQ)",    "yahoo": "EQQQ.DE",  "isin": "IE00BFZXGZ54", "grupo": "fondos"},
+    {"id": "iwda", "nombre": "MSCI World (referencia del fondo Fidelity)", "yahoo": "EUNL.DE", "isin": "IE00B4L5Y983", "grupo": "fondos"}
+  ],
+  "mercado": [
+    {"nombre": "Ibex 35", "yahoo": "^IBEX"},
+    {"nombre": "Euro Stoxx 50", "yahoo": "^STOXX50E"},
+    {"nombre": "DAX", "yahoo": "^GDAXI"},
+    {"nombre": "S&P 500", "yahoo": "^GSPC"},
+    {"nombre": "Nasdaq 100", "yahoo": "^NDX"},
+    {"nombre": "Nikkei 225", "yahoo": "^N225"},
+    {"nombre": "MSCI EM (ETF EEM)", "yahoo": "EEM"},
+    {"nombre": "VIX", "yahoo": "^VIX"},
+    {"nombre": "Bono 10a EE. UU. (%)", "yahoo": "^TNX"},
+    {"nombre": "EUR/USD", "yahoo": "EURUSD=X"},
+    {"nombre": "Brent", "yahoo": "BZ=F"},
+    {"nombre": "Oro", "yahoo": "GC=F"},
+    {"nombre": "Cobre", "yahoo": "HG=F"},
+    {"nombre": "Bitcoin", "yahoo": "BTC-USD"}
+  ],
+  "amplitud": ["XLK","XLF","XLV","XLY","XLP","XLE","XLI","XLB","XLU","XLRE","XLC","EXV1.DE","EXH1.DE","EXV3.DE","EXH4.DE"],
+  "fred": {
+    "Curva 10a-2a EE. UU.": "T10Y2Y",
+    "Diferencial high yield EE. UU.": "BAMLH0A0HYM2",
+    "Tipo Fed (efectivo)": "DFF",
+    "Paro EE. UU.": "UNRATE",
+    "Condiciones financieras (NFCI)": "NFCI",
+    "Bono 10a Alemania (mensual)": "IRLTLT01DEM156N",
+    "Bono 10a España (mensual)": "IRLTLT01ESM156N"
+  }
+}
