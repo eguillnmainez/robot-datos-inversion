@@ -23,6 +23,10 @@ def semaforo(res):
         if amp >= 60: puntos += 1
         elif amp < 40: puntos -= 1
         motivos.append(f"{amp} % de sectores sobre su media de 200 sesiones")
+    se = res.get("sentimiento") or {}
+    if se.get("valor") is not None:
+        txt = "miedo extremo (históricamente, buen momento para el largo plazo)" if se["valor"] < 25 else "codicia extrema (prudencia con compras nuevas)" if se["valor"] > 75 else se.get("etiqueta") or ""
+        motivos.append(f"Miedo y Codicia {se['valor']}: {txt}")
     color = "verde" if puntos >= 2 else ("rojo" if puntos <= -2 else "amarillo")
     return {"color": color, "puntos": puntos, "motivos": motivos}
 
