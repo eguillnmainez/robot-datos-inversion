@@ -3,6 +3,7 @@ calcula indicadores y escribe ultimo.json. Lo ejecuta GitHub Actions cada día l
 import json, math, datetime as dt, io, urllib.request
 import pandas as pd
 import yfinance as yf
+from alertas import semaforo, alertas
 from fundamentales import datos_empresa, nota
 
 CFG = json.load(open("config.json"))
@@ -114,6 +115,11 @@ def main():
     res["amplitud_sectores_sobre_media200_pct"] = r(100 * sum(sobre) / len(sobre)) if sobre else None
     for nombre, serie in CFG["fred"].items():
         res["macro"][nombre] = fred(serie)
+    try:
+        res["semaforo"] = semaforo(res)
+        res["alertas"] = alertas(res, CFG)
+    except Exception as e:
+        res["alertas_error"] = str(e)
     json.dump(res, open("ultimo.json", "w"), ensure_ascii=False, indent=1)
     print("ok", len(res["valores"]), "valores")
 
