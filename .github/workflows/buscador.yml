@@ -1,0 +1,24 @@
+name: buscador-candidatas
+on:
+  schedule:
+    - cron: "7 17 * * 0"   # domingos 18:07 hora de España
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install yfinance pandas
+      - run: python buscador.py
+      - run: |
+          git config user.name "robot-datos"
+          git config user.email "robot-datos@users.noreply.github.com"
+          git add ranking.json
+          git commit -m "ranking $(date -u +%F)" || echo "sin cambios"
+          git pull --rebase
+          git push
