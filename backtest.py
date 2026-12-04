@@ -72,6 +72,33 @@ def estrategia(px, n, stop=None, filtro=True):
     return pd.Series(curva, index=dias), n_ops
 
 
+def prueba_nota_tendencia(px, bench):
+    """Cada fin de mes, puntos de tendencia (0-20, como fundamentales.py) y lo que hizo cada acción
+    los 3 meses siguientes frente al índice. ¿Las notas altas ganan a las bajas?"""
+    m50, m200 = px.rolling(50).mean(), px.rolling(200, min_periods=150).mean()
+    fines = [px.index[px.index <= d][-1] for d in px.resample("ME").last().index]
+    grupos = {"alta (16-20)": [], "media (8-15)": [], "baja (0-7)": []}
+    for d in fines:
+        i = px.index.get_loc(d)
+        if i < 260 or i + 63 >= len(px) or d < pd.Timestamp(INICIO): continue
+        p, p12, p3 = px.iloc[i], px.iloc[i - 252], px.iloc[i + 63]
+        b12 = bench.iloc[i] / bench.iloc[i - 252]; b3 = bench.iloc[i + 63] / bench.iloc[i]
+        for t in px.columns:
+            if pd.isna(p[t]) or pd.isna(p12[t]) or pd.isna(p3[t]) or pd.isna(m200[t].iloc[i]): continue
+            pts = 8 if p[t] > m200[t].iloc[i] else 0
+            pts += 4 if m50[t].iloc[i] > m200[t].iloc[i] else 0
+            rel = (p[t] / p12[t]) / b12 * 100 - 100
+            pts += 8 if rel > 0 else 4 if rel > -10 else 0
+            exceso = (p3[t] / p[t] - b3) * 100
+            g = "alta (16-20)" if pts >= 16 else "media (8-15)" if pts >= 8 else "baja (0-7)"
+            grupos[g].append(exceso)
+    out = {}
+    for g, v in grupos.items():
+        if v:
+            out[g] = {"casos": len(v), "exceso_medio_3m_vs_indice_pct": round(sum(v) / len(v), 2),
+                      "ganan_al_indice_pct": round(100 * sum(x > 0 for x in v) / len(v), 1)}
+    return out
+
 def main():
     fx = bajar(["EURUSD=X"]).iloc[:, 0]
     e = bajar(EUR); u = bajar(USD); k = bajar(DKK) / 7.46
@@ -81,14 +108,14 @@ def main():
     bench = bajar([BENCH]).iloc[:, 0].reindex(px.index).ffill()
     rango = px.index >= INICIO
     res = {"periodo": f"{px.index[rango][0].date()} a {px.index[-1].date()}", "universo": len(px.columns),
-           "coste_por_operacion_pct": COSTE * 100, "stops_probados_pct": [12, 20, 30],
+           "coste_por_operacion_pct": COSTE * 100, "stops_probados_pct": [12, 20, 25, 30],
            "aviso": "Universo elegido hoy entre empresas que han ido bien: favorece a todo lo que lo usa. La prueba justa de las reglas es compararlas con comprar y mantener ese mismo grupo.",
            "resultados": {}}
     res["resultados"]["Índice mundial MSCI World (comprar y mantener)"] = stats(bench[rango])
     igual = px[rango].pct_change().mean(axis=1).fillna(0).add(1).cumprod()
     res["resultados"]["Mismo grupo de empresas, comprar y mantener a partes iguales"] = stats(igual, bench[rango])
     for n in (2, 4):
-        for stop in (0.12, 0.20, 0.30, None):
+        for stop in (0.12, 0.20, 0.25, 0.30, None):
             c, ops = estrategia(px, n, stop)
             c = c[rango] / c[rango].iloc[0]
             nombre = f"Reglas: {n} acciones con tendencia y momentum" + (f" + stop -{round(stop*100)} %" if stop else " sin stop")
@@ -97,6 +124,10 @@ def main():
             if n == 2 and stop == 0.12:
                 mezcla = 0.7 * bench[rango] / bench[rango].iloc[0] + 0.3 * c
                 res["resultados"]["Cartera tipo: 70 % índice + 30 % reglas (2 acciones + stop -12 %)"] = stats(mezcla, bench[rango])
+            if n == 4 and stop == 0.25:
+                mezcla = 0.7 * bench[rango] / bench[rango].iloc[0] + 0.3 * c
+                res["resultados"]["Cartera tipo actual: 70 % índice + 30 % reglas (4 acciones + stop -25 %)"] = stats(mezcla, bench[rango])
+    res["nota_tendencia"] = prueba_nota_tendencia(px[px.index >= "2009-01-01"], bench)
     # Suerte de elegir solo 2 empresas: 1000 parejas al azar del grupo, compradas en 2010 y mantenidas
     import random
     random.seed(1)
