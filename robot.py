@@ -95,6 +95,10 @@ def main():
             try:
                 f = datos_empresa(v["yahoo"])
                 fila["puntuacion"], fila["puntuacion_bloques"] = nota(f, m)
+                if v.get("dinero_13f") is not None:  # 13F trimestral revisado a mano (manda sobre Yahoo)
+                    bl = fila["puntuacion_bloques"]["dinero_inteligente"]
+                    fila["puntuacion"] = round(fila["puntuacion"] - bl["puntos"] + v["dinero_13f"])
+                    bl["puntos"] = v["dinero_13f"]; bl["motivo"] = v.get("dinero_13f_motivo", "13F revisado")
                 fila["empresa"] = f
             except Exception as e:
                 fila["puntuacion_error"] = str(e)
