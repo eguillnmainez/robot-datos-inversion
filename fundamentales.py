@@ -75,20 +75,20 @@ def nota(f, m):
         p += 10 if (mo or 0) > 0.25 else 6 if (mo or 0) > 0.15 else 3 if (mo or 0) > 0.08 else 0
         p += 4 if de is None else 8 if de < 50 else 5 if de < 100 else 2 if de < 200 else 0
         b["calidad"] = (p, f"ROE {roe and round(roe*100)} %, margen {mo and round(mo*100)} %, deuda/capital {de and round(de)}")
-    # Momentum 15 (se guarda con el nombre "tendencia" para no romper el panel)
+    # Momentum 10 (v2.1: en la prueba histórica separa poco entre grandes empresas; se guarda como "tendencia")
     mom = m.get("momentum_12_1")
     if m.get("media200") is None or mom is None:
-        b["tendencia"] = (7.5, "historia corta (vale la mitad)")
+        b["tendencia"] = (5, "historia corta (vale la mitad)")
     else:
-        p = 9 if mom > 10 else 6 if mom > 0 else 0
-        p += 6 if (m.get("sobre_media200_pct") or 0) > 0 else 0
+        p = 6 if mom > 10 else 4 if mom > 0 else 0
+        p += 4 if (m.get("sobre_media200_pct") or 0) > 0 else 0
         b["tendencia"] = (p, f"momentum 12-1 meses {mom} %; {m.get('sobre_media200_pct')} % sobre media 200")
-    # Valoración 15
+    # Valoración 20
     pe = f.get("per_adelantado") or f.get("per")
     obj, pl = f.get("objetivo_medio"), f.get("precio_local")
     up = (obj / pl - 1) * 100 if obj and pl else None
-    p = 4 if pe is None else 8 if pe < 15 else 6 if pe < 22 else 3 if pe < 30 else 1
-    p += 3.5 if up is None else 7 if up > 20 else 5 if up > 10 else 3 if up > 0 else 0
+    p = 5.5 if pe is None else 11 if pe < 15 else 8 if pe < 22 else 4 if pe < 30 else 1
+    p += 4.5 if up is None else 9 if up > 20 else 6 if up > 10 else 3 if up > 0 else 0
     b["valoracion"] = (p, f"PER {pe and round(pe, 1)}; potencial al objetivo medio {up and round(up, 1)} %")
     if up is not None:
         f["potencial_objetivo_pct"] = round(up, 1)
