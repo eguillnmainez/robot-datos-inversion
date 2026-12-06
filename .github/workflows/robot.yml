@@ -4,6 +4,9 @@ on:
     - cron: "45 6 * * 1-5"   # 7:45 hora de España (invierno): antes del informe de las 8:27
     - cron: "45 16 * * 1-5"  # 17:45: antes del informe de las 18:27
   workflow_dispatch: {}
+  push:            # al subir código o config, se ejecuta solo para comprobar que funciona
+    branches: [main]
+    paths: ["config.json", "robot.py", "alertas.py", "fundamentales.py", "sentimiento.py", ".github/workflows/robot.yml"]
 permissions:
   contents: write
 jobs:
