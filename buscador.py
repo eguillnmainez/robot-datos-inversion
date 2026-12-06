@@ -40,6 +40,7 @@ def fx(moneda, idx):
 def main():
     bh = historial(CFG["benchmark"]); bench = bh["Close"] if bh is not None else None
     seguidos = {v["yahoo"] for v in CFG["valores"]}
+    trece_f = {v["yahoo"]: v["dinero_13f"] for v in CFG["valores"] if v.get("dinero_13f") is not None}
     filas = []
     for tick, nombre in UNIVERSO.items():
         try:
@@ -50,6 +51,9 @@ def main():
             m = metricas(h, fx(moneda, h.index), bench)
             f = datos_empresa(tick)
             total, bloques = nota(f, m)
+            if tick in trece_f:  # 13F revisado a mano manda sobre Yahoo
+                total = round(total - bloques["dinero_inteligente"]["puntos"] + trece_f[tick])
+                bloques["dinero_inteligente"]["puntos"] = trece_f[tick]
             filas.append({"yahoo": tick, "nombre": nombre, "moneda_original": moneda, "precio_eur": m["precio_eur"],
                 "fecha": m["fecha"], "puntuacion": total, "bloques": {k: v["puntos"] for k, v in bloques.items()},
                 "var_12m": m["var_12m"], "sobre_media200_pct": m["sobre_media200_pct"],
