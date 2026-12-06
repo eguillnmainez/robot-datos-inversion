@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "7 17 * * 0"   # domingos 18:07 hora de España
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["buscador.py", "fundamentales.py", ".github/workflows/buscador.yml"]
 permissions:
   contents: write
 jobs:
