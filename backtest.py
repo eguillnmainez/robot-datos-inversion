@@ -128,6 +128,36 @@ def prueba_vix(bench):
                       "12m_positivo_pct": round(100 * sum(x[1] > 0 for x in xs) / len(xs), 1)}
     return out
 
+def prueba_momentum(px, bench):
+    """Nota v2: ¿el momentum 12-1 separa ganadoras de perdedoras? Cada fin de mes se ordenan las acciones por
+    su subida de los últimos 12 meses sin el último, en tres grupos, y se mide lo que hicieron 3 y 12 meses después
+    frente al índice. Incluye también los puntos de momentum de la nota v2 (0, 6, 9, 12 o 15)."""
+    m200 = px.rolling(200, min_periods=150).mean()
+    fines = [px.index[px.index <= d][-1] for d in px.resample("ME").last().index]
+    terc = {"tercio alto": [], "tercio medio": [], "tercio bajo": []}
+    pts = {}
+    for d in fines:
+        i = px.index.get_loc(d)
+        if i < 260 or i + 252 >= len(px) or d < pd.Timestamp(INICIO): continue
+        mom = (px.iloc[i - 21] / px.iloc[i - 252] - 1) * 100
+        f3 = (px.iloc[i + 63] / px.iloc[i] - bench.iloc[i + 63] / bench.iloc[i]) * 100
+        f12 = (px.iloc[i + 252] / px.iloc[i] - bench.iloc[i + 252] / bench.iloc[i]) * 100
+        ok = mom.dropna().index.intersection(f3.dropna().index).intersection(f12.dropna().index)
+        if len(ok) < 9: continue
+        orden = mom[ok].sort_values(ascending=False)
+        n = len(orden) // 3
+        for nombre, grupo in (("tercio alto", orden.index[:n]), ("tercio medio", orden.index[n:2 * n]), ("tercio bajo", orden.index[2 * n:])):
+            terc[nombre] += [(f3[t], f12[t]) for t in grupo]
+        for t in ok:
+            p = (9 if mom[t] > 10 else 6 if mom[t] > 0 else 0) + (6 if px.iloc[i][t] > m200.iloc[i][t] else 0)
+            pts.setdefault(p, []).append((f3[t], f12[t]))
+    def res(v):
+        return {"casos": len(v), "exceso_3m_pct": round(sum(x[0] for x in v) / len(v), 2),
+                "exceso_12m_pct": round(sum(x[1] for x in v) / len(v), 2),
+                "ganan_12m_pct": round(100 * sum(x[1] > 0 for x in v) / len(v), 1)}
+    return {"por_tercios": {k: res(v) for k, v in terc.items() if v},
+            "por_puntos_nota_v2": {str(k): res(v) for k, v in sorted(pts.items()) if v}}
+
 def main():
     fx = bajar(["EURUSD=X"]).iloc[:, 0]
     e = bajar(EUR); u = bajar(USD); k = bajar(DKK) / 7.46
@@ -158,6 +188,7 @@ def main():
                 res["resultados"]["Cartera tipo actual: 70 % índice + 30 % reglas (4 acciones + stop -25 %)"] = stats(mezcla, bench[rango])
     res["nota_tendencia"] = prueba_nota_tendencia(px[px.index >= "2009-01-01"], bench)
     res["miedo_vix"] = prueba_vix(bench)
+    res["momentum_12_1"] = prueba_momentum(px[px.index >= "2009-01-01"], bench)
     # Suerte de elegir solo 2 empresas: 1000 parejas al azar del grupo, compradas en 2010 y mantenidas
     import random
     random.seed(1)
