@@ -33,6 +33,9 @@ def semaforo(res):
 def alertas(res, cfg):
     out = []
     rojo = res["semaforo"]["color"] == "rojo"
+    vix = next((x.get("valor") for x in res.get("mercado", []) if x.get("nombre") == "VIX"), None)
+    if vix is not None and vix > 30:
+        out.append({"valor": "Mercado", "tipo": "verde", "texto": f"PÁNICO: VIX {vix} > 30. Regla de pánico activa: proponer usar la mitad de la hucha (acción en zona o índice), máx. 1 vez cada 30 días."})
     for v in cfg["valores"]:
         x = res["valores"].get(v["id"], {})
         p = x.get("precio_eur")
@@ -47,7 +50,7 @@ def alertas(res, cfg):
             if v.get("objetivo_eur") and p >= v["objetivo_eur"]:
                 out.append({"valor": nombre, "tipo": "amarillo", "texto": f"{nombre} alcanza su objetivo ({p} € ≥ {v['objetivo_eur']} €): revisar la tesis."})
         lo, hi = v.get("entrada_min_eur"), v.get("entrada_max_eur")
-        if lo and hi and lo <= p <= hi:
+        if lo and hi and lo <= p <= hi and not compra:
             bloqueos = []
             if nota is not None and nota < 70: bloqueos.append(f"nota {nota} < 70")
             if dias is not None and 0 <= dias <= 7: bloqueos.append(f"resultados en {dias} días")
