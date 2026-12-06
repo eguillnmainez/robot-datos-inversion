@@ -63,38 +63,39 @@ def datos_empresa(tick):
 def nota(f, m):
     """f = datos_empresa, m = métricas de precio de robot.py. Devuelve nota total y por bloques con su motivo."""
     b = {}
-    # Calidad 25
+    # NOTA v2 (6-dic-2026): más peso a lo que la evidencia sostiene (calidad/rentabilidad y momentum 12-1,
+    # revisiones de beneficios); la "tendencia" de medias sola no predijo nada en nuestra prueba histórica.
+    # Calidad 30
     roe, mo, de = f.get("roe"), f.get("margen_operativo"), f.get("deuda_capital")
     if roe is None and mo is None:
-        b["calidad"] = (12.5, "sin datos de rentabilidad (vale la mitad)")
+        b["calidad"] = (15, "sin datos de rentabilidad (vale la mitad)")
     else:
         p = 0
-        p += 10 if (roe or 0) > 0.20 else 6 if (roe or 0) > 0.12 else 3 if (roe or 0) > 0 else 0
-        p += 8 if (mo or 0) > 0.25 else 5 if (mo or 0) > 0.15 else 3 if (mo or 0) > 0.08 else 0
-        p += 3.5 if de is None else 7 if de < 50 else 4 if de < 100 else 2 if de < 200 else 0
+        p += 12 if (roe or 0) > 0.20 else 8 if (roe or 0) > 0.12 else 4 if (roe or 0) > 0 else 0
+        p += 10 if (mo or 0) > 0.25 else 6 if (mo or 0) > 0.15 else 3 if (mo or 0) > 0.08 else 0
+        p += 4 if de is None else 8 if de < 50 else 5 if de < 100 else 2 if de < 200 else 0
         b["calidad"] = (p, f"ROE {roe and round(roe*100)} %, margen {mo and round(mo*100)} %, deuda/capital {de and round(de)}")
-    # Tendencia 20
-    if m.get("media200") is None:
-        b["tendencia"] = (10, "historia corta (vale la mitad)")
+    # Momentum 15 (se guarda con el nombre "tendencia" para no romper el panel)
+    mom = m.get("momentum_12_1")
+    if m.get("media200") is None or mom is None:
+        b["tendencia"] = (7.5, "historia corta (vale la mitad)")
     else:
-        p = 8 if (m.get("sobre_media200_pct") or 0) > 0 else 0
-        p += 4 if m.get("cruce_50_200") == "dorado" else 0
-        rel = m.get("fuerza_vs_allworld_12m")
-        p += 4 if rel is None else 8 if rel > 0 else 4 if rel > -10 else 0
-        b["tendencia"] = (p, f"{m.get('sobre_media200_pct')} % sobre media 200; vs All-World 12m {rel} %")
-    # Valoración 20
+        p = 9 if mom > 10 else 6 if mom > 0 else 0
+        p += 6 if (m.get("sobre_media200_pct") or 0) > 0 else 0
+        b["tendencia"] = (p, f"momentum 12-1 meses {mom} %; {m.get('sobre_media200_pct')} % sobre media 200")
+    # Valoración 15
     pe = f.get("per_adelantado") or f.get("per")
     obj, pl = f.get("objetivo_medio"), f.get("precio_local")
     up = (obj / pl - 1) * 100 if obj and pl else None
-    p = 5 if pe is None else 10 if pe < 15 else 7 if pe < 22 else 4 if pe < 30 else 1
-    p += 5 if up is None else 10 if up > 20 else 7 if up > 10 else 4 if up > 0 else 0
+    p = 4 if pe is None else 8 if pe < 15 else 6 if pe < 22 else 3 if pe < 30 else 1
+    p += 3.5 if up is None else 7 if up > 20 else 5 if up > 10 else 3 if up > 0 else 0
     b["valoracion"] = (p, f"PER {pe and round(pe, 1)}; potencial al objetivo medio {up and round(up, 1)} %")
     if up is not None:
         f["potencial_objetivo_pct"] = round(up, 1)
-    # Revisiones 15
+    # Revisiones 20
     su, ba, so = f.get("revisiones_30d_suben"), f.get("revisiones_30d_bajan"), f.get("ultima_sorpresa_pct")
-    p = 4 if su is None else 8 if (su or 0) > (ba or 0) else 4 if (su or 0) == (ba or 0) else 0
-    p += 3.5 if so is None else 7 if so > 0 else 0
+    p = 5.5 if su is None else 11 if (su or 0) > (ba or 0) else 5.5 if (su or 0) == (ba or 0) else 0
+    p += 4.5 if so is None else 9 if so > 0 else 0
     b["revisiones"] = (p, f"estimaciones 30 días: {su} suben / {ba} bajan; última sorpresa {so and round(so, 1)} %")
     # Dinero inteligente 10 (solo cuentan las compras de directivos)
     n = f.get("directivos_compras_6m_n")

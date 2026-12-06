@@ -31,6 +31,11 @@ def stats(serie, bench=None):
     vol = s.pct_change().std() * math.sqrt(252)
     out = {"rentab_anual_pct": round(cagr * 100, 2), "caida_maxima_pct": round(dd * 100, 1),
            "volatilidad_pct": round(vol * 100, 1), "1000_eur_se_convierten_en": round(1000 * s.iloc[-1] / s.iloc[0])}
+    r = s.pct_change().dropna(); neg = r[r < 0].std() * math.sqrt(252)
+    out["sharpe"] = round((cagr - 0.02) / vol, 2) if vol else None
+    out["sortino"] = round((cagr - 0.02) / neg, 2) if neg else None
+    anual = s.resample("YE").last().pct_change().dropna()
+    out["peor_ano_pct"] = round(anual.min() * 100, 1) if len(anual) else None
     if bench is not None:
         a = s.resample("ME").last(); b = bench.reindex(s.index).ffill().resample("ME").last()
         r12a, r12b = a.pct_change(12), b.pct_change(12)
