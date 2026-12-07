@@ -32,13 +32,14 @@ def main():
     cfg = json.load(open("config.json"))
     nuestros = {}
     for v in cfg["valores"]:
-        tk = (v.get("yahoo") or "").split(".")[0].upper()
-        if tk: nuestros[tk] = v["id"]
+        y = v.get("yahoo") or ""
+        if y and "." not in y: nuestros[y.upper()] = v["id"]  # solo bolsas de EE. UU. (evita confundir EL.PA con EL)
+    nuestros.update({"ASML": "asml", "NVO": "novo", "TTE": "tte"})  # europeas que cotizan también en EE. UU.
     try:
         rk = json.load(open("ranking.json"))
         for f in rk.get("ranking", rk if isinstance(rk, list) else []):
-            tk = (f.get("ticker") or f.get("yahoo") or "").split(".")[0].upper()
-            if tk: nuestros.setdefault(tk, f.get("nombre") or tk)
+            y = f.get("ticker") or f.get("yahoo") or ""
+            if y and "." not in y: nuestros.setdefault(y.upper(), f.get("nombre") or y)
     except Exception:
         pass
     ops, error = [], None
