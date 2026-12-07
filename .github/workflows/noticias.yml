@@ -1,0 +1,28 @@
+name: noticias
+on:
+  schedule:
+    - cron: "17 5-21 * * 1-5"   # cada hora y 17, de 6:17 a 22:17 (hora de España en invierno), L-V
+    - cron: "17 8,18 * * 0,6"   # fines de semana, 2 veces
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["noticias.py", ".github/workflows/noticias.yml"]
+permissions:
+  contents: write
+concurrency: { group: noticias, cancel-in-progress: false }
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python noticias.py
+      - run: |
+          git config user.name "robot-datos"
+          git config user.email "robot-datos@users.noreply.github.com"
+          git add noticias.json noticias_historico.csv
+          git commit -m "noticias $(date -u +%F_%H%M)" || echo "sin cambios"
+          git pull --rebase
+          git push
