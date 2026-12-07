@@ -13,22 +13,23 @@ HORAS = 24
 MEDIOS = [  # (nombre, idioma, url)
     ("Expansión", "es", "https://e00-expansion.uecdn.es/rss/mercados.xml"),
     ("Cinco Días", "es", "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada"),
-    ("elEconomista", "es", "https://www.eleconomista.es/rss/rss-mercados.php"),
+    ("elEconomista (vía Google)", "es", "https://news.google.com/rss/search?q=site:eleconomista.es+bolsa+when:1d&hl=es&gl=ES&ceid=ES:es"),
     ("El Confidencial", "es", "https://rss.elconfidencial.com/mercados/"),
-    ("Bolsamanía", "es", "https://www.bolsamania.com/rss/rss_bolsamania.xml"),
+    ("Bolsamanía (vía Google)", "es", "https://news.google.com/rss/search?q=site:bolsamania.com+bolsa+when:1d&hl=es&gl=ES&ceid=ES:es"),
     ("Investing España", "es", "https://es.investing.com/rss/news.rss"),
     ("Europa Press Economía", "es", "https://www.europapress.es/rss/rss.aspx?ch=00136"),
     ("CNBC", "en", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"),
     ("MarketWatch", "en", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
     ("WSJ Mercados", "en", "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"),
-    ("Yahoo Finanzas", "en", "https://finance.yahoo.com/news/rssindex"),
+    ("Reuters (vía Google)", "en", "https://news.google.com/rss/search?q=site:reuters.com+markets+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Bloomberg (vía Google)", "en", "https://news.google.com/rss/search?q=site:bloomberg.com+markets+when:1d&hl=en-US&gl=US&ceid=US:en"),
     ("Financial Times", "en", "https://www.ft.com/markets?format=rss"),
     ("New York Times Economía", "en", "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"),
     ("BBC Economía", "en", "https://feeds.bbci.co.uk/news/business/rss.xml"),
     ("The Guardian Economía", "en", "https://www.theguardian.com/business/rss"),
     ("Investing.com", "en", "https://www.investing.com/rss/news_25.rss"),
     ("Seeking Alpha", "en", "https://seekingalpha.com/market_currents.xml"),
-    ("Les Echos", "fr", "https://services.lesechos.fr/rss/les-echos-finance-marches.xml"),
+    ("Les Echos (vía Google)", "fr", "https://news.google.com/rss/search?q=site:lesechos.fr+bourse+when:1d&hl=fr&gl=FR&ceid=FR:fr"),
     ("BCE (comunicados)", "en", "https://www.ecb.europa.eu/rss/press.html"),
     ("Reserva Federal (comunicados)", "en", "https://www.federalreserve.gov/feeds/press_all.xml"),
     ("Google Noticias: bolsa", "es", "https://news.google.com/rss/search?q=bolsa+mercados+when:1d&hl=es&gl=ES&ceid=ES:es"),
@@ -77,6 +78,9 @@ ALIAS = {"itx": ["inditex", "zara"], "v": ["visa inc", "visa "], "ai": ["air liq
          "lly": ["eli lilly", "lilly", "zepbound", "mounjaro"], "vwce": [], "emim": [], "eqqq": [], "iwda": []}
 BUSQUEDA = {"itx": "Inditex", "v": "Visa Inc", "ai": "Air Liquide", "asml": "ASML", "ibe": "Iberdrola",
             "novo": "Novo Nordisk", "tte": "TotalEnergies", "lly": "Eli Lilly"}
+
+
+BASURA = re.compile(r"\b(call|put) \(|Stock Price, News, Quote|Interactive Stock Chart|[A-Z]{1,5}\d{6}[CP]\d{8}")
 
 
 def norm(s):
@@ -128,7 +132,7 @@ def leer(url):
         medio = (s.text or "").strip() if s is not None else None
         if titulo and medio and titulo.endswith(" - " + medio):
             titulo = titulo[: -len(medio) - 3]
-        if titulo:
+        if titulo and not BASURA.search(titulo):
             items.append({"titulo": titulo, "url": enlace, "fecha": fecha, "medio_origen": medio})
     return items
 
@@ -160,7 +164,7 @@ def main():
             fuentes.append({"nombre": nombre, "ok": True, "titulares_24h": n})
         except Exception as e:
             fuentes.append({"nombre": nombre, "ok": False, "error": str(e)[:80]})
-        time.sleep(0.5)
+        time.sleep(2.5 if "news.google" in url else 0.5)  # Google corta (429) si se le pide muy deprisa
 
     for nombre, idioma, url in MEDIOS:
         anadir(nombre, idioma, url)
@@ -185,7 +189,7 @@ def main():
     for x in unicos:
         kx = clave(x["titulo"])
         for g in grupos:
-            if kx and len(kx & g["clave"]) / max(1, len(kx | g["clave"])) >= 0.45:
+            if kx and len(kx & g["clave"]) / max(1, len(kx | g["clave"])) >= 0.3:
                 g["items"].append(x); g["clave"] |= kx; break
         else:
             grupos.append({"clave": set(kx), "items": [x]})
@@ -208,7 +212,9 @@ def main():
         media = round(sum(tonos) / len(tonos), 2) if tonos else None
         por_valor[vid] = {
             "nombre": v["nombre"], "grupo": v.get("grupo"), "titulares": len(sel), "medios": len(medios),
-            "tono": media, "lectura": lectura(media, len(sel), alarmas),
+            "tono": media,
+            "lectura": "aviso de un solo medio: comprobar" if alarmas and len({a["medio"] for a in alarmas}) < 2 else lectura(media, len(sel), alarmas),
+            "alarma_confirmada": len({a["medio"] for a in alarmas}) >= 2,
             "alarmas": alarmas[:5],
             "ejemplos": [{"titulo": x["titulo"], "medio": x["medio"], "tono": x["tono"], "url": x["url"]}
                          for x in sorted(sel, key=lambda x: -abs(x["tono"]))[:4]],
