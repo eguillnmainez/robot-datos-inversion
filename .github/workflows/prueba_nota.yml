@@ -1,0 +1,25 @@
+name: prueba-nota
+on:
+  schedule:
+    - cron: "30 5 2 * *"   # el día 2 de cada mes
+  push:
+    paths: ["prueba_nota.py", ".github/workflows/prueba_nota.yml"]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install yfinance pandas
+      - run: python prueba_nota.py
+      - run: |
+          git config user.name "robot-datos"
+          git config user.email "robot-datos@users.noreply.github.com"
+          git add prueba_nota.json
+          git commit -m "prueba nota $(date -u +%F_%H%M)" || echo "sin cambios"
+          git pull --rebase || true
+          git push
