@@ -2,6 +2,7 @@
 import datetime as dt
 import math
 import yfinance as yf
+from verificacion import estados
 
 
 def _num(x):
@@ -57,6 +58,12 @@ def datos_empresa(tick):
                 d["directivos_compras_6m_n"] = _num(fila.iloc[0]["Trans"])
     except Exception:
         pass
+    try:  # cuentas anuales: F-Score, Altman Z, rentabilidad bruta, deuda/EBITDA, EBIT/valor empresa
+        d.update(estados(t, info))
+    except Exception as e:
+        d["estados_error"] = str(e)[:80]
+    d["sector"] = info.get("sector")
+    d["moneda_cotizacion"] = info.get("currency")
     return d
 
 
@@ -65,16 +72,21 @@ def nota(f, m):
     b = {}
     # NOTA v2 (6-dic-2026): más peso a lo que la evidencia sostiene (calidad/rentabilidad y momentum 12-1,
     # revisiones de beneficios); la "tendencia" de medias sola no predijo nada en nuestra prueba histórica.
-    # Calidad 30
+    # Calidad 30. NOTA v3 (8-dic-2026): se añaden el F-Score de Piotroski (8) y la rentabilidad bruta de Novy-Marx (4),
+    # los dos factores de calidad con más evidencia fuera de muestra; ROE, margen y deuda pasan a 8 + 6 + 4.
     roe, mo, de = f.get("roe"), f.get("margen_operativo"), f.get("deuda_capital")
-    if roe is None and mo is None:
+    fs, rb = f.get("fscore"), f.get("rent_bruta_activos")
+    if roe is None and mo is None and fs is None:
         b["calidad"] = (15, "sin datos de rentabilidad (vale la mitad)")
     else:
         p = 0
-        p += 12 if (roe or 0) > 0.20 else 8 if (roe or 0) > 0.12 else 4 if (roe or 0) > 0 else 0
-        p += 10 if (mo or 0) > 0.25 else 6 if (mo or 0) > 0.15 else 3 if (mo or 0) > 0.08 else 0
-        p += 4 if de is None else 8 if de < 50 else 5 if de < 100 else 2 if de < 200 else 0
-        b["calidad"] = (p, f"ROE {roe and round(roe*100)} %, margen {mo and round(mo*100)} %, deuda/capital {de and round(de)}")
+        p += 8 if (roe or 0) > 0.20 else 5 if (roe or 0) > 0.12 else 2 if (roe or 0) > 0 else 0
+        p += 6 if (mo or 0) > 0.25 else 4 if (mo or 0) > 0.15 else 2 if (mo or 0) > 0.08 else 0
+        p += 2 if de is None else 4 if de < 50 else 3 if de < 100 else 1 if de < 200 else 0
+        p += 4 if fs is None else 8 if fs >= 8 else 6 if fs == 7 else 4 if fs == 6 else 2 if fs >= 4 else 0
+        p += 2 if rb is None else 4 if rb >= 0.30 else 2 if rb >= 0.15 else 0
+        b["calidad"] = (p, f"ROE {roe and round(roe*100)} %, margen {mo and round(mo*100)} %, deuda/capital {de and round(de)}, "
+                           f"F-Score {fs if fs is not None else 's/d'}/9, rentab. bruta {round(rb*100) if rb is not None else 's/d'} %")
     # Momentum 10 (v2.1: en la prueba histórica separa poco entre grandes empresas; se guarda como "tendencia")
     mom = m.get("momentum_12_1")
     if m.get("media200") is None or mom is None:
@@ -83,13 +95,17 @@ def nota(f, m):
         p = 6 if mom > 10 else 4 if mom > 0 else 0
         p += 4 if (m.get("sobre_media200_pct") or 0) > 0 else 0
         b["tendencia"] = (p, f"momentum 12-1 meses {mom} %; {m.get('sobre_media200_pct')} % sobre media 200")
-    # Valoración 20
+    # Valoración 20. v3: el precio objetivo de los analistas solo se cumple al final del año en el 38 % de los casos
+    # (Bradshaw, Brown y Huang 2013): baja de 9 a 5 puntos; entra la rentabilidad EBIT / valor de empresa (Greenblatt) con 6.
     pe = f.get("per_adelantado") or f.get("per")
     obj, pl = f.get("objetivo_medio"), f.get("precio_local")
     up = (obj / pl - 1) * 100 if obj and pl else None
-    p = 5.5 if pe is None else 11 if pe < 15 else 8 if pe < 22 else 4 if pe < 30 else 1
-    p += 4.5 if up is None else 9 if up > 20 else 6 if up > 10 else 3 if up > 0 else 0
-    b["valoracion"] = (p, f"PER {pe and round(pe, 1)}; potencial al objetivo medio {up and round(up, 1)} %")
+    ey = f.get("rent_ebit_ve")
+    p = 4.5 if pe is None else 9 if pe < 15 else 7 if pe < 22 else 3 if pe < 30 else 1
+    p += 3 if ey is None else 6 if ey > 0.08 else 4 if ey > 0.05 else 2 if ey > 0.03 else 0
+    p += 2.5 if up is None else 5 if up > 20 else 3 if up > 10 else 1.5 if up > 0 else 0
+    b["valoracion"] = (p, f"PER {pe and round(pe, 1)}; EBIT/valor empresa {round(ey*100, 1) if ey is not None else 's/d'} %; "
+                          f"potencial al objetivo medio {up and round(up, 1)} %")
     if up is not None:
         f["potencial_objetivo_pct"] = round(up, 1)
     # Revisiones 20
