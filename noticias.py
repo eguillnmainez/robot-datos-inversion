@@ -38,15 +38,28 @@ MEDIOS = [  # (nombre, idioma, url)
 
 # Diccionario de tono (inspirado en Loughran-McDonald, el estándar en finanzas), en raíces sin tildes
 POS = """sube subid alza alcist record maximo gana ganancia beneficio mejora mejor supera bate repunt dispar
-impuls crece crecimiento optimis compra eleva elevan revisa al alza recupera rebote fuerte solido acuerdo
+impuls crece crecimiento optimis compra eleva elevan recupera rebot fuerte solido acuerdo logra acelera convence
 rally surge soar jump gain gains beat beats record high upgrade upgraded raises raised strong growth rebound
-outperform bullish optimism profit profits boost tops recovery deal approval approved hausse progresse""".split()
+outperform bullish optimism profit profits boost tops recovery deal approval approved hausse progresse
+breakthrough buyback recompra""".split()
 NEG = """baja bajad cae caida desplom hund pierde perdida perdidas recorta recorte rebaja rebajan peor bajist
 minimo alerta riesgo crisis temor miedo incertidumbre guerra arancel sancion multa investigacion fraude
 dimite despid quiebra impago recesion inflacion desacelera debil volatil tension conflicto
 fall falls fell drop drops plunge plunges slump tumble tumbles loss losses miss misses cut cuts downgrade
 downgraded warning warns weak fear fears risk risks crisis recession inflation tariff tariffs war sanction
-probe lawsuit fraud default layoffs bearish selloff sell-off slowdown baisse chute recul""".split()
+probe lawsuit fraud default layoffs bearish selloff sell-off slowdown baisse chute recul
+descien desciend retroced deterior frena amenaz congel restriccion correccion correction slid slump""".split()
+# 8-dic: raices cortas en ingles que daban falsos aciertos (war-ner, high-er, miss-ion, deal-er, bate-rias...):
+# solo cuentan como palabra entera o con terminaciones normales
+CORTAS = {"war", "cut", "cuts", "miss", "deal", "high", "gain", "gains", "beat", "beats", "fall", "drop", "loss", "risk",
+          "fear", "weak", "jump", "soar", "tops", "bate", "slid", "probe", "rally", "surge", "boost"}
+SUFIJOS = ("", "s", "es", "ed", "ing", "n", "en", "ped", "ping", "ting", "ning", "est", "ged", "ging")
+# frases que cambian el sentido de sus palabras sueltas: se puntuan como frase y se quitan antes de mirar palabras
+FRASES = {"weight loss": 0, "weight-loss": 0, "perdida de peso": 0, "rate hike": -1, "rate hikes": -1, "subida de tipos": -1,
+          "subiendo tipos": -1, "sube los tipos": -1, "suben los tipos": -1, "higher interest rates": -1, "higher rates": -1,
+          "dividend hike": 1, "sube su dividendo": 1, "eleva su dividendo": 1, "sube el dividendo": 1, "al alza": 1,
+          "a la baja": -1, "pone en alerta": -1, "en alerta": -1}
+HISTORICO = "noticias_historico_v2.csv"
 NEGACION = {"no", "sin", "not", "no.", "never", "nunca"}
 
 # Hechos que pueden romper la tesis de una empresa (pesan el triple)
@@ -74,9 +87,9 @@ TEMAS = {
 
 # alias de búsqueda por valor (además del nombre de config.json)
 ALIAS = {"itx": ["inditex", "zara"], "v": ["visa inc", "visa "], "ai": ["air liquide"], "asml": ["asml"],
-         "ibe": ["iberdrola"], "novo": ["novo nordisk", "wegovy", "ozempic"], "tte": ["totalenergies"],
+         "unp": ["union pacific"], "novo": ["novo nordisk", "wegovy", "ozempic"], "tte": ["totalenergies"],
          "lly": ["eli lilly", "lilly", "zepbound", "mounjaro"], "vwce": [], "emim": [], "eqqq": [], "iwda": []}
-BUSQUEDA = {"itx": "Inditex", "v": "Visa Inc", "ai": "Air Liquide", "asml": "ASML", "ibe": "Iberdrola",
+BUSQUEDA = {"itx": "Inditex", "v": "Visa Inc", "ai": "Air Liquide", "asml": "ASML", "unp": "Union Pacific",
             "novo": "Novo Nordisk", "tte": "TotalEnergies", "lly": "Eli Lilly"}
 
 
@@ -88,15 +101,26 @@ def norm(s):
     return " " + "".join(c for c in s if not unicodedata.combining(c)) + " "
 
 
+def _casa(w, r):
+    if r in CORTAS:
+        return w.startswith(r) and w[len(r):] in SUFIJOS
+    return w.startswith(r)
+
+
 def tono(titulo):
     t = norm(titulo)
-    pal = re.findall(r"[a-z\-]+", t)
     p = n = 0
+    for fr, v in FRASES.items():
+        if " " + fr in t:
+            if v > 0: p += 1
+            elif v < 0: n += 1
+            t = t.replace(fr, " ")
+    pal = re.findall(r"[a-z\-]+", t)
     for i, w in enumerate(pal):
         neg_prev = i > 0 and pal[i - 1] in NEGACION
-        if any(w.startswith(r) for r in POS):
+        if any(_casa(w, r) for r in POS):
             n, p = (n + 1, p) if neg_prev else (n, p + 1)
-        elif any(w.startswith(r) for r in NEG):
+        elif any(_casa(w, r) for r in NEG):
             p, n = (p + 1, n) if neg_prev else (p, n + 1)
     if p + n == 0:
         return 0.0
@@ -275,8 +299,9 @@ def main():
     json.dump(res, open("noticias.json", "w"), ensure_ascii=False, indent=1)
 
     # histórico para comprobar más adelante si el tono se adelanta al precio
-    nuevo = not os.path.exists("noticias_historico.csv")
-    with open("noticias_historico.csv", "a", newline="") as f:
+    # v2 desde 8-dic-2026: diccionario de tono corregido y Union Pacific en lugar de Iberdrola (no mezclar con el v1)
+    nuevo = not os.path.exists(HISTORICO)
+    with open(HISTORICO, "a", newline="") as f:
         w = csv.writer(f)
         ids = [k for k in por_valor]
         if nuevo:
