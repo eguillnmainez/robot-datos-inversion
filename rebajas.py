@@ -6,11 +6,11 @@ import pandas as pd
 import yfinance as yf
 
 INDICES = [  # nombre, ticker del fondo en euros
-    ("All-World (VWCE)", "VWCE.DE"),
-    ("MSCI World (IWDA)", "IWDA.AS"),
-    ("S&P 500 (SXR8)", "SXR8.DE"),
-    ("Nasdaq-100 (EQQB)", "EQQB.DE"),
-    ("Euro Stoxx 50", "^STOXX50E"),
+    ("Tu All-World (VWCE)", "VWCE.DE"),
+    ("Tu Fidelity MSCI World (medido con IWDA)", "IWDA.AS"),
+    ("Tu iShares EM IMI (EMIM, IE00BKM4GZ66)", "IS3N.DE"),
+    ("Tu EQQQ Nasdaq-100", "EQQB.DE"),
+    ("Ibex 35", "^IBEX"),
 ]
 ESCALERAS = {
     "normal": [(-10, 100), (-15, 150), (-20, 250)],
