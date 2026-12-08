@@ -1,27 +1,13 @@
 name: politicos
+# Desactivado el 8-dic-2026: las operaciones de congresistas se declaran con ~26 días de retraso y no aportan a corto plazo.
 on:
-  schedule:
-    - cron: "5 6 * * 1-5"   # cada día laborable a las 7:05 (hora de España en invierno)
   workflow_dispatch: {}
-  push:
-    branches: [main]
-    paths: ["politicos.py", ".github/workflows/politicos.yml"]
 permissions:
   contents: write
-concurrency: { group: politicos, cancel-in-progress: false }
 jobs:
   leer:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: python politicos.py
-      - run: |
-          git config user.name "robot-datos"
-          git config user.email "robot-datos@users.noreply.github.com"
-          git add politicos.json politicos_historico.csv
-          git commit -m "politicos $(date -u +%F_%H%M)" || echo "sin cambios"
-          git pull --rebase
-          git push
+      - run: echo "desactivado"
