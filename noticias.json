@@ -1,42 +1,42 @@
 {
- "generado_utc": "2026-12-08T13:10+00:00",
+ "generado_utc": "2026-12-08T13:26+00:00",
  "ventana_horas": 24,
- "fuentes_ok": 38,
- "medios_distintos": 235,
- "titulares": 1323,
- "tono_mercado": -0.035,
+ "fuentes_ok": 37,
+ "medios_distintos": 232,
+ "titulares": 1303,
+ "tono_mercado": -0.011,
  "tono_mercado_lectura": "neutro",
- "acuerdo_entre_medios": 0.23,
+ "acuerdo_entre_medios": 0.14,
  "tono_por_medio": {
   "Expansión": -0.06,
   "Cinco Días": -0.01,
   "elEconomista (vía Google)": 0.02,
   "El Confidencial": -0.22,
-  "Investing España": -0.4,
+  "Bolsamanía (vía Google)": 0.11,
+  "Investing España": 0.0,
   "Europa Press Economía": 0.1,
   "CNBC": -0.17,
   "MarketWatch": 0.2,
   "WSJ Mercados": -0.15,
-  "Reuters (vía Google)": -0.14,
-  "Bloomberg (vía Google)": -0.04,
+  "Bloomberg (vía Google)": -0.06,
   "Financial Times": -0.2,
   "New York Times Economía": -0.06,
   "BBC Economía": -0.16,
   "The Guardian Economía": 0.0,
   "Investing.com": 0.0,
-  "Seeking Alpha": 0.29,
+  "Seeking Alpha": 0.57,
   "Les Echos (vía Google)": -0.01,
   "BCE (comunicados)": 0.0,
   "Reserva Federal (comunicados)": 0.1,
-  "Google Noticias: bolsa": 0.3,
+  "Google Noticias: bolsa": 0.26,
   "Google News: stock market": -0.09
  },
  "temas": [
   {
    "tema": "Inteligencia artificial y chips",
-   "titulares": 132,
-   "medios": 38,
-   "tono": -0.2,
+   "titulares": 125,
+   "medios": 36,
+   "tono": -0.15,
    "ejemplos": [
     {
      "titulo": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
@@ -57,9 +57,9 @@
   },
   {
    "tema": "Bancos centrales y tipos",
-   "titulares": 90,
-   "medios": 24,
-   "tono": -0.07,
+   "titulares": 85,
+   "medios": 22,
+   "tono": -0.05,
    "ejemplos": [
     {
      "titulo": "Los precedentes de la Fed que ponen en alerta a los mercados",
@@ -80,8 +80,8 @@
   },
   {
    "tema": "Geopolítica y guerras",
-   "titulares": 66,
-   "medios": 19,
+   "titulares": 49,
+   "medios": 18,
    "tono": -0.01,
    "ejemplos": [
     {
@@ -103,9 +103,9 @@
   },
   {
    "tema": "Divisas (euro/dólar)",
-   "titulares": 29,
-   "medios": 12,
-   "tono": 0.0,
+   "titulares": 28,
+   "medios": 13,
+   "tono": 0.04,
    "ejemplos": [
     {
      "titulo": "El precio del Bitcoin hoy, 4 de diciembre: el Bitcoin desciende de los 51.000 dólares",
@@ -125,32 +125,9 @@
    ]
   },
   {
-   "tema": "Pánico y volatilidad",
-   "titulares": 20,
-   "medios": 13,
-   "tono": -0.45,
-   "ejemplos": [
-    {
-     "titulo": "El bitcoin reacciona tras un desplome del 30% en tres días",
-     "medio": "Expansión",
-     "tono": -1.0
-    },
-    {
-     "titulo": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-     "medio": "CNBC",
-     "tono": 0.0
-    },
-    {
-     "titulo": "‘This establishes a bottom’: Jensen Huang’s return seen as likely to stop market sell-off, for now",
-     "medio": "CNBC",
-     "tono": -1.0
-    }
-   ]
-  },
-  {
    "tema": "Petróleo y energía",
    "titulares": 20,
-   "medios": 12,
+   "medios": 14,
    "tono": -0.15,
    "ejemplos": [
     {
@@ -159,23 +136,51 @@
      "tono": 0.0
     },
     {
-     "titulo": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-     "medio": "CNBC",
-     "tono": 0.0
+     "titulo": "El petróleo cae ante las señales de diálogo entre Irán y EE.UU., con Ormuz aún bajo tensión",
+     "medio": "Bolsamanía (vía Google)",
+     "tono": -1.0
     },
     {
-     "titulo": "Semiconductor chips are the new oil. Here's why",
+     "titulo": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
      "medio": "CNBC",
      "tono": 0.0
     }
    ]
   },
   {
-   "tema": "Inflación",
-   "titulares": 12,
-   "medios": 8,
-   "tono": -0.83,
+   "tema": "Pánico y volatilidad",
+   "titulares": 19,
+   "medios": 14,
+   "tono": -0.47,
    "ejemplos": [
+    {
+     "titulo": "El bitcoin reacciona tras un desplome del 30% en tres días",
+     "medio": "Expansión",
+     "tono": -1.0
+    },
+    {
+     "titulo": "¿Se avecina un gran desplome bursátil? Lo que revelan 170 años de historia",
+     "medio": "Bolsamanía (vía Google)",
+     "tono": -1.0
+    },
+    {
+     "titulo": "Wilson de Morgan Stanley cree que la corrección ha terminado y desvela los valores que está comprando",
+     "medio": "Bolsamanía (vía Google)",
+     "tono": 0.0
+    }
+   ]
+  },
+  {
+   "tema": "Inflación",
+   "titulares": 8,
+   "medios": 7,
+   "tono": -0.62,
+   "ejemplos": [
+    {
+     "titulo": "Tres pruebas para el S&P 500 en dos días: la Fed, Broadcom y el IPC",
+     "medio": "Bolsamanía (vía Google)",
+     "tono": 0.0
+    },
     {
      "titulo": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
      "medio": "CNBC",
@@ -185,19 +190,14 @@
      "titulo": "Gold Broadly Steady Ahead of Fed Meeting, Inflation Data",
      "medio": "WSJ Mercados",
      "tono": -1.0
-    },
-    {
-     "titulo": "Gold steady ahead of Fed rate call, US inflation data",
-     "medio": "Reuters (vía Google)",
-     "tono": -1.0
     }
    ]
   },
   {
    "tema": "Resultados empresariales",
-   "titulares": 10,
-   "medios": 8,
-   "tono": -0.2,
+   "titulares": 7,
+   "medios": 6,
+   "tono": -0.29,
    "ejemplos": [
     {
      "titulo": "Inditex convence a la banca de Wall Street tras sus resultados",
@@ -210,9 +210,9 @@
      "tono": -1.0
     },
     {
-     "titulo": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
-     "medio": "MarketWatch",
-     "tono": -1.0
+     "titulo": "El fármaco de última generación de Eli Lilly contra la obesidad supera a su actual superventas en un ensayo",
+     "medio": "Bolsamanía (vía Google)",
+     "tono": 1.0
     }
    ]
   },
@@ -220,16 +220,16 @@
    "tema": "Empleo y crecimiento",
    "titulares": 3,
    "medios": 3,
-   "tono": -0.67,
+   "tono": 0.0,
    "ejemplos": [
+    {
+     "titulo": "Asia sube pese a la contracción del PIB de Japón y con las importaciones chinas disparadas",
+     "medio": "Bolsamanía (vía Google)",
+     "tono": 1.0
+    },
     {
      "titulo": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
      "medio": "CNBC",
-     "tono": -1.0
-    },
-    {
-     "titulo": "Japan's Q3 GDP contraction widens on weak exports, inventories",
-     "medio": "Reuters (vía Google)",
      "tono": -1.0
     },
     {
@@ -262,9 +262,9 @@
   "itx": {
    "nombre": "Inditex",
    "grupo": "seguimiento",
-   "titulares": 24,
-   "medios": 22,
-   "tono": 0.29,
+   "titulares": 25,
+   "medios": 23,
+   "tono": 0.32,
    "lectura": "muy positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -274,6 +274,12 @@
      "medio": "Expansión",
      "tono": 1.0,
      "url": "https://www.expansion.com/mercados/2026/12/04/inditex-convence-banca-wall-street-resultados.html"
+    },
+    {
+     "titulo": "Economía.- Inditex mantiene el segundo puesto de las compañías de moda mejor preparadas de cara al futuro, según IMD",
+     "medio": "Bolsamanía (vía Google)",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNczdqQXVPMHh1SnhqdlhoNG1XdWNfaDNmLWl2aFJJTGtIM3U1b1dVV1I1d0s3RmM1MnRabEFaSU1PaXhGNzNjMmgzV2V0bW5iczJsYWxYb3BNcEZUbDBVbXdTM005cENERndtMTZ0VFFfRGg4MExzNkhLQ0Rpd0N5YVgzeUpMaTRTZUUyUklaUF9ncWFuMllFcXNQZkw3eTcwOEZSX1VyOER2bEU5TVpOUDBQa3BsTVk1VkMwZ3NoSnNCVGttOVVqQWhwMEw2MERqZWRfZm5xOExZY2JRRGpib2dGU2VMNmpQVjF5YXBjTzJvTHhSelMtbjhHWVVpUm83Q3A3QtIBigJBVV95cUxPa3Ricm1JWERMUWpjSlBON3JxSm1ELVVFd0hsYWVXalFVWXphbUJJMlY0NFdRSnR6dkFRR1R3Q1ZFMFdvQ0otSGtjaC0tcjJ2a1BDVllnYURRUmUyYTdqR3JSTW1nTHNCekVxZ1Z1UW9MSEJyaEpfQURoRTVfRDVZbmVLbUVURUQzaUJSNmc2Z0MtS2N2VjZqUnlCcHFoUnhhYnZiS1piQ1JScjJfTDJsMlBpd2pjdkZjYlN4MVNUdGtfNTZIaHBDcDkyNnFGQWVDWXRBSG5FZEpuOXcxSTJpazBDZjNMZi1CY0tuYVczQVBuR2lQZTBmV2k4NERtM1dIN1RwUUNUQ3pvUQ?oc=5"
     },
     {
      "titulo": "Inditex, en el podio de las compañías de moda mejor preparadas de cara al futuro",
@@ -286,22 +292,16 @@
      "medio": "TradingView",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kc2d6cTN1a203cHdjcldpTXJsTTk5RzNYOXlWZFc1OFhjUTBXbUFFSkprX0xfX1N0ODhod1FVa1k1bHVkT3JFeUNLNFhZbHZwNFZfNGdmUE1aNzJJX0dmVi10MGJoZ0cxMmJxSw?oc=5"
-    },
-    {
-     "titulo": "Inditex logra 2.002 M€ de beneficio, récord trimestral",
-     "medio": "El Ecosistema Startup",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdDJaN1FBMXVtcW51QnRCdHZQS0lrc1MzR2dzdGJFMW1nZnRCQjNlNlFvSjRCd1kyeFpOQ2o5bUhWSjFES3ZwdEV2ZW9iUjVUbUlaU2lDZU83cGljOFhsZFVmZEE2ZkRkUy1iMGlib3NSYWY0T0RFZGw0SDdoYXlDRWhNTXl6bGdYaFNzUg?oc=5"
     }
    ]
   },
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 18,
-   "medios": 17,
-   "tono": 0.06,
-   "lectura": "neutro",
+   "titulares": 3,
+   "medios": 3,
+   "tono": 0.33,
+   "lectura": "muy positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -312,22 +312,16 @@
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMjFNTW9DSkpHYzd1Zmo4dXhWSE1DMXNCUGh2NUx5bGFPVERnZEp5QUJ0Qy1DVDNhUHpURlJTbVQ0Qmp2YllBbkgxbnUwcmdGSDREdmQyUXdmVUFYSW8zRVBKcS1qbF9zU20wQzVzZzBTSkpjcXJQLS1BbmQ5QmRZdEhIZUdkMm1PWDlSdWdEb1gtWGtnci1JdnJOdzNNOXNVSGJaaHBzcjRmWkJTSnlMNXJHWURTMkxMZmZQOVRR?oc=5"
     },
     {
-     "titulo": "Visa Is an Established Leader That Still Enjoys Good Growth Prospects",
-     "medio": "Morningstar",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWG84ZlE5RzFOSUxtREZGN2JVdDRPb1hrcXVXT0o4OVlsUkttSnNoZkhpaW5wT25kY09QVGNLaExVU1k3Szh5QTZzMWhHOGVZTm8zc1FDX2Y4WnBkQS1fV21GRjNDdDJZekluZ0NsbTM5ZUx6V1VBM0QyNFZETTE2bk56MG5OOXhqNnF4bVM2dDZ3V05WU05UT2UzNHBzNnFkbUU4U1I2eW96RWlUaEZlRVEwTzM3T05jN2N1UnR3?oc=5"
-    },
-    {
-     "titulo": "Jensen Quality ETF Returns 0.8% as S&P Falls 4.6%",
-     "medio": "Wisevoter",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RVlFrSzJUUWxLRUwwTU5PeEJpUWFoYUczQzV2TlZnakdpakNpRmhwYjZUMGFIb21Bb19xZjNPWXNhb0NfS2ZFUTdLaW8yUWRQemQ4Mk9UMFJYaGQyVU9Vb2pYMXlPNy1vMl9zQlN5dXJhVUVtMWotVVFtN1A5QQ?oc=5"
-    },
-    {
      "titulo": "De JPMorgan a Binance: un recuento de los ciberataques que han sacudido a bancos y gigantes tecnológicos",
      "medio": "Bloomberg Línea",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc1JQTFJfRjZxcUIzWVFWcWdkZkxWaHE0SGZJUk9sdm9fZXl4dmhudUsxdGE4bDFjQWlnY3dDZVRleXBjcG5ZX28wU3BtQVNZSE1iV2kzMjlTcXRUQ2wtSC14QjYzZ2F3S0lfZExsZ05NM2F1V25VZWFvbi1oRVV0NWZLLU91dVV6WmFfZHdRVXdINC1ZaXhJQWVIOFJzeVA4Q29aYTNNczNmM3B0TTJZMjdScHlzQjNBS2hTWmtrM0RtdHRSUUpEdHhWWThTaGstUXJwVU9qbnZqblRTY1Mw0gHzAUFVX3lxTE5HblpidUFSbm9xWmVHVGhqUlk0RTc0OEpaZ1NHWVpjbXFNZ2ZHQkRuZVh0eUdyZHc4d2s2U3g5Z0pudWM5NEQzMDd3M3J4dFdwNnFmMzhGbkdxMEZ3WVNGcjhHS3dmRmc4a0FZNDVSQ1hHNGFYTUVWZ3pxcWh6SWpzRzZjbnk3blhGTGFHeElwTzZ3alVDUlFyWTJscGo4bm4yeGNua2VNN05VY0ZyQlBQQy1LWmROQU1CNWJ5RE5Uc21ycTFKT205bkNyV2ZpNzlkUXFMN0Z4LWdHdGpfZjlnc3FyZ2RVUFI2OWJKYmVfNlV6RQ?oc=5"
+    },
+    {
+     "titulo": "Las empresas que más dividendos repartieron en todo el mundo",
+     "medio": "617 News",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRWQwZXA0RmdxeHdpeHdPejRjQjNodVVlSnpZZ1pHb0hLU2tfRE54SnRjLUVWUFQwLUs0bjNGQXR6SWRYU0hyN2NpV0VUOVNBbGRhSGowWnZQYVRxRlhRX1hGOVVJNk4wQWZEbmhwUFhCXzU5RFRsTHYxMUpEVjdNcVllUU4?oc=5"
     }
    ]
   },
@@ -370,8 +364,8 @@
   "asml": {
    "nombre": "ASML",
    "grupo": "vigilancia",
-   "titulares": 44,
-   "medios": 30,
+   "titulares": 41,
+   "medios": 27,
    "tono": 0.0,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
@@ -416,8 +410,8 @@
   "unp": {
    "nombre": "Union Pacific",
    "grupo": "vigilancia",
-   "titulares": 30,
-   "medios": 26,
+   "titulares": 31,
+   "medios": 27,
    "tono": 0.03,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
@@ -462,8 +456,8 @@
   "novo": {
    "nombre": "Novo Nordisk",
    "grupo": "vigilancia",
-   "titulares": 53,
-   "medios": 38,
+   "titulares": 52,
+   "medios": 37,
    "tono": 0.15,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
@@ -508,9 +502,9 @@
   "tte": {
    "nombre": "TotalEnergies",
    "grupo": "vigilancia",
-   "titulares": 55,
-   "medios": 36,
-   "tono": 0.04,
+   "titulares": 58,
+   "medios": 37,
+   "tono": 0.07,
    "lectura": "ALARMA: revisar la tesis",
    "alarma_confirmada": true,
    "alarmas": [
@@ -581,13 +575,19 @@
   "lly": {
    "nombre": "Eli Lilly",
    "grupo": "vigilancia",
-   "titulares": 120,
+   "titulares": 118,
    "medios": 72,
-   "tono": 0.62,
+   "tono": 0.59,
    "lectura": "muy positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
+    {
+     "titulo": "El fármaco de última generación de Eli Lilly contra la obesidad supera a su actual superventas en un ensayo",
+     "medio": "Bolsamanía (vía Google)",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZklRVTJIZlBMU3VRMEF4LThUN09KNGZDQ1BHVHZZRkMzTnYzVEVMN05FWk9SRUc2ZmQzcW01eGx2QlhCaTBZazY0bFdrazZxeXpiTUhEaXJEcHhKbmdVeDNzV0xIeUE0R3ZnWVNTUE5UZ001N0NjNDdidU5hb1hHV0RobFhmaEFweWh5S3IyRmFBSjJCUWRiWUpkS0F3dWpac3BFblJQSk5JOW1hSi16aDR1SlVWM2JBWHlTX1JYbjhYX3hEN3FvZTdDTHNIVmN5Mnow0gHYAUFVX3lxTFBURkJOT0xvUE1HUWt4ZjVUTVZvTmxpd2JfN01FaWMxa3E2d1FQWC1TOWFGeGg2UDU3M1U3Y1RoUm8zRkx4X2pmVzcyWjRpS2NqWC1VR0R1YWN0N1pUMlN2bnRnWm96R2FlTkY4d2QtUDFoOS1JdTFyUHVndGVCbl9HdFN3ZzBVUXUweHVLdGJ5RDVOaXZEUC16MGVPT1MzQ2Y3cnozNVEtdkJnOGlZQWlsek1pN0JEZXdFQUFkY3VBcmhhOWc1a3BieVpYQ2F6WU5SNlZSX0RCVw?oc=5"
+    },
     {
      "titulo": "Lilly Plans Up to $30 Billion Buyback as Obesity Drug Sales Soar",
      "medio": "Bloomberg (vía Google)",
@@ -605,33 +605,27 @@
      "medio": "Yahoo",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUF9EbU5jaHg4X0lHSjZvcmRPMmJsZ0ZucXZSYlBUN1YxNU5LUXZDRDEybWNxSWhiR2dUU3lZUzY5ZWlTeG9fZjdtWjJOVE5PWmlKR1p4R1F6LUtCR1YyU0dIRTNVUjNlNjBkbGdpWmliSjJLakJEMGx6cTFlcWtXTVlDS090Y2Q0SWJMWDd3QVNqbWc?oc=5"
-    },
-    {
-     "titulo": "Eli Lilly delivers a major breakthrough in the weight-loss drug race",
-     "medio": "TradingView",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbjJtZDRzUjZFUTdEWXlhXzNnNENnd2x4emlFMzZYSmtiS1g5d0JyUkpzUHVPTVZTRS1uWUlfZE1GelJkQVdxb0JoR0RtRWxMa2lQaWJZZXo5M1h3MUtxc3F4SXFFNHFqYXhqZW9Mam0tSmEwejdwR1pGUnBZQ04tRTVZVFd1NVNqZnFjdFJyc0dqRTg4WW9Lb2l5R21VaC1PZDNyNzlpY1c2QjFqM2VIZndiRmtvRHkwc0xHSnhnQS1DV0tmSUE?oc=5"
     }
    ]
   }
  },
  "importantes": [
   {
-   "titulo": "TotalEnergies JV Signs LNG Supply Deal With Marubeni in Papua New Guinea",
+   "titulo": "TotalEnergies, Papua New Guinea partners to supply Japan's Marubeni with LNG for 15 years",
    "medios": [
-    "Kalkine Media",
+    "Crude Oil Prices Today | OilPrice.com",
+    "Offshore Energy",
     "Quantum Commodity Intelligence",
-    "TipRanks",
-    "Wisevoter",
+    "TradingView",
+    "Yahoo Finance",
     "grafa.com",
-    "marketscreener.com",
-    "www.marketscreener.com"
+    "marketscreener.com"
    ],
    "n_medios": 7,
-   "tono": 0.71,
+   "tono": 0.67,
    "alarma": false,
-   "importancia": 23,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc3dGNDFFT215ZGFtVzhmNW0zMy14Q0xtWjJ0R3h1UTJKRm8wU2hfN0ZDMnVwV0M1eXB3YmZrdF9rTVRTOS04VHBoMjVUYUM5YWktaFZfRFFTRTd5c21HUE1lUTRVWHF4ZGtqY2JjTEEyVVh4TkJaQ0FIVVY3d1g1MkFka09XRWhCRk5rVl9UZmFjVTZpNVpsUHhpNmpsX3JHdGFtS0otb2dPWmZMSzlncTBCdE96aWpNNXNhS3FOb3hzakE?oc=5"
+   "importancia": 25,
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOU2JVbjkxNWtYcURqMTdZaUNuT1ZqNEJIdDYtLTFPeVdlYjVaWV9IajlQWUxla1dpZk5kSEVIZjg1dGlDTnRJbk5JdVk4SWFadEhtNDlpVU9jUGJfM3E1Wi1yTzNUWTM1QjY3SWoycFJqUmFPZTQtT2V2NEhWWVZIeWoyS1hxdDhnSUI1R0VlYlZPd01idHlwaUxPY2JRLW9qTmJKTjNmbmRScThkYkpRb2hvTjBHVHI0Y08tanJ1bVh2TTlpME9LVXZXWlN6Q0pSSHpCdWhMalBvamV2Y1pNOG9pcGZleFU0UUo1RVBYTEFyekZ0SEdKUElObnA0dUNLcW9GaGxMNA?oc=5"
   },
   {
    "titulo": "Lilly's next-generation obesity drug tops its current best seller in head-to-head trial",
@@ -651,23 +645,39 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcV9CSFFSR1pnbWc0aHpRWEU3TmpQb214b3JkQVAtMTdiM1R5NkdyeDJmVmFDZWk1Zjg0RVI4dU5tNGRpZERNcVNFTXZnMGJ2S0RUNjVkZ3g0WUlrai1ZRHJ5ZE9YLWhwdDl0RVVnSFBRU0JqNEJ4S29ZcUFHRzV4M0lPeS1ybjFWNFBrNWZhX05pUEZmVW1EZWd2TlBzUVItMGVlYWVXZVVYa0JMaEFJaG1WTFloaGV2R0E2b0ZtTGV3RDQ2bUJoMWpn?oc=5"
   },
   {
-   "titulo": "Inditex, en el podio de las compañías de moda mejor preparadas de cara al futuro",
+   "titulo": "Economía.- Inditex mantiene el segundo puesto de las compañías de moda mejor preparadas de cara al futuro, según IMD",
    "medios": [
     "ABC",
+    "Bolsamanía (vía Google)",
     "Columna Digital",
     "Demócrata",
     "El Constitucional",
-    "Revista Capital",
     "TradingView"
    ],
    "n_medios": 6,
-   "tono": 0.5,
+   "tono": 0.67,
    "alarma": false,
    "importancia": 20,
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlNNY01rcDFZcE5jbkJ3UnBJU3Ewam5pLWdCYXQ0X2JmcVBSYWN6bHhSYlp5aENubUdreF9PbGlqcURPODdpVXRPSEdrMWszcmdJZWNyNmh4ZHJ0QVM5VlgtdlBqMjZzRUVTMC1TbUJnMnJHZWFfal9XM1A2cUxZSHdrTjcwS1o5eS1sNzlTMmRGMlgxVHhjT0pIR1FPV1VtVS0zVzlWYS1iOWvSAbABQVVfeXFMTjBiMFVTQWZxMFFNUTNBSWd1RUw0d2VfMGhHTkdlRDlielZXY2dVelEyNFhVUHJ1MFhabHFxQ3Z6WUF0R2RuSUJINWtjSkQxSlVBa1N3d3VYdjEzSTZZekc1UEU4R1IxVlkyWVhOclc3XzVSejEwbFF1dW1pcjdOZTdNLW8zdlUxREEtLVptdGgzVVlrUUFFLTh4VjJwVEt6bUZyUHkyMHlPVy16UXBGb1E?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNczdqQXVPMHh1SnhqdlhoNG1XdWNfaDNmLWl2aFJJTGtIM3U1b1dVV1I1d0s3RmM1MnRabEFaSU1PaXhGNzNjMmgzV2V0bW5iczJsYWxYb3BNcEZUbDBVbXdTM005cENERndtMTZ0VFFfRGg4MExzNkhLQ0Rpd0N5YVgzeUpMaTRTZUUyUklaUF9ncWFuMllFcXNQZkw3eTcwOEZSX1VyOER2bEU5TVpOUDBQa3BsTVk1VkMwZ3NoSnNCVGttOVVqQWhwMEw2MERqZWRfZm5xOExZY2JRRGpib2dGU2VMNmpQVjF5YXBjTzJvTHhSelMtbjhHWVVpUm83Q3A3QtIBigJBVV95cUxPa3Ricm1JWERMUWpjSlBON3JxSm1ELVVFd0hsYWVXalFVWXphbUJJMlY0NFdRSnR6dkFRR1R3Q1ZFMFdvQ0otSGtjaC0tcjJ2a1BDVllnYURRUmUyYTdqR3JSTW1nTHNCekVxZ1Z1UW9MSEJyaEpfQURoRTVfRDVZbmVLbUVURUQzaUJSNmc2Z0MtS2N2VjZqUnlCcHFoUnhhYnZiS1piQ1JScjJfTDJsMlBpd2pjdkZjYlN4MVNUdGtfNTZIaHBDcDkyNnFGQWVDWXRBSG5FZEpuOXcxSTJpazBDZjNMZi1CY0tuYVczQVBuR2lQZTBmV2k4NERtM1dIN1RwUUNUQ3pvUQ?oc=5"
   },
   {
-   "titulo": "Eli Lilly lanza una recompra de acciones por 30.000 millones de dólares y sube su dividendo un 15%",
+   "titulo": "Retatrutide — Eli Lilly’s New Triple-Action Obesity Drug Achieves 30.8kg Weight Loss",
+   "medios": [
+    "AJMC",
+    "Mezha.net",
+    "MoneyWise.com",
+    "STAT",
+    "The Korea Daily",
+    "UkrMedia News"
+   ],
+   "n_medios": 6,
+   "tono": 0.83,
+   "alarma": false,
+   "importancia": 20,
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Rd0dCakZSemNvdDBqUGRXZm9Vbjhuajc2WFRMVG1SVHd5WXcya1Q4V0ZxWi04ZVRrRmkycENyaWlZMUlYbzNBVjFFNHhsNmFmcU5iTldpNTlvUVBmRWtnUFZEMl9uWTB2NHJIbGoycWU4aUk?oc=5"
+  },
+  {
+   "titulo": "Eli Lilly aumenta un 15% el dividendo trimestral y autoriza una recompra de acciones de $30 mil millones",
    "medios": [
     "Investing.com España",
     "Investing.com México - Finanzas, Bolsa y Forex",
@@ -678,69 +688,52 @@
    "n_medios": 5,
    "tono": 1.0,
    "alarma": false,
-   "importancia": 20,
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcHBodGhkeGJiNU5iSDhFanBGLUVhdHlFc01TZ040VHlPUHlIa0lRTnZGcDdHRmRZSXlGU3BGb3lISFpYdnE1WHEzSmhSWnlRNXBqcEFfT1JYVF9RX3J4NFpHVVp2N0hFbnI1UTNBS2Z3WlFHSjJuejRKM2M3SzZVN2xqb2E3enNaOTFyTzJVQkM4ZDFUOUxlZXMxSEVvSnh3ZVZPM2h2TWctZ2pQT190LUdsTnZTTlM0S2tseEd4ZU1HOGY4bjVYa19iTng3TVU3SVE4bmNTRVh0bG9Md0tfelNYTUlNV0E?oc=5"
+   "importancia": 19,
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtdHFVMlRVblJlUUVRUEhkcnlSaDAteklDR0Y2RlliQUlKOUNuX2N4N1gydWNGQ3NIcW5nT0tCRjJRQ0RXcHZYRUhDRkE4SkllcldQUmY0ZlZUekQ3eEw0ZUZqbjZIeUNZR2VfcA?oc=5"
   },
   {
-   "titulo": "Eli Lilly Says Retatrutide Beats Zepbound in Phase 3 Study",
+   "titulo": "Eli Lilly authorizes $30B stock buyback program; boosts dividend",
    "medios": [
-    "Mezha.net",
-    "MoneyWise.com",
-    "NewsCord",
-    "STAT",
-    "UkrMedia News",
-    "WSJ"
-   ],
-   "n_medios": 6,
-   "tono": 1.0,
-   "alarma": false,
-   "importancia": 20,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGIxUGFGRnVnQ241MVB6NnFFbGpjVlVreDNBRS1uZVE5b1BLcS05TVhoNXgxSVJVUjVXdlUzZmotQ1JMWUREaXEyUmJ3TU1QVTcyVHV5eUxrTHVEVzNmakd6YVZqeVY4cFViMXZJbEd4dzVoLVFlWWUtUVlPSnN5eTI0QXA3bUVUcmZJZDJWbEY1SDVZdW12eEpTOGtib1oxOXVZ?oc=5"
-  },
-  {
-   "titulo": "Eli Lilly Raises Quarterly Dividend 15%, Authorizes $30 Billion Buyback",
-   "medios": [
-    "Briefs Finance",
-    "Gotrade",
     "Investing.com",
     "The Globe and Mail",
-    "TradingView"
-   ],
-   "n_medios": 5,
-   "tono": 1.0,
-   "alarma": false,
-   "importancia": 19,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcGlGUEZYcTBGYW5rNmw4Y2NKQUZVY1BVdVhkNVVIRndCbHBkUUN6N0FqLTBvSm04dEpLbEtRSThmRmRLSlpwckpzOWIwRmlZUnhGM0FmcUxwTnFSTWwwRnBHb1F1SDRHemtzSExMZS1WUVBBSHpIYVJVMXktUUNMbGpTRUZ0OFhOZjRwNHVvenV6bGxuRmtQS1c4cGFRRmo2cVZSa1djWUlEMHVlSEZWbU9uc3Rpaks4Y3RfeW9mM25BdUY1ajZqQQ?oc=5"
-  },
-  {
-   "titulo": "Novo Nordisk Publishes Wegovy Analyses Showing Weight Loss Across All Stages of Menopause",
-   "medios": [
-    "MedWatch",
-    "StreetInsider",
-    "Yahoo Health",
-    "grafa.com",
+    "The Motley Fool",
+    "TradingView",
     "marketscreener.com"
    ],
    "n_medios": 5,
-   "tono": 0.0,
+   "tono": 1.0,
    "alarma": false,
-   "importancia": 17,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQUx1NjQ4d0hZVHVzR2JlTnZjcXc2M0tPSnBkNE1uZGwzSUJYbXR6bkJWUXBEVlBZRWlnOTByaTRCSjVLNm8tNFByazFtcE9GVi1BVXhKcTZ6U0U4bkdXdklXUFJuelFyemNJaktJeGxJdk9lVkpKaURSVmNjc1llMVg2cTNzWUtBQ0g5dEQ5eFFXb2FrM3BlcllRUXBITmRta01rZnR3MV91ek1jVnRZTGNvd2FOaF9RZHBFTFRn?oc=5"
+   "importancia": 18,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXEtVXB5d1RGXzJKT1NkcXNiSVlab09EYmV0a21tU2F2emVFRkp0d29SMC1WYk9YVFItNWF2MXl3Skg3V1I4empleTJ1QXZfUmRJekdDZ0dnYnZhZ0JLVlFFZ2ctbTRrX0FCRFFEQVZUdzlpUnJhMEZKLXBpT3k1ZnFZNHozSm1UQ2hYSGFsUFM4QkdvUWg2OGZlUnhERmpJNEtxa2hnWENHRUNTMGVBZllUSVFzUG9mWXdTR0JKdTgwQQ?oc=5"
   },
   {
-   "titulo": "La retatrutida de Eli Lilly supera a Zepbound en pacientes con obesidad grave",
+   "titulo": "TotalEnergies-Led JV Signs 15-year LNG Supply Deal With Marubeni",
    "medios": [
-    "Benzinga España",
-    "Bloomberg Línea",
-    "Comercio TV",
-    "Sur Noticias",
-    "https://fomoera.com/"
+    "Kalkine Media",
+    "Offshore Engineer Magazine",
+    "TipRanks",
+    "Wisevoter",
+    "www.marketscreener.com"
    ],
    "n_medios": 5,
-   "tono": 0.8,
+   "tono": 0.6,
    "alarma": false,
    "importancia": 17,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPamlZNjNjLUJ5YVJaZWlQbG94cVJ4QXJSaDd1VDBJMncxazZJanVncng4WVRMbkJvUWZwLXRJbVRETl82UkJtOFJQRjNFdnZvRE03c2pjdFNaV0JlRzJNZFNZa0lEX3VCZC1Xa1VMTGlKWkNBc0Z6Y0pYOVYyOXR0V3ZsMnJtNTA2MExZYi1n?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOODg4MkdteWVIbkdYeTVibXIzS05CbkpUSi1Sc2pnY29WZjJ0RjNPTW9peUZkQ0tCY21YV3laOGpCWmtLdVdUOUw5UWl2eENxdGpCN3RydExKZWdlZTFTQlNiZ0FkTUg3alhfRjEySlR0RTdBeEpwUnBEbXltUG1mU25NaDkzSE5JTFlNNnA5S2pUenNiOVVUN01wME5QNXVTR0hNUmRnamdoVHNZNjJLQktvMjRjMUxK?oc=5"
+  },
+  {
+   "titulo": "El fármaco de última generación de Eli Lilly contra la obesidad supera a su actual superventas en un ensayo",
+   "medios": [
+    "Bolsamanía (vía Google)",
+    "Comercio TV",
+    "Forbes México",
+    "Sur Noticias"
+   ],
+   "n_medios": 4,
+   "tono": 1.0,
+   "alarma": false,
+   "importancia": 14,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZklRVTJIZlBMU3VRMEF4LThUN09KNGZDQ1BHVHZZRkMzTnYzVEVMN05FWk9SRUc2ZmQzcW01eGx2QlhCaTBZazY0bFdrazZxeXpiTUhEaXJEcHhKbmdVeDNzV0xIeUE0R3ZnWVNTUE5UZ001N0NjNDdidU5hb1hHV0RobFhmaEFweWh5S3IyRmFBSjJCUWRiWUpkS0F3dWpac3BFblJQSk5JOW1hSi16aDR1SlVWM2JBWHlTX1JYbjhYX3hEN3FvZTdDTHNIVmN5Mnow0gHYAUFVX3lxTFBURkJOT0xvUE1HUWt4ZjVUTVZvTmxpd2JfN01FaWMxa3E2d1FQWC1TOWFGeGg2UDU3M1U3Y1RoUm8zRkx4X2pmVzcyWjRpS2NqWC1VR0R1YWN0N1pUMlN2bnRnWm96R2FlTkY4d2QtUDFoOS1JdTFyUHVndGVCbl9HdFN3ZzBVUXUweHVLdGJ5RDVOaXZEUC16MGVPT1MzQ2Y3cnozNVEtdkJnOGlZQWlsek1pN0JEZXdFQUFkY3VBcmhhOWc1a3BieVpYQ2F6WU5SNlZSX0RCVw?oc=5"
   },
   {
    "titulo": "Dutch minister seeks to block MATCH bill targeting ASML; analyst urges unified EU response to US hegemony",
@@ -773,8 +766,8 @@
   {
    "titulo": "Eli Lilly delivers a major breakthrough in the weight-loss drug race",
    "medios": [
+    "FOX 9 Minneapolis-St. Paul",
     "Flow Space",
-    "LiveNOW from FOX",
     "The Daily Upside",
     "TradingView"
    ],
@@ -799,18 +792,32 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KemJlUGFFblpRejdqNGxwbWFtNDZ6c2tiTDRIdWRIMWlsNElHWG4xM2k2N1VHRl9Sek12YlI2VnphRGtqZmk0RV9xNkU5OXBWd2c4b1RqM0gxT3dwblBqdWJjTFc4V0I3TmMzQmlUdw?oc=5"
   },
   {
-   "titulo": "Japan’s Marubeni locks in 15-year supply with TotalEnergies-led JV from ExxonMobil’s LNG project",
+   "titulo": "Novo Nordisk Publishes Wegovy Analyses Showing Weight Loss Across All Stages of Menopause",
    "medios": [
-    "Crude Oil Prices Today | OilPrice.com",
-    "Offshore Energy",
-    "Reuters",
-    "marketscreener.com"
+    "MedWatch",
+    "StreetInsider",
+    "Yahoo Health",
+    "grafa.com"
    ],
    "n_medios": 4,
-   "tono": 0.25,
+   "tono": 0.0,
    "alarma": false,
    "importancia": 14,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNF9XNDlPMjQyY2wyX09uU0VQSVI3WkRhOTRDaXJaSUdEblQ1OWYzUjRJUVVKbnFRRl9FT2lWekFIQTRkRTJ4MkxpdVBhMUI2YzlMUTQ0VjViTkFZYUNHU2tpVmM3OWtGVE1hcHd2TmRqTFlBcTF6cWZhbHFTQjNwRlFUZ0xFRk9XdzFrVHZZaDkxWFFHVl9fUVVUcDhoV1ZDX1lFc2lMZGNJTWhOdFVSZTBMSFBKXzdmLS1Qb29FVUt1SmZnZlJyUE91MVFuSXdvRkN3?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQUx1NjQ4d0hZVHVzR2JlTnZjcXc2M0tPSnBkNE1uZGwzSUJYbXR6bkJWUXBEVlBZRWlnOTByaTRCSjVLNm8tNFByazFtcE9GVi1BVXhKcTZ6U0U4bkdXdklXUFJuelFyemNJaktJeGxJdk9lVkpKaURSVmNjc1llMVg2cTNzWUtBQ0g5dEQ5eFFXb2FrM3BlcllRUXBITmRta01rZnR3MV91ek1jVnRZTGNvd2FOaF9RZHBFTFRn?oc=5"
+  },
+  {
+   "titulo": "Eli Lilly $30B Buyback, 15% Dividend Hike",
+   "medios": [
+    "AskTraders.com",
+    "Briefs Finance",
+    "Gotrade",
+    "Investing.com"
+   ],
+   "n_medios": 4,
+   "tono": 1.0,
+   "alarma": false,
+   "importancia": 14,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNVRjbUo5MXVEM29GcFhWM3YyVjJzTzgteXJoMDBiTHVwbGdLX0g3NDJqcnk5V1E0QUg0Zm96Sm5SU0tTNDVpV1hUR01WOFlIdXVvNWYzNFdVZlBLMjJXWHVZbnlFOHVKX1ozR1ViNFhXc1pUVDFKTnROdTh4YnB1bW9wQTNOZ1NvcWhCWTJfeGdsUQ?oc=5"
   },
   {
    "titulo": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
@@ -825,20 +832,6 @@
    "alarma": false,
    "importancia": 12,
    "url": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
-  },
-  {
-   "titulo": "Wall Street extends the trading day, faces test of overnight liquidity",
-   "medios": [
-    "BBC Economía",
-    "Financial Times",
-    "PBS",
-    "Reuters (vía Google)"
-   ],
-   "n_medios": 4,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 12,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmNoYVFYNUZLNExjdkptakF3ZG56TTdFN0Rkck8wY2JqVENNZF9GSnZvdEw4UmtKQmc0NDlVWkNwN1Z6X01wb2h2MmJMdGx5bXh3WFVUbmVEN2M4empIQkNFSi1fSG51U053eHdfOGlzT0NGMFpJWWdaZFVqcFdmalAtRHVKOTE2azJFMzBFU1VLTGJoeDlaSWpOckxWOU1G?oc=5"
   }
  ],
  "fuentes": [
@@ -855,7 +848,7 @@
   {
    "nombre": "elEconomista (vía Google)",
    "ok": true,
-   "titulares_24h": 59
+   "titulares_24h": 57
   },
   {
    "nombre": "El Confidencial",
@@ -864,8 +857,8 @@
   },
   {
    "nombre": "Bolsamanía (vía Google)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "titulares_24h": 100
   },
   {
    "nombre": "Investing España",
@@ -894,8 +887,8 @@
   },
   {
    "nombre": "Reuters (vía Google)",
-   "ok": true,
-   "titulares_24h": 100
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "nombre": "Bloomberg (vía Google)",
@@ -974,8 +967,8 @@
   },
   {
    "nombre": "Google News: Visa Inc",
-   "ok": true,
-   "titulares_24h": 14
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "nombre": "Google Noticias: Air Liquide",
@@ -990,12 +983,12 @@
   {
    "nombre": "Google Noticias: ASML",
    "ok": true,
-   "titulares_24h": 10
+   "titulares_24h": 9
   },
   {
    "nombre": "Google News: ASML",
    "ok": true,
-   "titulares_24h": 39
+   "titulares_24h": 31
   },
   {
    "nombre": "Google Noticias: Union Pacific",
@@ -1005,7 +998,7 @@
   {
    "nombre": "Google News: Union Pacific",
    "ok": true,
-   "titulares_24h": 29
+   "titulares_24h": 30
   },
   {
    "nombre": "Google Noticias: Novo Nordisk",
@@ -1020,17 +1013,17 @@
   {
    "nombre": "Google Noticias: TotalEnergies",
    "ok": true,
-   "titulares_24h": 10
+   "titulares_24h": 11
   },
   {
    "nombre": "Google News: TotalEnergies",
    "ok": true,
-   "titulares_24h": 49
+   "titulares_24h": 52
   },
   {
    "nombre": "Google Noticias: Eli Lilly",
    "ok": true,
-   "titulares_24h": 34
+   "titulares_24h": 32
   },
   {
    "nombre": "Google News: Eli Lilly",
