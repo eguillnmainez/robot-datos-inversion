@@ -141,7 +141,7 @@ def main():
             x["decision"] = "vigilar"
         x["umbrales"] = umbrales(x, cfg_por_yahoo.get(x["yahoo"]))
         b = x["puntuacion_bloques"]
-        fuertes = sorted([k for k in b if k not in ("riesgo", "dinero_inteligente") or b[k]["puntos"] / MAX_BLOQUE[k] >= 0.8],
+        fuertes = sorted([k for k in b if k != "riesgo" and (k != "dinero_inteligente" or b[k]["puntos"] / MAX_BLOQUE[k] >= 0.8)],
                          key=lambda k: -(b[k]["puntos"] / MAX_BLOQUE[k]))
         x["por_que"] = [f"{NOMBRE_BLOQUE[k]} {b[k]['puntos']}/{MAX_BLOQUE[k]}: {b[k]['motivo']}" for k in fuertes[:3]]
         ok_n = sum(1 for t in ver if t["ok"]); tot_n = sum(1 for t in ver if t["ok"] is not None)
@@ -160,11 +160,11 @@ def main():
                               + "La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), "
                                 "revisiones de beneficios y valoración (Greenblatt).")
         x["fuentes"] = ["Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
-                        "Google Finance: segunda fuente de precio", "Lector de noticias del robot (22 medios)",
+                        "Tradegate: segunda fuente de precio, en €", "Lector de noticias del robot (22 medios)",
                         "13F de grandes fondos revisado a mano (cuando lo hay)"]
     candidatas = [x for x in filas if x.get("decision") == "candidata"]
     nuevas = [x for x in candidatas if not x["ya_seguida"]][:8]
-    json.dump({"generado_utc": AHORA.isoformat(timespec="minutes"), "fuente": "Yahoo Finance + Google Finance (nota 0-100 v3 y verificación)",
+    json.dump({"generado_utc": AHORA.isoformat(timespec="minutes"), "fuente": "Yahoo Finance + Tradegate (nota 0-100 v3 y verificación)",
                "analizadas": len(filas), "verificadas": min(VERIFICAR_TOP, len(filas)),
                "candidatas": [x["nombre"] for x in candidatas], "candidatas_nuevas": [x["nombre"] for x in nuevas],
                "ranking": filas}, open("ranking.json", "w"), ensure_ascii=False, indent=1, default=str)

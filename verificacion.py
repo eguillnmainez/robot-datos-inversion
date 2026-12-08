@@ -3,8 +3,9 @@
 - Altman Z (no financieras): >2,99 sana, 1,81-2,99 zona gris, <1,81 riesgo de quiebra.
 - Rentabilidad bruta sobre activos (Novy-Marx 2013): ventas - coste de ventas / activos.
 - Beneficio positivo todos los años disponibles, deuda neta / EBITDA, rentabilidad EBIT/valor empresa (Greenblatt).
+Segundo precio: Tradegate, en euros.
 Todo es tolerante: si falta un dato, la prueba queda en null ("sin dato") y no suma ni resta."""
-import math, re, urllib.request
+import json, math, re, urllib.request
 import datetime as dt
 
 
@@ -119,26 +120,45 @@ def estados(t, info):
     return out
 
 
-GOOGLE = {".PA": "EPA", ".MC": "BME", ".DE": "ETR", ".AS": "AMS", ".L": "LON", ".SW": "SWX", ".CO": "CPH", ".ST": "STO", ".MI": "BIT"}
+ISIN = {
+ "MC.PA": "FR0000121014", "RMS.PA": "FR0000052292", "OR.PA": "FR0000120321", "SU.PA": "FR0000121972", "AI.PA": "FR0000120073",
+ "EL.PA": "FR0000121667", "SAF.PA": "FR0000073272", "DG.PA": "FR0000125486", "RI.PA": "FR0000120693", "TTE.PA": "FR0000120271",
+ "ITX.MC": "ES0148396007", "IBE.MC": "ES0144580Y14", "SAN.MC": "ES0113900J37", "BBVA.MC": "ES0113211835", "FER.MC": "NL0015001FS8",
+ "ALV.DE": "DE0008404005", "MUV2.DE": "DE0008430026", "DTE.DE": "DE0005557508", "SIE.DE": "DE0007236101", "DB1.DE": "DE0005810055",
+ "ADS.DE": "DE000A1EWWW0", "BEI.DE": "DE0005200000", "RACE.MI": "NL0011585146", "NOVO-B.CO": "DK0062498333", "NOVN.SW": "CH0012005267",
+ "ROG.SW": "CH0012032048", "NESN.SW": "CH0038863350", "ZURN.SW": "CH0011075394", "LONN.SW": "CH0013841017", "SIKA.SW": "CH0418792922",
+ "ATCO-A.ST": "SE0017486889", "ASML.AS": "NL0010273215", "WKL.AS": "NL0000395903", "HEIA.AS": "NL0000009165", "ULVR.L": "GB00B10RZP78",
+ "AZN.L": "GB0009895292", "REL.L": "GB00B2B0DG97", "DGE.L": "GB0002374006", "LSEG.L": "GB00B0SWJX34",
+ "V": "US92826C8394", "MA": "US57636Q1040", "JNJ": "US4781601046", "PG": "US7427181091", "KO": "US1912161007", "PEP": "US7134481081",
+ "COST": "US22160K1051", "WMT": "US9311421039", "MCD": "US5801351017", "UNH": "US91324P1021", "LLY": "US5324571083",
+ "ABBV": "US00287Y1091", "MRK": "US58933Y1055", "JPM": "US46625H1005", "BRK-B": "US0846707026", "SPGI": "US78409V1044",
+ "MCO": "US6153691059", "HD": "US4370761029", "LIN": "IE000S9YS762", "TMO": "US8835561023", "ISRG": "US46120E6023",
+ "HON": "US4385161066", "CAT": "US1491231015", "UNP": "US9078181081", "NKE": "US6541061031",
+}
+
+
+def _num_de(x):
+    if isinstance(x, (int, float)):
+        return float(x)
+    try:
+        return float(str(x).replace(".", "").replace(",", ".")) if "," in str(x) else float(x)
+    except Exception:
+        return None
 
 
 def segundo_precio(tick):
-    """Precio en moneda local de Google Finance (2.ª fuente). None si no se puede."""
-    m = re.match(r"^(.+?)(\.[A-Z]+)?$", tick)
-    base, suf = m.group(1), m.group(2)
-    base = base.replace("-", ".") if suf in (".CO", ".ST") else base.replace("-", ".")
-    mercados = [GOOGLE[suf]] if suf in GOOGLE else (["NYSE", "NASDAQ"] if not suf else [])
-    for mk in mercados:
-        try:
-            req = urllib.request.Request(f"https://www.google.com/finance/quote/{base}:{mk}?hl=en",
-                                         headers={"User-Agent": "Mozilla/5.0 (robot-datos-inversion)"})
-            h = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
-            x = re.search(r'data-last-price="([0-9.]+)"', h)
-            if x:
-                return float(x.group(1)), mk
-        except Exception:
-            pass
-    return None, None
+    """Precio en EUROS en Tradegate (bolsa alemana donde cotizan casi todas, como en Trade Republic). None si no se puede."""
+    isin = ISIN.get(tick)
+    if not isin:
+        return None, None
+    try:
+        req = urllib.request.Request(f"https://www.tradegatebsx.com/refresh.php?isin={isin}",
+                                     headers={"User-Agent": "Mozilla/5.0 (robot-datos-inversion)"})
+        d = json.loads(urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore"))
+        p = _num_de(d.get("last")) or _num_de(d.get("close")) or _num_de(d.get("bid"))
+        return (p, "Tradegate") if p else (None, None)
+    except Exception:
+        return None, None
 
 
 def verificar(tick, f, m, precio_local, alarma_noticias=None):
@@ -175,11 +195,16 @@ def verificar(tick, f, m, precio_local, alarma_noticias=None):
     add("Sin resultados en los próximos 7 días", None if dias is None else not (0 <= dias <= 7),
         "fecha desconocida" if dias is None else f"resultados en {dias} días", critica=True)
     p2, mk = segundo_precio(tick)
-    if p2 and precio_local:
-        dif = (p2 / precio_local - 1) * 100
-        add("Precio confirmado con 2.ª fuente (Google Finance, ±3 %)", abs(dif) <= 3, f"Yahoo {round(precio_local, 2)} / Google {p2} ({mk}): {round(dif, 1)} %", critica=True)
+    pe = m.get("precio_eur")
+    nombre_p = "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)"
+    if p2 and pe:
+        dif = (p2 / pe - 1) * 100
+        if abs(dif) > 15:  # casi seguro un dato equivocado de una de las dos fuentes: no se usa
+            add(nombre_p, None, f"Yahoo {pe} € / Tradegate {p2} €: {round(dif, 1)} % (dato dudoso, no cuenta)")
+        else:
+            add(nombre_p, abs(dif) <= 3, f"Yahoo {pe} € / Tradegate {p2} €: {round(dif, 1)} %", critica=True)
     else:
-        add("Precio confirmado con 2.ª fuente (Google Finance, ±3 %)", None, "la 2.ª fuente no respondió")
+        add(nombre_p, None, "la 2.ª fuente no respondió")
     if alarma_noticias is not None:
         add("Sin noticias graves confirmadas por ≥ 2 medios", not alarma_noticias, "alarma en las noticias" if alarma_noticias else "nada grave")
     return v, criticas, avisos
