@@ -1,0 +1,164 @@
+{
+ "generado_utc": "2026-12-08T13:14+00:00",
+ "observaciones": 168,
+ "empresas": 63,
+ "cohortes": [
+  2023,
+  2024,
+  2025
+ ],
+ "metodo": "Prueba histórica de la nota (la parte que se puede reconstruir con datos gratis).\nYahoo da 4-5 años de cuentas anuales: para cada empresa del buscador y cada ejercicio se calculan, con las cuentas\npublicadas (se suponen conocidas 90 días después del cierre), la calidad (ROE, margen, deuda, F-Score, rentabilidad bruta),\nla valoración (beneficio/capitalización y EBIT/valor empresa con el precio de ese día) y el momentum 12-1, y se mira\nqué pasó en los 12 meses siguientes, en euros, frente a la media del grupo ese mismo año.\nLímites: no hay revisiones de analistas ni 13F históricos (35 de los 100 puntos), pocas cohortes (2021-2025) y el grupo\nestá elegido hoy (sesgo de supervivencia). Escribe prueba_nota.json.",
+ "resultados": {
+  "nota_parcial": {
+   "casos": 168,
+   "tercio_mejor_pct": 1.4,
+   "tercio_peor_pct": -3.9,
+   "diferencia_pct": 5.3,
+   "mejor_bate_al_grupo_pct": 44,
+   "anos_a_favor": "2 de 3",
+   "por_ano": {
+    "2023": -4.2,
+    "2024": 4.3,
+    "2025": 12.9
+   },
+   "que_es": "Nota parcial (calidad 30 + valoración 20 + momentum 10)"
+  },
+  "calidad": {
+   "casos": 168,
+   "tercio_mejor_pct": -1.5,
+   "tercio_peor_pct": 2.0,
+   "diferencia_pct": -3.4,
+   "mejor_bate_al_grupo_pct": 47,
+   "anos_a_favor": "1 de 3",
+   "por_ano": {
+    "2023": 5.7,
+    "2024": -12.3,
+    "2025": -1.1
+   },
+   "que_es": "Bloque de calidad"
+  },
+  "valoracion": {
+   "casos": 151,
+   "tercio_mejor_pct": 7.5,
+   "tercio_peor_pct": -1.6,
+   "diferencia_pct": 9.2,
+   "mejor_bate_al_grupo_pct": 53,
+   "anos_a_favor": "2 de 3",
+   "por_ano": {
+    "2023": -18.5,
+    "2024": 15.3,
+    "2025": 22.5
+   },
+   "que_es": "Bloque de valoración"
+  },
+  "momentum": {
+   "casos": 168,
+   "tercio_mejor_pct": 3.6,
+   "tercio_peor_pct": -3.9,
+   "diferencia_pct": 7.5,
+   "mejor_bate_al_grupo_pct": 49,
+   "anos_a_favor": "3 de 3",
+   "por_ano": {
+    "2023": 17.7,
+    "2024": 4.9,
+    "2025": 2.7
+   },
+   "que_es": "Momentum 12-1"
+  },
+  "fscore": {
+   "casos": 124,
+   "tercio_mejor_pct": 0.6,
+   "tercio_peor_pct": -1.9,
+   "diferencia_pct": 2.5,
+   "mejor_bate_al_grupo_pct": 48,
+   "anos_a_favor": "1 de 2",
+   "por_ano": {
+    "2024": 7.8,
+    "2025": -3.8
+   },
+   "que_es": "F-Score de Piotroski"
+  },
+  "rent_bruta": {
+   "casos": 149,
+   "tercio_mejor_pct": -7.6,
+   "tercio_peor_pct": 1.9,
+   "diferencia_pct": -9.5,
+   "mejor_bate_al_grupo_pct": 38,
+   "anos_a_favor": "1 de 3",
+   "por_ano": {
+    "2023": 8.0,
+    "2024": -14.7,
+    "2025": -16.9
+   },
+   "que_es": "Rentabilidad bruta sobre activos"
+  },
+  "roe": {
+   "casos": 166,
+   "tercio_mejor_pct": -0.1,
+   "tercio_peor_pct": -0.5,
+   "diferencia_pct": 0.4,
+   "mejor_bate_al_grupo_pct": 46,
+   "anos_a_favor": "2 de 3",
+   "por_ano": {
+    "2023": 6.5,
+    "2024": -11.3,
+    "2025": 7.9
+   },
+   "que_es": "ROE"
+  },
+  "ebit_ve": {
+   "casos": 120,
+   "tercio_mejor_pct": -0.3,
+   "tercio_peor_pct": -2.8,
+   "diferencia_pct": 2.6,
+   "mejor_bate_al_grupo_pct": 41,
+   "anos_a_favor": "2 de 3",
+   "por_ano": {
+    "2023": -24.1,
+    "2024": 9.3,
+    "2025": 14.5
+   },
+   "que_es": "EBIT / valor empresa"
+  },
+  "rent_beneficio": {
+   "casos": 151,
+   "tercio_mejor_pct": 8.2,
+   "tercio_peor_pct": -1.9,
+   "diferencia_pct": 10.1,
+   "mejor_bate_al_grupo_pct": 53,
+   "anos_a_favor": "2 de 3",
+   "por_ano": {
+    "2023": -18.1,
+    "2024": 15.0,
+    "2025": 25.0
+   },
+   "que_es": "Beneficio / capitalización"
+  },
+  "deuda_capital": {
+   "casos": 164,
+   "tercio_mejor_pct": 2.2,
+   "tercio_peor_pct": 4.6,
+   "diferencia_pct": -2.4,
+   "mejor_bate_al_grupo_pct": 49,
+   "anos_a_favor": "1 de 3",
+   "por_ano": {
+    "2023": 3.0,
+    "2024": -7.1,
+    "2025": -1.6
+   },
+   "que_es": "Poca deuda"
+  }
+ },
+ "fscore_y_venta": {
+  "fscore_4_a_6": {
+   "casos": 59,
+   "exceso_medio_12m_pct": 0.4,
+   "baten_al_grupo_pct": 46
+  },
+  "fscore_7_o_mas": {
+   "casos": 65,
+   "exceso_medio_12m_pct": -0.3,
+   "baten_al_grupo_pct": 46
+  }
+ }
+}
