@@ -1,66 +1,43 @@
 {
- "generado_utc": "2026-12-09T06:55+00:00",
+ "generado_utc": "2026-12-09T09:18+00:00",
  "ventana_horas": 24,
  "fuentes_ok": 39,
- "medios_distintos": 227,
- "titulares": 1403,
- "tono_mercado": 0.003,
+ "medios_distintos": 231,
+ "titulares": 1395,
+ "tono_mercado": -0.005,
  "tono_mercado_lectura": "neutro",
- "acuerdo_entre_medios": 0.04,
+ "acuerdo_entre_medios": 0.22,
  "tono_por_medio": {
-  "Expansión": -0.02,
-  "Cinco Días": 0.05,
+  "Expansión": -0.06,
+  "Cinco Días": 0.03,
   "elEconomista (vía Google)": -0.02,
   "El Confidencial": -0.22,
-  "Bolsamanía (vía Google)": 0.13,
-  "Investing España": 0.0,
-  "Europa Press Economía": 0.0,
+  "Bolsamanía (vía Google)": 0.16,
+  "Investing España": 0.4,
+  "Europa Press Economía": -0.12,
   "CNBC": -0.17,
   "MarketWatch": -0.1,
-  "WSJ Mercados": -0.1,
-  "Reuters (vía Google)": -0.01,
-  "Bloomberg (vía Google)": -0.09,
-  "Financial Times": 0.0,
+  "WSJ Mercados": -0.12,
+  "Reuters (vía Google)": 0.03,
+  "Bloomberg (vía Google)": -0.11,
+  "Financial Times": -0.04,
   "New York Times Economía": -0.04,
-  "BBC Economía": -0.18,
+  "BBC Economía": -0.16,
   "The Guardian Economía": 0.0,
-  "Investing.com": 0.0,
-  "Seeking Alpha": 0.0,
-  "Les Echos (vía Google)": 0.06,
+  "Investing.com": -0.1,
+  "Seeking Alpha": -0.29,
+  "Les Echos (vía Google)": 0.02,
   "BCE (comunicados)": 0.0,
   "Reserva Federal (comunicados)": 0.1,
-  "Google Noticias: bolsa": 0.13,
-  "Google News: stock market": 0.08
+  "Google Noticias: bolsa": 0.06,
+  "Google News: stock market": 0.07
  },
  "temas": [
   {
-   "tema": "Inteligencia artificial y chips",
-   "titulares": 121,
-   "medios": 32,
-   "tono": 0.03,
-   "ejemplos": [
-    {
-     "titulo": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
-     "medio": "Expansión",
-     "tono": 1.0
-    },
-    {
-     "titulo": "Las criptos aceleran su defensa contra la amenaza de la IA",
-     "medio": "Expansión",
-     "tono": 0.0
-    },
-    {
-     "titulo": "Su aburrido fondo de renta fija puede estar convirtiéndose en una apuesta por la IA",
-     "medio": "Expansión",
-     "tono": 0.0
-    }
-   ]
-  },
-  {
    "tema": "Bancos centrales y tipos",
-   "titulares": 103,
-   "medios": 28,
-   "tono": -0.03,
+   "titulares": 116,
+   "medios": 33,
+   "tono": 0.0,
    "ejemplos": [
     {
      "titulo": "Philip Lane: el BCE solo ayudará a Francia ante un pánico \"injustificado\" en los mercados",
@@ -80,10 +57,33 @@
    ]
   },
   {
+   "tema": "Inteligencia artificial y chips",
+   "titulares": 117,
+   "medios": 30,
+   "tono": 0.02,
+   "ejemplos": [
+    {
+     "titulo": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
+     "medio": "Expansión",
+     "tono": 1.0
+    },
+    {
+     "titulo": "Las criptos aceleran su defensa contra la amenaza de la IA",
+     "medio": "Expansión",
+     "tono": 0.0
+    },
+    {
+     "titulo": "Su aburrido fondo de renta fija puede estar convirtiéndose en una apuesta por la IA",
+     "medio": "Expansión",
+     "tono": 0.0
+    }
+   ]
+  },
+  {
    "tema": "Geopolítica y guerras",
-   "titulares": 71,
-   "medios": 17,
-   "tono": -0.05,
+   "titulares": 66,
+   "medios": 18,
+   "tono": -0.18,
    "ejemplos": [
     {
      "titulo": "La pesca de arrastre también captura sanciones",
@@ -96,17 +96,40 @@
      "tono": 0.0
     },
     {
-     "titulo": "Las exportaciones chinas crecen un 30,2% y acercan el superávit comercial a otro récord",
+     "titulo": "Más problemas para Nvidia: EEUU amplía la acusación por el desvío de chips a China",
      "medio": "Bolsamanía (vía Google)",
-     "tono": 1.0
+     "tono": 0.0
+    }
+   ]
+  },
+  {
+   "tema": "Petróleo y energía",
+   "titulares": 34,
+   "medios": 13,
+   "tono": -0.21,
+   "ejemplos": [
+    {
+     "titulo": "El petróleo cae ante las señales de diálogo entre Irán y EE.UU., con Ormuz aún bajo tensión",
+     "medio": "Bolsamanía (vía Google)",
+     "tono": -1.0
+    },
+    {
+     "titulo": "EEUU sanciona a una red de transporte marítima acusada de facilitar el transporte de petróleo de Irán",
+     "medio": "Europa Press Economía",
+     "tono": -1.0
+    },
+    {
+     "titulo": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+     "medio": "CNBC",
+     "tono": 0.0
     }
    ]
   },
   {
    "tema": "Divisas (euro/dólar)",
-   "titulares": 36,
+   "titulares": 31,
    "medios": 14,
-   "tono": 0.11,
+   "tono": 0.03,
    "ejemplos": [
     {
      "titulo": "El precio del Bitcoin hoy, 4 de diciembre: el Bitcoin desciende de los 51.000 dólares",
@@ -126,33 +149,10 @@
    ]
   },
   {
-   "tema": "Petróleo y energía",
-   "titulares": 35,
-   "medios": 12,
-   "tono": -0.14,
-   "ejemplos": [
-    {
-     "titulo": "Ares arma un 'megafondo' de 13.400 millones para financiar el auge de los centros de datos y la energía",
-     "medio": "elEconomista (vía Google)",
-     "tono": 0.0
-    },
-    {
-     "titulo": "El petróleo cae ante las señales de diálogo entre Irán y EE.UU., con Ormuz aún bajo tensión",
-     "medio": "Bolsamanía (vía Google)",
-     "tono": -1.0
-    },
-    {
-     "titulo": "La bolsa hoy: IBEX 35, Euro Dólar, decisión de tipos de la Fed, Bitcoin y petróleo",
-     "medio": "Investing España",
-     "tono": 0.0
-    }
-   ]
-  },
-  {
    "tema": "Pánico y volatilidad",
-   "titulares": 17,
-   "medios": 12,
-   "tono": -0.41,
+   "titulares": 15,
+   "medios": 10,
+   "tono": -0.47,
    "ejemplos": [
     {
      "titulo": "Philip Lane: el BCE solo ayudará a Francia ante un pánico \"injustificado\" en los mercados",
@@ -165,17 +165,17 @@
      "tono": -1.0
     },
     {
-     "titulo": "Wilson de Morgan Stanley cree que la corrección ha terminado y desvela los valores que está comprando",
-     "medio": "Bolsamanía (vía Google)",
+     "titulo": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+     "medio": "CNBC",
      "tono": 0.0
     }
    ]
   },
   {
    "tema": "Resultados empresariales",
-   "titulares": 9,
-   "medios": 6,
-   "tono": -0.11,
+   "titulares": 13,
+   "medios": 9,
+   "tono": -0.15,
    "ejemplos": [
     {
      "titulo": "Inditex convence a la banca de Wall Street tras sus resultados",
@@ -196,23 +196,23 @@
   },
   {
    "tema": "Inflación",
-   "titulares": 7,
-   "medios": 5,
-   "tono": -0.86,
+   "titulares": 8,
+   "medios": 6,
+   "tono": -0.75,
    "ejemplos": [
+    {
+     "titulo": "Las dudas sobre la prescripción pone al ralentí una avalancha de demandas por el cártel de coches",
+     "medio": "Cinco Días",
+     "tono": 0.0
+    },
+    {
+     "titulo": "La inflación industrial de China se modera por primera vez en cuatro meses y el IPC marca mínimos desde julio",
+     "medio": "Bolsamanía (vía Google)",
+     "tono": -1.0
+    },
     {
      "titulo": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
      "medio": "CNBC",
-     "tono": -1.0
-    },
-    {
-     "titulo": "China's producer price inflation eases in November amid lower oil prices, soft demand",
-     "medio": "Reuters (vía Google)",
-     "tono": -1.0
-    },
-    {
-     "titulo": "Asia’s Rice Supply Crunch Fuels Inflation as El Niño Persists",
-     "medio": "Bloomberg (vía Google)",
      "tono": -1.0
     }
    ]
@@ -220,13 +220,13 @@
   {
    "tema": "Empleo y crecimiento",
    "titulares": 4,
-   "medios": 3,
-   "tono": -0.25,
+   "medios": 4,
+   "tono": -0.5,
    "ejemplos": [
     {
-     "titulo": "Asia sube pese a la contracción del PIB de Japón y con las importaciones chinas disparadas",
-     "medio": "Bolsamanía (vía Google)",
-     "tono": 1.0
+     "titulo": "Spotify acelera su reorganización y recorta un 5% de su plantilla, unos 400 empleos",
+     "medio": "Cinco Días",
+     "tono": 0.0
     },
     {
      "titulo": "Economía.- Airbus prevé que el mercado de servicios de China se duplique y necesite 400.000 nuevos empleos para 2045",
@@ -234,8 +234,8 @@
      "tono": 0.0
     },
     {
-     "titulo": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-     "medio": "CNBC",
+     "titulo": "Spotify recortará unos 400 empleos, el 5% de su plantilla",
+     "medio": "Europa Press Economía",
      "tono": -1.0
     }
    ]
@@ -278,25 +278,25 @@
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNczdqQXVPMHh1SnhqdlhoNG1XdWNfaDNmLWl2aFJJTGtIM3U1b1dVV1I1d0s3RmM1MnRabEFaSU1PaXhGNzNjMmgzV2V0bW5iczJsYWxYb3BNcEZUbDBVbXdTM005cENERndtMTZ0VFFfRGg4MExzNkhLQ0Rpd0N5YVgzeUpMaTRTZUUyUklaUF9ncWFuMllFcXNQZkw3eTcwOEZSX1VyOER2bEU5TVpOUDBQa3BsTVk1VkMwZ3NoSnNCVGttOVVqQWhwMEw2MERqZWRfZm5xOExZY2JRRGpib2dGU2VMNmpQVjF5YXBjTzJvTHhSelMtbjhHWVVpUm83Q3A3QtIBigJBVV95cUxPa3Ricm1JWERMUWpjSlBON3JxSm1ELVVFd0hsYWVXalFVWXphbUJJMlY0NFdRSnR6dkFRR1R3Q1ZFMFdvQ0otSGtjaC0tcjJ2a1BDVllnYURRUmUyYTdqR3JSTW1nTHNCekVxZ1Z1UW9MSEJyaEpfQURoRTVfRDVZbmVLbUVURUQzaUJSNmc2Z0MtS2N2VjZqUnlCcHFoUnhhYnZiS1piQ1JScjJfTDJsMlBpd2pjdkZjYlN4MVNUdGtfNTZIaHBDcDkyNnFGQWVDWXRBSG5FZEpuOXcxSTJpazBDZjNMZi1CY0tuYVczQVBuR2lQZTBmV2k4NERtM1dIN1RwUUNUQ3pvUQ?oc=5"
     },
     {
+     "titulo": "Inditex impulsa una Cátedra Interuniversitaria de Sostenibilidad (Acción Social)",
+     "medio": "Compromiso RSE",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWhTMWZMdXpoZ1RjeHRvaG9jZ2w1X3k0aVUwTTFnU3ZDM1E1MWZQSEk1aGRlRlQwWjBza0RKR0N5b0lLX1hQRzF1eHo2SnRvQUxTTVp6YU16UTJ1VFhDLVB1bjFUY08yVlEtMTZsTmtMVmJhbFZzVmJvRTgtZWdEUk8wNEVyMGdORFJKb3hzVTVmaTU5RkZJTHFoZzFyV1RWY1JaLWR0THMxMklnNy1Z?oc=5"
+    },
+    {
      "titulo": "Inditex repite como segunda empresa de moda mejor preparada para el futuro",
      "medio": "Business People España",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNkZHV2hSek5NdXdHZVRzWXQ2eVU0RFFOMGNfbk5MOVhpNHowdGp6dHZqbkw1UzBsVUluUjJBd1pTMmxud2RTWWNEYlRLc0lYVmprWGVXWEdzaC1sUmRWUDZWZFBjYllYTGY4amtkTUxINjFKWEdGT0JsRXdqRU8zdkEtUG5hRkhMSVhpWVM5VDE5UWJnRjgzRzhKM2JVNFVidGFBbk5jY0RxVmZ0LXZzdw?oc=5"
-    },
-    {
-     "titulo": "Inditex mantiene el segundo puesto de compañías de moda mejor preparadas de cara al futuro",
-     "medio": "La Región",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMVZZc3NhWkRmb3BuVmRERnNfcE5EMU9EcTFIMHFQejNmcVFiVzFET3YzdlpnOUtEVXdzamhmRkdZVk5LalhHMHk5VjdZSmlRRS1PTkxHQkw0T0xlQ3R6S1lUbjNhQTM4WWNydTlDTU5JanlsS09tSWZlWmJMNHJjbnhOLTMwZlJHVEptUXNiQ3Zla21zbjdtdEZfa0RNdGs?oc=5"
     }
    ]
   },
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 17,
-   "medios": 15,
-   "tono": 0.12,
+   "titulares": 15,
+   "medios": 13,
+   "tono": 0.13,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -330,19 +330,13 @@
   "ai": {
    "nombre": "Air Liquide",
    "grupo": "vigilancia",
-   "titulares": 18,
-   "medios": 11,
-   "tono": 0.11,
-   "lectura": "positivo",
+   "titulares": 19,
+   "medios": 16,
+   "tono": 0.05,
+   "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
-    {
-     "titulo": "Datos clave: Air Liquide apunta a un crecimiento del 5%; RBC le asigna una calificación de desempeño en línea con el sector y un objetivo de €200",
-     "medio": "TradingView",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QUldrUE5ONUZ6cDZjVmt1Zi0yMHR4MEQwZmFGVURBaFU4V040Wkd4R2RKdEFPRW1MVVVPVXExNmhZczlDajJONDBLUEFxOW40a2FPVzhOcmJ3Z3FIbklIaHBSTFdBa09TNUR5RA?oc=5"
-    },
     {
      "titulo": "Accidente entre cisternas en el puerto de Bilbao con riesgo de explosión",
      "medio": "TodoTransporte",
@@ -350,32 +344,38 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ0RjWFZaakx6M1BSU21JSmhaSVJWMm9uaG9ZV3FodWlwOFBLVklBc1FnOGt3YUYzdmJWV3h2ZjhpZjBFcDdwWGxfYzZhQkxzRTNnaWNrT01BdEZVelFjV0xyRG5Ea2FOVk5FNU1EZklnYi1GTm9xbHpvNjZVekFaNFNuelEyWS1GNlBweGppRnhSY1JsclpEbjdHcU54V09Zbzd0eXU4bzhSemo3blc5N2NPZ3hzYjQ?oc=5"
     },
     {
-     "titulo": "Datos clave: Las entregas de Ferrari caen un 3% y Vigna defiende el diseño del vehículo eléctrico Luce",
-     "medio": "TradingView",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hS050QWN6Q3dWOFZaS3RfQ0VYQUM2WHBJZURFb1JmMkk5VTg2N0NGRGItdDF4WHVYY2tkVkFxZWZCN28ta0NGSzhfSXJMQ1RLTFZLNEVnc0JOTkUzX2tETHVOQmV0aFl4QlRiYQ?oc=5"
-    },
-    {
      "titulo": "Air Liquide advances argon recovery plans at Vietnamese fertiliser plant",
      "medio": "gasworld",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeHd5QXQ2QTBWU0p4cU1RSW5LQ0V6YUYwdnIwN25PX0ZSMUNSUkdkbU5qNDl1clFKUkdIZHFDQWFGLURaX2gtbFJCWTEwelZzbWEtbHlTOV9CcmxXcUN6WkhObERJVjhnRzBnY3Z4b0R3LVdKZ0ZRR3hDUDd5SzBDNTZIWGphUmVsMVJEcmdya2JqNmkzODlHV0xWR2pibXNYNnU5enh5UUQwS1ZaUUNfR18xdlZzcFo3dGhHbw?oc=5"
+    },
+    {
+     "titulo": "RBC Kicks Off Air Liquide Coverage at Sector Perform Amid 'High Bar' for Margins",
+     "medio": "marketscreener.com",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcHhkYWl3OXp0ZW00THJIeGtha3lha2pKREdocHdrbU5tOGJPNmZxLThySE02aU1KZDV4TElTSkRHT0VLaTVpeHljTm5XSUZ0UWR1bXVPODdoUEZRZlRDcy1KUUVGSXhUaXh0anRQVERlcElNOE5tZ3U4OC1NbTJHT2RFek9QVzhQYTdtSFNydm01ZUZGX1RBOUlTQm5MOUZFZ293YXNOWXJrN25yUnJLMjlWV25OakYwY3k1UHh3c0NUVlNKQVlsNnJJaw?oc=5"
+    },
+    {
+     "titulo": "Historique Actions Air Liquide N PF 29 - Air Liquide Rg PF29 FR001401C1A8",
+     "medio": "Les Echos (vía Google)",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORlB5UVE2MEVOWXUzZ2pkWFBQTmcyWEFMNjJfTXhSeUtwMHdndHNtLUNpNnJtSUdZMjFVcHpQYnF2bDFfREZrdFdEdjR3SlRuaThaTkRNRVcwdDFRX18wRFdzZEtuRHZWcmNaOF9XWG43ZExfMlFjdll3NXdkMExTV3FwOFRmbnFGU3Uyb1ViaUpNTU1oOGdHYzZ4YlpBOGg2bmlxaVVLSDl3dXIzOW9xeA?oc=5"
     }
    ]
   },
   "asml": {
    "nombre": "ASML",
    "grupo": "vigilancia",
-   "titulares": 40,
-   "medios": 27,
-   "tono": -0.05,
+   "titulares": 34,
+   "medios": 21,
+   "tono": -0.12,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
    "alarmas": [
     {
      "titulo": "ASML Layoffs Alert: How to Play ASML Stock as the Company Cuts Fewer Jobs Than Initially Planned",
-     "medio": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORVRMZ2Y4OHdOUU1xa0gxalBmWTJwMF9vdnE3b0ZVenhmcDdWTGZqM2ZYZXpSdXFwTkVBWHJKcENkYlpPMGw0OFFSME1rTWZVcGxJNS11bUNKcWtFeElVSTNfdWtWY0ZmNFlrWXg4ci1DeDFlTEhoQ1I3SnliaVZ6Q1BLWUpJOURZejAtUHJkRTRfei1uRHo3Zg?oc=5",
+     "medio": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcnJ1UG9SNkNpWVFrV3drZUpjcUJKRFVpdTJLNlBUZ01MZ2EybFhNekg4b3U3R3NrOUhaV0lPNFRZSUtZQ185M1ZBbGJDMkQ2SVN2dldIZDBVc3M2cXJXV2hreWtpWG1HMFcybzdMTWVjS2ZWWE5kalNvdWVVS0dFZmtPaF9uTWRWVDdUaEw5Q2Y0Q2RndF9waWMyd3Bzbm55dGQ2UFlNT3FUQzZGX2tsY09nQlFRT091WDJnSngzUkMwV0FWZkFINlpHM1B1eDJuTlY2a1Z3?oc=5",
      "fecha": null,
      "motivo": [
       "layoffs"
@@ -384,16 +384,16 @@
    ],
    "ejemplos": [
     {
-     "titulo": "La vivienda en renta como condición para un desarrollo económico sólido",
-     "medio": "El Economista",
+     "titulo": "Ocho gigantes europeos se alían para impulsar la IA y reducir la dependencia exterior",
+     "medio": "Foro3D",
      "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNalYteVJFXzNHMmkyOEZQZ3oxM1NBc0c3VTUwV1RpQ0tiX0hRMndMVDRsT291eGdCSTJvUzI2Tmg1RkhjMFpDX2hTVjZSakt5XzNtbFNBV0kwSEtHME1KalV1VVVDS0dLVVUxa1dIMVZJc0hLdHJ1RW5XWXFYTkFVRl9jekJqSFJiN3hFUnpna2NaSFNubzViNXlpTHJEOGRNUk5ROW5GTFhUeGFwUkFFV0F4MNIBuAFBVV95cUxOTUFTOTBhQ2gzdFVNV1k4WHhhVzVrYWJpc2hJSnVBcTEwM0xhQmExbnlHcmxKNGNXX3U0T1lCWkJNYWswVXN6T1BsV0NncE5lVlVjX1hoMndPaEhkNjVTMWR1X291NDZRVExLbndVc2tSZTIxazVBdHdadGlDTWVGZTAyTTJ0bnNhNGlnNTYtbXZubVJrdFF1Yk9hZXFFZ1JsbWVMVWpZazJuTVlRNXU5emdRaW1VNWNq?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDVCOUhFRHV5RTFuZTJ3RGFBMW9nOWRVTi1CSVRJcmtoY3lobDJ6RHdFb1V4eWZGcnRKRkRrS19Fb293YWNWOWZiSW1LTEk4SHBWdXFSU2lrR2NoZkF1MGczNjJmWDRLLVJJMHh5ekNFeC0yOGxJQ1pyRDh1WUJlUjhnc1diY25ILUFwT1NMYVAtOGVDNVhIUVRhdGtESDhXblJEOXhyNmRaS05QZkE?oc=5"
     },
     {
      "titulo": "ASML Layoffs Alert: How to Play ASML Stock as the Company Cuts Fewer Jobs Than Initially Planned",
-     "medio": "Yahoo Finance",
+     "medio": "Barchart.com",
      "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORVRMZ2Y4OHdOUU1xa0gxalBmWTJwMF9vdnE3b0ZVenhmcDdWTGZqM2ZYZXpSdXFwTkVBWHJKcENkYlpPMGw0OFFSME1rTWZVcGxJNS11bUNKcWtFeElVSTNfdWtWY0ZmNFlrWXg4ci1DeDFlTEhoQ1I3SnliaVZ6Q1BLWUpJOURZejAtUHJkRTRfei1uRHo3Zg?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcnJ1UG9SNkNpWVFrV3drZUpjcUJKRFVpdTJLNlBUZ01MZ2EybFhNekg4b3U3R3NrOUhaV0lPNFRZSUtZQ185M1ZBbGJDMkQ2SVN2dldIZDBVc3M2cXJXV2hreWtpWG1HMFcybzdMTWVjS2ZWWE5kalNvdWVVS0dFZmtPaF9uTWRWVDdUaEw5Q2Y0Q2RndF9waWMyd3Bzbm55dGQ2UFlNT3FUQzZGX2tsY09nQlFRT091WDJnSngzUkMwV0FWZkFINlpHM1B1eDJuTlY2a1Z3?oc=5"
     },
     {
      "titulo": "Wall Street Highlights 3 Chip Stocks Despite AI Fears",
@@ -412,9 +412,9 @@
   "unp": {
    "nombre": "Union Pacific",
    "grupo": "vigilancia",
-   "titulares": 21,
-   "medios": 19,
-   "tono": 0.1,
+   "titulares": 19,
+   "medios": 18,
+   "tono": 0.05,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
    "alarmas": [
@@ -430,16 +430,10 @@
    ],
    "ejemplos": [
     {
-     "titulo": "Las acciones de Union Pacific (UNP) parecen situarse por encima de su valor razonable tras una subida del 38 %",
-     "medio": "Simply Wall St",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdnFoVTB2N2U2Ti1YR3VCQU1VRWZLMlhyU0pnRm5OcFc5QnN4RmZQWlo0RkdraUlTV3Y5d20zVHc4WUQ5UnZReFBDTzBRZ1VvUjVpdG0zdVZ6QnZTTEt1cTNsc3RVN3YwYzlmTFc2TkpueFVRWGZQZDNOZnN1X1NvVi05UG90dVh6dmZmYmlOenpGSkZEVnJxM19ub3B1WjZUWEdFMUE2TzZ1R3cyb0pXWVEzVVBKMi1uM3B5THptVGo3NThjemJDVlVDSWdWdGYyQ3RkSdIB2gFBVV95cUxOX0YwLXZ2d2QyUDB1VEhLTG9JbGx2SW5FSHB6VmxGLTNBQXdUZndXSXVGZU42MWMxZDJhVy1qNGVpRlFPcFk5cERqQXFVSWI3R0VjbUJEYXNNUFp1MWNVMkxNZUdfQUI1ZFl0cTVOTmN5Y1B2N3FVdzlVWnVyaWNfQnVZV0NvRllpcG1WUGMtXzhSQ3M5UDd3ZGVSM01RSVNHQk1LR2d0NkZZeVhzZzhaR2s4VERmcXZGQzROWVhJUjFzOXUzM2YwNmdTTkxNSjQwY2l0X2lMLWktUQ?oc=5"
-    },
-    {
-     "titulo": "Wichita State vs Cameron Aggies » Mejores Cuotas y Estadísticas (14/12)",
+     "titulo": "Stanford vs Northern Colorado » Mejores Cuotas y Estadísticas (15/12)",
      "medio": "Odds Scanner",
      "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jMXVqVmtMa3NwcktpRnFpaHUxblFLQXJwMHotR1NFNi1QYkZKZEpNeHFEVnhoQ1UzUTlaLVlCclhwWnItRjVNM1FwQjJjMG42MnYzbGdWMXN2ZGpqbHd6c05JeHkyajJKazY0UzdZeHBKX2kwLTV3TA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yUXBoV21KaHZCRWlEdGlVaktMQ1NCMzBhX3Z5aHp6a0VvQ1RXeXR0UE9ZTXB0QWpaTm5WRnoyVkFBQXNnYy1JNDhteDFBeklrRExpUWlWLWFfU0FBUjEwdmhxQ2VrbGtkQXRLNlRYNlJqUWNjMmc?oc=5"
     },
     {
      "titulo": "Union Pacific (NYSE:UNP) Extends Its Remarkable Unbroken Dividend Record Again",
@@ -452,30 +446,40 @@
      "medio": "Quantisnow",
      "tono": -1.0,
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWU5uOFNtME9yTXJ1MXhDaElmeXpYQlFsQzNCaGo5S00tc1Njb21Fc29zbzBJWTh6U3Z4b0Z1S2YxZklJT2VEOXN4cW1OeHhEUEo3U04yVkdBdDdOamE2X1RmazNEVGhmdG85dGlvaW9sN082ZTdydEZ6SVdKZy1mWlZ2eUcxQ3ZYdDI3Y0VxYzRGLXM0YVYwcVJqSFRsR3BrQjFoWUNJMXhmUQ?oc=5"
+    },
+    {
+     "titulo": "Una mujer se declaró culpable por la muerte de siete migrantes encerrados en un vagón en Texas",
+     "medio": "Infobae",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVVB3OE5jemktVEh3V1VWUlA2M0IxTy1sR1Z6UUUzZUxrNEZ2N2Q0bEw2c0NqSTNqamJXSjRUbnJaeFBnUXFSTVNFZC1XTUpJa0lpRWVGaklrZ3pOTXEzU0E5eVZvOEJxR1BzYmlOLUM4S2lBR0NScG9kR1pfVUxScnMxUTBVWHFObEhGSDBwT0JiSUJsV2czaG9MTWdIcnFnejRyd2VXWm4wb1RRQklYNmJyckJwNjUxR3RHeGc5dTFHS0dGSnN0ZTB1eDhUVnZyOWhBZ1ZxZEZFclJROXfSAfgBQVVfeXFMTm81YWpRVDBJLUE5cnhXY2RWRWVXeHI3bXBQQjFJTDhPRzhsdVZoUmJBSDFSbl80bTdsWVFuODBrNlVSMnYwdVNLVUp5WVJMUlpoZ291STFzTGRCTHlEZ3RxQUJVLWRNWXdTZVFQVGFpZEdmQ0h0aHR0NmNVRHJTX3ZES3Jhc3dYTGUzcjREZlZ3Q3RpWWE2Q0xuOGdnbURBaUJkVnFPWTZjM1owU3lmSFN5clNKSUlSdW9jSTJIa29zejdLRDdvc2c3enpIV2Y1UmNUSlJFc0IxOVc1VkNtcExWcnpWb3BrRFNDTUotUXQ2T1pZSnB6YUg?oc=5"
     }
    ]
   },
   "novo": {
    "nombre": "Novo Nordisk",
    "grupo": "vigilancia",
-   "titulares": 39,
-   "medios": 30,
-   "tono": 0.1,
-   "lectura": "positivo",
+   "titulares": 40,
+   "medios": 31,
+   "tono": 0.03,
+   "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
-   "alarmas": [],
+   "alarmas": [
+    {
+     "titulo": "Novo Nordisk Faces Investor Skepticism Over CagriSema as BofA Downgrades Stock",
+     "medio": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRV9ySW1QVjJoSDA5RS1jcUNsVTBVUHF6MzRMOFFlbFNhSTBoNXZBUnM0S0NzUnh4cTNqYTVhblEyeXZMRExnTENMT3c4OTFQU2prUEZJVmdaOElzZF9ZeUZHUHpmSVpxTVNEV2wwb0g5ZldKZktzc3RwUlRaSUZ2WWJJWG9wTDM3MG9HS3VLS2Q2ZXhheHBKNk43bVJFbnNEZnBCYUtJVkExX1MwaGtVeVE2UVZaU0JpLVh6N2VCSkN4b3RLcWJYb1NGZ1QxODM5Y0lHa0h5ZWN5MnFmZzhlU0dUbEE?oc=5",
+     "fecha": null,
+     "motivo": [
+      "downgrade"
+     ]
+    }
+   ],
    "ejemplos": [
     {
      "titulo": "Jyske Bank eleva a 'comprar' Novo Nordisk: ve potencial para un mayor crecimiento en 2027",
      "medio": "MarketScreener España",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNak91UXNWbllTR1FoM2hNd0NCVG90NFcwWjlUX0F2Um5iNUdDWWhnUkNYdjRXU3JQaVZsTGtwa09fZ05INkRXdlZFaVEyWlhxMkl4R2dSbmgzTExqWkxmcVlpWGZUajBYRGR3RU9qekRqVlB2TFpTSnM1MzVuRmQ3dF8zRWhHaFNhdE1KWHVuMzYtNDBFTHRSX1pkVlJCaTJyZlRxNDZQa1l4QlBLWDBSQl9aLVpIWFYzZlN6RWNQamp6eHJ0VVVqLXItQ1J0anZCM3RNRGlXX3lldw?oc=5"
-    },
-    {
-     "titulo": "Datos clave: Resultados de semaglutida, píldora en India para 2027 y recompra de acciones",
-     "medio": "TradingView",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmZDJTUEZkNVlXV0hPOFc2Ny0tZzRxUGFZLVpTcmhXdXJVbGZBTTNqZUlBOXdPaTZSdTFaRXR6RUdfb21KRVA5eFI4bGFGV3hsYkU3c2pYS09DSktfR0R2Vk1abGswbU1xM1Q5Z0tR?oc=5"
     },
     {
      "titulo": "Récord digital para la Copa Davis en la Final 8 de 2026",
@@ -488,27 +492,24 @@
      "medio": "kalkine.ca",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNb3plRjlOcHM5WTRVZzU3S1I5eDRFaU94M1JNRmJLWWQ5N3JpUk1KMTg3UkNvOERUS05UX3pRVk9zeUt2R2NFZDl6NXgtY1Vxd1lQOVo1OUkxZkdwdjY1WEdWa0JKdGJ3MzVHRnNPWWpiYnFDdUk4ZjY5c0owbTI0dGlMZUFPVDJoT3VlWVFWQUl6WUcwSjdrZGtzUzV2RnV0S3VfLU0yWk5QdmtCTG1uNTR3QTRYRkpfbF9UaVdvTTI3SUVRcTNMS3NKYjFyVHBvdVFnVjAxbTlkcENidHVxTUFjOEpIeTBFRTgwU3ByRklPTldneGxGaTNLWHRxRnEtbGtsU3M5ek5INVNtU1JIeEZ6UDhHV0NLa3NYQVJmWnNVZw?oc=5"
+    },
+    {
+     "titulo": "Jyske Bank Raises Novo Nordisk to Buy, Sees Potential for Stronger Growth in 2027",
+     "medio": "www.marketscreener.com",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS0NldktCVUtkQXYxUl9LcVdtOUhfcUppcXduTDVoUmVBb2VWN0lZMTVTUUtMcFJOYnFVcU9CNHpaTW5uN0ZEeUhRUVlUUGZVaXlya3NjVUd2Uy0yYjF0SHBWVGlsUWRDWW5uWGYtTXk0ZmR3bm5OWTh2ZW1KbEZ6aWZZNHdLTVRkeDE3RFBIdlczT21rU3FnV3A2SjZkUm40VGtMVFdJWXhkX1hQQVItSlk0QUpQOXBsZmNXV0hFN2ExQkV0VDNwMVYxOENZQQ?oc=5"
     }
    ]
   },
   "tte": {
    "nombre": "TotalEnergies",
    "grupo": "vigilancia",
-   "titulares": 73,
-   "medios": 48,
-   "tono": 0.11,
+   "titulares": 57,
+   "medios": 44,
+   "tono": 0.19,
    "lectura": "ALARMA: revisar la tesis",
    "alarma_confirmada": true,
    "alarmas": [
-    {
-     "titulo": "Key facts: RBC downgrades TotalEnergies SE; Papua LNG stake seen at 20%",
-     "medio": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTWhucHIyM3J0MDhpTzdLTl9nOG9vUVdMVkVxU0t0M1VFMWdDSW1tTlYtUlp4UEFXYzFvc1JINnNoMEg2R2Fhc3pWeFpCY3p0MzhCWEotRFlYVk1OZ3R5N0swb3BFTVJ1Y3c0ZUtCTTVoWVplNFBJdUZOT0RCYmZlRFZpX1VvemFaanNrNEV2UHlYdDZOaUhFd3NERXQtTVVpZDB1ZU5LNnJnUTQtd1g2VUJ3QmZjVVhIeWV4ZDA3YVh5bTNacHJMNFN3?oc=5",
-     "fecha": null,
-     "motivo": [
-      "downgrade"
-     ]
-    },
     {
      "titulo": "COMESA opens competition probe into OLA energy’s 100% takeover of TotalEnergies Ethiopia",
      "medio": "Capital Newspaper",
@@ -525,15 +526,6 @@
      "fecha": null,
      "motivo": [
       "probe"
-     ]
-    },
-    {
-     "titulo": "TotalEnergies warns of German wind freeze and lawsuit over rule changes",
-     "medio": "The News International",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlF6Y3hzc2l1aHFWMS0wZHpta25icjc2elJMRk0tTWVKZGkwTXJhenB6WHZCczdxaWxuTVJTU0RWSi11dS1lOHFRUkIzdHl6Tmp5a0thOVVhdzNXSFBwQWR3UnR4U2Q5SDlNUy1XaXBYc3BReUNmeVJtVVZCU05XRzNFeG9FOUlIR1VSc3JLMjE4aHlXallpamVZRUY1TFFBdnZyVzk2SkNMNEJCVVAweE1lWdIBrwFBVV95cUxNdUk2V3Blb243MF9SZjhZbUpteWJsQnVtZTlmQUxjV2NaUHc2Vmp0S1VjME5sME5NN2hNYUVTVkFqek9rWmRFc1JNQnNzWGx6Y0txTzd5T0pic3ZLMHZ4UElUd3FwNFFVSWJ2bUZDQzNsQndraTBRVmVheFpyTmhUV1NUSzVNU1RaNm00ejk0cjNzaFlEMkxtalJzMGxTZGgzMzJkSHY0MVNIa1A3WGNV?oc=5",
-     "fecha": null,
-     "motivo": [
-      "lawsuit"
      ]
     },
     {
@@ -554,31 +546,31 @@
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvZ1Uxd1l3NXp4bHVTeXF3cnpXekpOYUVNbHF0cjlRUDItTlBiYUtjR3huVHFYSHlDY0NZX0lJNEJVMkVfanQ4YTZ4MzNRTmRNRnVOcXRjeFRtR21hX3V4dHBOZkNFSW5ENmxWcHNUWXIzVnlza2JoeTZn?oc=5"
     },
     {
-     "titulo": "Datos clave: RBC rebaja la calificación de TotalEnergies SE; prevé una participación del 20% en Papua LNG",
-     "medio": "TradingView",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtVTNRYi03RGU3T0Z4aW8xNWhwOXVEeWVfM3ljc1FNRWdJdXgydFRzek5pUlJPM05SeFpxQ1ZKandCZHE0Tk9LNVpXeWphVm5zRG9aVGhSSUxvRm1xOXBmb3FRUC1aZDFMSDJrTg?oc=5"
-    },
-    {
-     "titulo": "TotalEnergies podría congelar licencias eólicas en Alemania y amenaza con acciones legales",
-     "medio": "Investing.com España",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYTg4ejd6VUptZTA3cktyMUVzNm0yZmhNel9CUGZ5SVpoMUhuYWlxcDl5OUltT0NPLTVfZ2t3NGItT2c1YnZGcDdvWV9yMG5UakR6TXJyYlNvZnBEeVpLS1RYQnBhZDVWU2lMcVgtOUhmODZOS0FBVU04M1lBZndUdFNkdXljWVFEUXlKZ2Nkdm9VQUsybm45REhPZ29NU1dRV0wwWEJUOW96VU05aUNGUWpXSUpmYklKaEg1dUFkYXhuTm1PUmNQOXlZTnNHbDBZcGRCb3NvejdyTmFjaGJSeFY0R2ZwQQ?oc=5"
-    },
-    {
      "titulo": "TotalEnergies EP Gabon: beneficio neto de 17 millones USD en el tercer trimestre de 2026",
      "medio": "MarketScreener España",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWW45eFNJaHZ0cHREdEpjWHd3Qmk5SVNoYkFESmJRaFg2TXRUckpfWjVsR2xkRGRheDNjVENFMnpMNkxRc0ZLdGx3OXVmYnpwR0hCd1lqLUJtUGFGaTdfbW9vc3VyTmtmSVhabXRsZlJfY2JPX0szQmpKTWFhU2dWNk9wYmxqdVZsVVdEa1dieVpaeUlveVpPREVxYkFEUFVodmZmREJqTEQxUTJoVmd0WXBmT0xDclRKWVJMYXZ6SVU4RFg5VDBCYThpa3ctNk5TOGtubkpxMTVDSW8?oc=5"
+    },
+    {
+     "titulo": "TotalEnergies Sees Strong Oil Trading Even as Gas Weakens",
+     "medio": "EnergyNow.com",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRGdGMml3NDZoaGZyS1M0MlZKMDhIRDBIOEJxQ01tX2VHM3FQYzMxeE9XNE5QNEtlc0UxTTU1S0ZXbi1wMUNNNldrOVVqb1BQeXNpeGs5Nm5tcDUtaVJ6UjR2ejVPT0gtT21OU3ZENnZvRHBXQkFqdk1ZeHhZaWNqb1NGWGRMVDBnZlliaFN3akxwZw?oc=5"
+    },
+    {
+     "titulo": "TotalEnergies (ENXTPA:TTE) Secures 15 Year Papua LNG Supply Deal",
+     "medio": "Yahoo Finance",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWEJHdTNoSnRXOWdELWJDdk1ESEM5d1FzT3QtOWw5U2lHVG9oS2cyY0FyVXdGVWxVMWZtYkEzUll3dGZlQXJNZF9NcmE0cWNKa0tWMEZyNVRWM21VS0NoYlFXQ015dDQwQlJLOXBpYm9YUXV1ZE5zX3NpR3QzTDNmVEdsNktqUXRoNENCVWtidHhuNkFnR3RN?oc=5"
     }
    ]
   },
   "lly": {
    "nombre": "Eli Lilly",
    "grupo": "vigilancia",
-   "titulares": 98,
-   "medios": 70,
-   "tono": 0.37,
+   "titulares": 95,
+   "medios": 68,
+   "tono": 0.39,
    "lectura": "muy positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -612,24 +604,6 @@
  },
  "importantes": [
   {
-   "titulo": "TotalEnergies (ENXTPA:TTE) Secures 15 Year Papua LNG Supply Deal",
-   "medios": [
-    "Crude Oil Prices Today | OilPrice.com",
-    "Kalkine Media",
-    "Offshore Engineer Magazine",
-    "TipRanks",
-    "Wisevoter",
-    "Yahoo Finance",
-    "grafa.com",
-    "www.marketscreener.com"
-   ],
-   "n_medios": 8,
-   "tono": 0.75,
-   "alarma": false,
-   "importancia": 26,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWEJHdTNoSnRXOWdELWJDdk1ESEM5d1FzT3QtOWw5U2lHVG9oS2cyY0FyVXdGVWxVMWZtYkEzUll3dGZlQXJNZF9NcmE0cWNKa0tWMEZyNVRWM21VS0NoYlFXQ015dDQwQlJLOXBpYm9YUXV1ZE5zX3NpR3QzTDNmVEdsNktqUXRoNENCVWtidHhuNkFnR3RN?oc=5"
-  },
-  {
    "titulo": "Economía.- Inditex mantiene el segundo puesto de las compañías de moda mejor preparadas de cara al futuro, según IMD",
    "medios": [
     "Bolsamanía (vía Google)",
@@ -647,38 +621,40 @@
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNczdqQXVPMHh1SnhqdlhoNG1XdWNfaDNmLWl2aFJJTGtIM3U1b1dVV1I1d0s3RmM1MnRabEFaSU1PaXhGNzNjMmgzV2V0bW5iczJsYWxYb3BNcEZUbDBVbXdTM005cENERndtMTZ0VFFfRGg4MExzNkhLQ0Rpd0N5YVgzeUpMaTRTZUUyUklaUF9ncWFuMllFcXNQZkw3eTcwOEZSX1VyOER2bEU5TVpOUDBQa3BsTVk1VkMwZ3NoSnNCVGttOVVqQWhwMEw2MERqZWRfZm5xOExZY2JRRGpib2dGU2VMNmpQVjF5YXBjTzJvTHhSelMtbjhHWVVpUm83Q3A3QtIBigJBVV95cUxPa3Ricm1JWERMUWpjSlBON3JxSm1ELVVFd0hsYWVXalFVWXphbUJJMlY0NFdRSnR6dkFRR1R3Q1ZFMFdvQ0otSGtjaC0tcjJ2a1BDVllnYURRUmUyYTdqR3JSTW1nTHNCekVxZ1Z1UW9MSEJyaEpfQURoRTVfRDVZbmVLbUVURUQzaUJSNmc2Z0MtS2N2VjZqUnlCcHFoUnhhYnZiS1piQ1JScjJfTDJsMlBpd2pjdkZjYlN4MVNUdGtfNTZIaHBDcDkyNnFGQWVDWXRBSG5FZEpuOXcxSTJpazBDZjNMZi1CY0tuYVczQVBuR2lQZTBmV2k4NERtM1dIN1RwUUNUQ3pvUQ?oc=5"
   },
   {
-   "titulo": "TotalEnergies, Papua New Guinea partners to supply Japan's Marubeni with LNG for 15 years",
+   "titulo": "TotalEnergies (ENXTPA:TTE) Secures 15 Year Papua LNG Supply Deal",
    "medios": [
     "Crude Oil Prices Today | OilPrice.com",
     "GuruFocus",
     "Offshore Energy",
-    "TradingView",
+    "Quantum Commodity Intelligence",
+    "Seeking Alpha",
     "Trend News Agency",
-    "marketscreener.com"
+    "Yahoo Finance"
+   ],
+   "n_medios": 7,
+   "tono": 0.86,
+   "alarma": false,
+   "importancia": 23,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWEJHdTNoSnRXOWdELWJDdk1ESEM5d1FzT3QtOWw5U2lHVG9oS2cyY0FyVXdGVWxVMWZtYkEzUll3dGZlQXJNZF9NcmE0cWNKa0tWMEZyNVRWM21VS0NoYlFXQ015dDQwQlJLOXBpYm9YUXV1ZE5zX3NpR3QzTDNmVEdsNktqUXRoNENCVWtidHhuNkFnR3RN?oc=5"
+  },
+  {
+   "titulo": "TotalEnergies Signs 15-Year Papua LNG Supply Deal",
+   "medios": [
+    "Crude Oil Prices Today | OilPrice.com",
+    "Kalkine Media",
+    "TipRanks",
+    "Wisevoter",
+    "grafa.com",
+    "www.marketscreener.com"
    ],
    "n_medios": 6,
    "tono": 0.5,
    "alarma": false,
    "importancia": 20,
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOU2JVbjkxNWtYcURqMTdZaUNuT1ZqNEJIdDYtLTFPeVdlYjVaWV9IajlQWUxla1dpZk5kSEVIZjg1dGlDTnRJbk5JdVk4SWFadEhtNDlpVU9jUGJfM3E1Wi1yTzNUWTM1QjY3SWoycFJqUmFPZTQtT2V2NEhWWVZIeWoyS1hxdDhnSUI1R0VlYlZPd01idHlwaUxPY2JRLW9qTmJKTjNmbmRScThkYkpRb2hvTjBHVHI0Y08tanJ1bVh2TTlpME9LVXZXWlN6Q0pSSHpCdWhMalBvamV2Y1pNOG9pcGZleFU0UUo1RVBYTEFyekZ0SEdKUElObnA0dUNLcW9GaGxMNA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZlVaUmR5b0dEeW55aHlGeElJTnlPUTd4RUR6aU9vVGxUVW84T0ZnaHRFWklUTGxyOHY4UkZseWM2V3MzeHBRVWJFYi1QcWkxVkwxeGwxMzZaQUNVamxkVXhULVQ5UXhtb3JkemhXci1zcXJ6d093TlFKdlJZbHRtMkdHbUJ4UFVINDY3Rm5VaUdZdnMyRFgw?oc=5"
   },
   {
-   "titulo": "Novo Nordisk reports Wegovy weight-loss results across menopause stages",
-   "medios": [
-    "MedWatch",
-    "StreetInsider",
-    "Yahoo Health",
-    "grafa.com",
-    "marketscreener.com"
-   ],
-   "n_medios": 5,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 17,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYWlpUmxfQzRFdzFvZUV4cG44Rjd4d2N3aXh5VkJWY0dnMW4ydVdBYk5xS1dXQWNoVTBrVzgwN05CZUJlZ1o5ZldwbmF1R1lTT1VYck91dk9ZeVZ5bkhiQUg1V2JJQzVWa3VScVNaSUVIX3VWZGFmZ3VzeURFbDF2SnEzWTQtRmQ0Z1h2dDh2bDN6UnNESHV0LV9YUQ?oc=5"
-  },
-  {
-   "titulo": "TotalEnergies Threatens to Sue Germany Over Offshore Wind Reform",
+   "titulo": "TotalEnergies could freeze offshore wind licenses in Germany",
    "medios": [
     "Crude Oil Prices Today | OilPrice.com",
     "Dosya Haber",
@@ -689,16 +665,16 @@
    "tono": -0.25,
    "alarma": true,
    "importancia": 17,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPODBzNHp1UzEwR0ZoMEdqWG05TUU4NmhjQ0lJYkhnRHdMeGo0WUJfSmQtRjBwVDdFaGRIN0lLb3JUbHFEWVFoQ2R5Q3BLUWRYdjVtLU83ZzNGYktMOEhadUJxb29iU0luLUpFWmxGQ1prMEtRY21heG0zMkxPVUVWU3FuRnNPeUZKbXN6RmtMRzg5SXBjQnlZYjFUa2gtT192aDRlb1hlNHVac0pqazJKcTRIc1k4a3lkTUYyONIBwgFBVV95cUxQcUlwOGJzYmpjZEVCeUcyNEg2aXpXYmtkYzN3M2g1b1FNRGpxZF91SXZaYXFfemdhNndYUTg4QmgxMXpxWFVXS2lsd29jVjJYRUpLdXlZUkozNmJmbjVfSkc2ckN0S05iWVlmZGlvODA3RDVTalVJNmROWjlwbWVueXJDeVlxekN0OFBoekgwM0xFZzNnOFdOSVo4ZFd2MWk4RXJQOWF5WlRyQVpzN3habGRySmVQUEN4WENGYWgtSVh5dw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xV1dXNEE0bVVDQllrYmxGcTRBaU1lRkM4bXI2MGktSzRGZHBFZnVJRUlOclRWalRPLUd0Mzg2aHc1UXNPTm8zSDdfOFF1VktrejVpU2U5bUdpZGY3YjlieFZFQU1rSEVham12SVJRVEE0cWt0?oc=5"
   },
   {
    "titulo": "Eli Lilly's experimental weight-loss drug outperforms Zepbound in clinical trial",
    "medios": [
     "24/7 Wall St.",
+    "ABC News - Breaking News, Latest News and Videos",
     "Business Upturn",
-    "Newser",
-    "Scripps News",
-    "Trefis"
+    "EMJ",
+    "Scripps News"
    ],
    "n_medios": 5,
    "tono": 1.0,
@@ -707,7 +683,21 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTWZKd3JYTV9VZlpsZXNxZi1ES09DZU5xaHRBLW5nYkZsUGJqYmJoTG5FT0FQaXRqbVpza2pjU1JwNE5fRDVjLWRhVGRiWTd3dHlEeGVWQ19YcDNCRmQxZFRKVmNMajRKa19CRTFjT1JzVXNuMm1mNFZ5cHBKbVZtYnNaSWRndk5Da1YtUjV3ajEzZGdSTVdaRWRGX0VoOGpzRll5YmlGUGljQXN4dzBEMmNGaXQxaDFpbnIxbWljR1E?oc=5"
   },
   {
-   "titulo": "Congress on track to pass export controls blocking Nvidia and ASML sales to China",
+   "titulo": "Inditex repite como segunda empresa de moda mejor preparada para el futuro",
+   "medios": [
+    "Business People España",
+    "Merca2.es",
+    "Modaes",
+    "TradingView"
+   ],
+   "n_medios": 4,
+   "tono": 1.0,
+   "alarma": false,
+   "importancia": 14,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNkZHV2hSek5NdXdHZVRzWXQ2eVU0RFFOMGNfbk5MOVhpNHowdGp6dHZqbkw1UzBsVUluUjJBd1pTMmxud2RTWWNEYlRLc0lYVmprWGVXWEdzaC1sUmRWUDZWZFBjYllYTGY4amtkTUxINjFKWEdGT0JsRXdqRU8zdkEtUG5hRkhMSVhpWVM5VDE5UWJnRjgzRzhKM2JVNFVidGFBbk5jY0RxVmZ0LXZzdw?oc=5"
+  },
+  {
+   "titulo": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress",
    "medios": [
     "Bloomberg",
     "Crypto Briefing",
@@ -718,34 +708,46 @@
    "tono": 0.0,
    "alarma": false,
    "importancia": 14,
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQXzJMUlAzVS1jRjd6bzhQYzBoMk5EVjlXQjFoWlhVQl8ydUVkR0VkYzNvZmtyd25iYTdyRnpCYTZlcU9IQ0tYM1AtNFJVX2hoM0xrdklpZnNMQ0RfT240QkdKVTFDYVcxcFFCazRWRlFJYWFvYjhFeF9mUmNNbERfUmttcnNjdUtDZTA3YWdRb0pIV0JhRmdra01oM0JoUy1wN2NtbzF3?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5"
   },
   {
-   "titulo": "COMESA opens competition probe into OLA energy’s 100% takeover of TotalEnergies Ethiopia",
+   "titulo": "Novo Nordisk reports Wegovy weight-loss results across menopause stages",
    "medios": [
-    "Birr Metrics",
-    "Capital Newspaper",
-    "The EastAfrican"
-   ],
-   "n_medios": 3,
-   "tono": -0.67,
-   "alarma": true,
-   "importancia": 14,
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTW85eWwycklvMkd2MnVrRV9LRElxeUtsV1pQMVVZMTdNd25RdXN5RUhmT3BKcFBLaUR4bUM0c3BZRjJjSHk4d1dGR1ZGSWM5Tm9FRGdvV0U3SkE1SURiSDVlUDI1OG0xbEFTeVVXbFZQY3VkVkh3NTFmczRmZWdSOWRBd0lydVpJN2M0X1UtOXMxVjlURnJqSk1ZNXE4X0FJTGlBN3BnLXJIcll0dFFFa2lTcDVUS1Z3Z0pvcTVBLXlQWG5J?oc=5"
-  },
-  {
-   "titulo": "Eli Lilly Reports Trial Results for Next-Gen Obesity Drug Retatrutide",
-   "medios": [
-    "NewsBreak: Local News & Alerts",
-    "The Pharma Letter",
-    "news.sbs.co.kr",
-    "아시아경제"
+    "MedWatch",
+    "StreetInsider",
+    "Yahoo Health",
+    "grafa.com"
    ],
    "n_medios": 4,
-   "tono": 0.25,
+   "tono": 0.0,
    "alarma": false,
    "importancia": 14,
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9INGkzUWhHT0VsWS10eVhpdFV1N0xmTGlVSjlaTjNvek80bURocXBUTGJTb211Nkk3cGx0dmdHa2JsLTZSeXZUWnd4R25sX3RmSzZnT0luTjE4d0N0ZzZzT19yM0hXZjNJdjg4THpn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYWlpUmxfQzRFdzFvZUV4cG44Rjd4d2N3aXh5VkJWY0dnMW4ydVdBYk5xS1dXQWNoVTBrVzgwN05CZUJlZ1o5ZldwbmF1R1lTT1VYck91dk9ZeVZ5bkhiQUg1V2JJQzVWa3VScVNaSUVIX3VWZGFmZ3VzeURFbDF2SnEzWTQtRmQ0Z1h2dDh2bDN6UnNESHV0LV9YUQ?oc=5"
+  },
+  {
+   "titulo": "RWE and TotalEnergies combine three German North Sea wind projects into 5 GW offshore energy hub",
+   "medios": [
+    "Baird Maritime",
+    "Energies Media",
+    "Investing.com",
+    "Splash247"
+   ],
+   "n_medios": 4,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 14,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakUtWDlGR19OMjEyaEppT29uQlFKM3VYV1BlVU12WU52bnhHenowUW9Md1k1cG1LN2lWTU91aHBVVUFyVlZfaFlSODZnbXZiVkVHX1pyWDZ4OVBKY2d4Zjk4Wjk2eW9nLTJmb0FrcU4tYm9reVNaaGJDM3ZUQWJNWA?oc=5"
+  },
+  {
+   "titulo": "Noticias filtradas por Video Extendido 14025429",
+   "medios": [
+    "elEconomista (vía Google)"
+   ],
+   "n_medios": 1,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 12,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MYWhwdlNRclg0WVJoRmZPMGdwcC1wV3dOSnRHb1B1WFA3UWpOSTRHbDdRYlZGSm9Sbzh5WkZ0WTE3V1I3RE5KclljbHROMzFWMXFTZzJrYm9hVXI1U19oNmFSY3U2WG5BYk1MRkNRUEZjZklYRlBQRw?oc=5"
   },
   {
    "titulo": "JP Morgan maintains Eli Lilly at Overweight, raises price target to $1750 from $1650",
@@ -761,7 +763,7 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU3dQR2RBUUpkeTFvTlNzdGI1Y0lWY3dyQkx3VHlIWWpxNVRsaVoyeUd3aXNYZFIxRTBlVXlTMHhOTkJuem1kV2htOFhQcWlFWWE0VXpZbTdLTTBBLWV2dGNMb1dmRkZ3Um90X2hCQlljMFpFUGNOR2MxQW81T3hIaXpjSURKNERuY1FmZnljSmVQakFaS0ZqOFdxOEphUEZjVmJoMUkwZ2lYRzJoYlp5YUtzTUZ3Q19rYnFfU1JwSW1JcHRnUk12djJZUFBMZjZpRnNOTGpTYWUzV0E?oc=5"
   },
   {
-   "titulo": "Noticias filtradas por Video Extendido -14025205",
+   "titulo": "Noticias filtradas por Video Extendido 14025446",
    "medios": [
     "elEconomista (vía Google)"
    ],
@@ -769,33 +771,18 @@
    "tono": 0.0,
    "alarma": false,
    "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfaktsMnFwVjBscGQyVWNwaEVXdkIyNGF1a1NrNGlEbi1qQ1ZVOUpHY2xSaWFrOUo2RTdpT3ZNM0pWV1BtV2tvN1M3MUxFWW1kNUE2Zmxna0xrWEx5a0pnRHZ1bHRBTTZ1bndtVzhTUEdmdXIzMXFaNkJn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94RmVCbDVjYTVFVURhOUtMTG95N2ZyS3U0aUtZX3BGaGo0XzNXeFQ2OXpqbzdianhEX0JRTEJ2enN4S1g2U1IzX1dfVnA0LTZqZnRQX1RwVTNDdmVQdUtmS1Fpa3BfUDUyb09QX0tjUTR4UktrRFd6SA?oc=5"
   },
   {
-   "titulo": "VÍDEO: Economía/Bolsa.- El Ibex 35 abre con una subida del 0,62% y conquistando los 19.600 puntos",
+   "titulo": "Listado de noticias para la categoría Ultimas noticias - 2026-12-08 - 4",
    "medios": [
-    "Bolsamanía (vía Google)",
-    "El Periódico",
-    "Europa Press Economía"
+    "Bolsamanía (vía Google)"
    ],
-   "n_medios": 3,
-   "tono": 0.2,
+   "n_medios": 1,
+   "tono": 0.0,
    "alarma": false,
    "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTE5UdnMzdEhTcGJYVXVTcWFnUzRxejZ6bkFjZHdjTlAtbGJnQzRPVEN0V0UtR2hNLUtiYU5tUE5yTXpBNVhXaUtnaXdlNzlERUZ4ZkxQNEx6Umdlc2FseWNtX1JUZlJ4b215bkFWVUVWMTFYQWJId2pIRC1rVGpEY2ZCUVB0T3VTaGNGTzRjZF9xQ01wM0d5NVpUT21DMGsyd0Jzd0ZXX1h2ME9OdzB3WjdpZW9ZVGNnc0pwdG1iWDNWdmZOYkxUaWEtZHhNNnNxVURrNEtvSDE3QWx4dGRYMzBjeFB4d9IB6wFBVV95cUxPdDF5YmNQZDFHVUtXNkR5ZlozZzhkbFJGQzlNNWs3QzZ5MkFIbE1TTElXdEVOenRTVFRwdVpoaUUydXp1cEFhUTQtbnlIMmFTRXJhSEhQNWt3elVrM3lGUnpOTUtWNW8wNWlfSWl2eVQ5cTRiVm5SVWYyRnlVOW9FajZwX09rLWNPd0R5YVJVRGJNS2VwMndVcE1Vek1TejZSTVNZa2o0emY3bE1FQTZiekFvd2pJZWdGRzIyT0EzSU9La2FpWWs0SWJseldQZlBjb21BT0N6V1hhemplUjlVT1lRSkluby1GVFZj?oc=5"
-  },
-  {
-   "titulo": "Inditex repite como segunda empresa de moda mejor preparada para el futuro",
-   "medios": [
-    "Business People España",
-    "Merca2.es",
-    "Modaes"
-   ],
-   "n_medios": 3,
-   "tono": 1.0,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNkZHV2hSek5NdXdHZVRzWXQ2eVU0RFFOMGNfbk5MOVhpNHowdGp6dHZqbkw1UzBsVUluUjJBd1pTMmxud2RTWWNEYlRLc0lYVmprWGVXWEdzaC1sUmRWUDZWZFBjYllYTGY4amtkTUxINjFKWEdGT0JsRXdqRU8zdkEtUG5hRkhMSVhpWVM5VDE5UWJnRjgzRzhKM2JVNFVidGFBbk5jY0RxVmZ0LXZzdw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5famh1ZzF5ajExWllGY0NPcnZYejY0NFQ3aVREQXhaQnpBakJzNWJ3WE1hSGcwb3RTWE1RM1daNnVsSk1jSVV5YnBaOVBfLVZKTTNGVENJN1N2UlJOR1VKZjF1QlUzZmJpdkk1Um93?oc=5"
   },
   {
    "titulo": "DOJ to Weigh In on Union Pacific–Norfolk Southern Merger by Jan. 15",
@@ -811,17 +798,17 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWNYaVd1cG81NjNySTlzUVR4eHNrUFZtdEkxSGlSVG8weXhUUFU4LWFHNmh4NEkyLUZTaUJzV1RKWTF5MzhIbnRqclJvenRvMHJvRjFIV1NCcFpoZ01waHVoMHJFQV83cU9oeVBSTnc1ZW5hc3V0OXlPMVFiRjBaeWpqVTh3TUZRVEhISVgwM0dpWkYteTdaYTBUWEg?oc=5"
   },
   {
-   "titulo": "TotalEnergies podría congelar licencias eólicas marinas en Alemania",
+   "titulo": "Hanwha TotalEnergies Supports 30 Seosan Students With Scholarships for 14th Year",
    "medios": [
-    "Inspenet",
-    "Investing.com España",
-    "Investing.com México - Finanzas, Bolsa y Forex"
+    "매일경제",
+    "머니투데이",
+    "아시아경제"
    ],
    "n_medios": 3,
-   "tono": -1.0,
+   "tono": 0.67,
    "alarma": false,
    "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvZ1Uxd1l3NXp4bHVTeXF3cnpXekpOYUVNbHF0cjlRUDItTlBiYUtjR3huVHFYSHlDY0NZX0lJNEJVMkVfanQ4YTZ4MzNRTmRNRnVOcXRjeFRtR21hX3V4dHBOZkNFSW5ENmxWcHNUWXIzVnlza2JoeTZn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OeFIzcjNaU1Z0Vm92RU5vck1aOUNQd2Zxa0lPMlBwR0NhNlJib0g1SnhXNndXTFhJenZQY202TEh5cngtMWtCU3oycFY2MXBRbE5Z?oc=5"
   }
  ],
  "fuentes": [
@@ -833,12 +820,12 @@
   {
    "nombre": "Cinco Días",
    "ok": true,
-   "titulares_24h": 84
+   "titulares_24h": 86
   },
   {
    "nombre": "elEconomista (vía Google)",
    "ok": true,
-   "titulares_24h": 81
+   "titulares_24h": 86
   },
   {
    "nombre": "El Confidencial",
@@ -898,7 +885,7 @@
   {
    "nombre": "BBC Economía",
    "ok": true,
-   "titulares_24h": 51
+   "titulares_24h": 50
   },
   {
    "nombre": "The Guardian Economía",
@@ -953,7 +940,7 @@
   {
    "nombre": "Google Noticias: Visa Inc",
    "ok": true,
-   "titulares_24h": 7
+   "titulares_24h": 5
   },
   {
    "nombre": "Google News: Visa Inc",
@@ -968,22 +955,22 @@
   {
    "nombre": "Google News: Air Liquide",
    "ok": true,
-   "titulares_24h": 7
+   "titulares_24h": 9
   },
   {
    "nombre": "Google Noticias: ASML",
    "ok": true,
-   "titulares_24h": 6
+   "titulares_24h": 5
   },
   {
    "nombre": "Google News: ASML",
    "ok": true,
-   "titulares_24h": 34
+   "titulares_24h": 30
   },
   {
    "nombre": "Google Noticias: Union Pacific",
    "ok": true,
-   "titulares_24h": 6
+   "titulares_24h": 5
   },
   {
    "nombre": "Google News: Union Pacific",
@@ -998,27 +985,27 @@
   {
    "nombre": "Google News: Novo Nordisk",
    "ok": true,
-   "titulares_24h": 32
+   "titulares_24h": 34
   },
   {
    "nombre": "Google Noticias: TotalEnergies",
    "ok": true,
-   "titulares_24h": 13
+   "titulares_24h": 9
   },
   {
    "nombre": "Google News: TotalEnergies",
    "ok": true,
-   "titulares_24h": 66
+   "titulares_24h": 48
   },
   {
    "nombre": "Google Noticias: Eli Lilly",
    "ok": true,
-   "titulares_24h": 22
+   "titulares_24h": 23
   },
   {
    "nombre": "Google News: Eli Lilly",
    "ok": true,
-   "titulares_24h": 83
+   "titulares_24h": 79
   }
  ],
  "aviso": "Tono automático de titulares (-1 muy negativo, +1 muy positivo) con diccionario financiero. Es un termómetro, no una orden: la interpretación la hace el informe."
