@@ -1,41 +1,42 @@
 {
- "generado_utc": "2026-12-10T07:01+00:00",
+ "generado_utc": "2026-12-10T09:26+00:00",
  "ventana_horas": 24,
- "fuentes_ok": 38,
- "medios_distintos": 198,
- "titulares": 1206,
- "tono_mercado": 0.006,
+ "fuentes_ok": 39,
+ "medios_distintos": 204,
+ "titulares": 1319,
+ "tono_mercado": -0.009,
  "tono_mercado_lectura": "neutro",
- "acuerdo_entre_medios": 0.14,
+ "acuerdo_entre_medios": 0.27,
  "tono_por_medio": {
   "Expansión": -0.08,
-  "Cinco Días": 0.12,
-  "elEconomista (vía Google)": 0.13,
-  "El Confidencial": -0.22,
-  "Bolsamanía (vía Google)": 0.2,
-  "Investing España": 0.1,
+  "Cinco Días": 0.08,
+  "elEconomista (vía Google)": 0.15,
+  "El Confidencial": -0.2,
+  "Bolsamanía (vía Google)": 0.18,
+  "Investing España": -0.1,
   "Europa Press Economía": -0.2,
-  "CNBC": -0.13,
+  "CNBC": -0.1,
   "MarketWatch": -0.3,
-  "WSJ Mercados": -0.13,
-  "Reuters (vía Google)": -0.09,
+  "WSJ Mercados": -0.14,
+  "Reuters (vía Google)": -0.08,
   "Bloomberg (vía Google)": -0.17,
   "Financial Times": -0.12,
   "New York Times Economía": 0.01,
   "BBC Economía": -0.1,
-  "Investing.com": 0.23,
+  "Investing.com": 0.4,
   "Seeking Alpha": 0.0,
+  "Les Echos (vía Google)": 0.0,
   "BCE (comunicados)": -0.07,
   "Reserva Federal (comunicados)": 0.11,
-  "Google Noticias: bolsa": 0.15,
-  "Google News: stock market": 0.11
+  "Google Noticias: bolsa": 0.0,
+  "Google News: stock market": 0.1
  },
  "temas": [
   {
    "tema": "Bancos centrales y tipos",
-   "titulares": 163,
-   "medios": 35,
-   "tono": -0.0,
+   "titulares": 165,
+   "medios": 39,
+   "tono": -0.07,
    "ejemplos": [
     {
      "titulo": "Amazon, Alphabet y Oracle: los gigantes tecnológicos más sensibles a la Fed",
@@ -56,9 +57,9 @@
   },
   {
    "tema": "Inteligencia artificial y chips",
-   "titulares": 91,
-   "medios": 21,
-   "tono": -0.08,
+   "titulares": 97,
+   "medios": 28,
+   "tono": -0.14,
    "ejemplos": [
     {
      "titulo": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
@@ -78,33 +79,10 @@
    ]
   },
   {
-   "tema": "Geopolítica y guerras",
-   "titulares": 63,
-   "medios": 16,
-   "tono": -0.18,
-   "ejemplos": [
-    {
-     "titulo": "La pesca de arrastre también captura sanciones",
-     "medio": "Cinco Días",
-     "tono": -1.0
-    },
-    {
-     "titulo": "Los dos principales minoritarios españoles en Mobico acudirán a la opa de los Cosmen y Asterion",
-     "medio": "elEconomista (vía Google)",
-     "tono": 0.0
-    },
-    {
-     "titulo": "Vi 'La boda' en un vuelo de Iberia y me sorprendió: dónde ver la película de Elena Furiase sobre el peso del qué dirán",
-     "medio": "elEconomista (vía Google)",
-     "tono": 0.0
-    }
-   ]
-  },
-  {
    "tema": "Divisas (euro/dólar)",
-   "titulares": 51,
-   "medios": 15,
-   "tono": -0.06,
+   "titulares": 55,
+   "medios": 18,
+   "tono": -0.15,
    "ejemplos": [
     {
      "titulo": "Los inversores se refugian en la deuda de EEUU y el dólar se debilita frente al euro",
@@ -124,10 +102,33 @@
    ]
   },
   {
+   "tema": "Geopolítica y guerras",
+   "titulares": 57,
+   "medios": 15,
+   "tono": -0.16,
+   "ejemplos": [
+    {
+     "titulo": "La pesca de arrastre también captura sanciones",
+     "medio": "Cinco Días",
+     "tono": -1.0
+    },
+    {
+     "titulo": "Los dos principales minoritarios españoles en Mobico acudirán a la opa de los Cosmen y Asterion",
+     "medio": "elEconomista (vía Google)",
+     "tono": 0.0
+    },
+    {
+     "titulo": "Vi 'La boda' en un vuelo de Iberia y me sorprendió: dónde ver la película de Elena Furiase sobre el peso del qué dirán",
+     "medio": "elEconomista (vía Google)",
+     "tono": 0.0
+    }
+   ]
+  },
+  {
    "tema": "Inflación",
-   "titulares": 21,
-   "medios": 11,
-   "tono": -0.35,
+   "titulares": 32,
+   "medios": 16,
+   "tono": -0.44,
    "ejemplos": [
     {
      "titulo": "Las dudas sobre la prescripción pone al ralentí una avalancha de demandas por el cártel de coches",
@@ -140,17 +141,17 @@
      "tono": 0.0
     },
     {
-     "titulo": "¿Habrá rally de Navidad en Wall Street? La Fed y el IPC tienen la primera palabra",
+     "titulo": "El Ibex, pendiente del IPC de EEUU y de Huang tras la subida de tipos de la Fed",
      "medio": "Bolsamanía (vía Google)",
-     "tono": 1.0
+     "tono": -1.0
     }
    ]
   },
   {
    "tema": "Petróleo y energía",
    "titulares": 25,
-   "medios": 9,
-   "tono": 0.07,
+   "medios": 11,
+   "tono": 0.03,
    "ejemplos": [
     {
      "titulo": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -163,40 +164,17 @@
      "tono": 0.0
     },
     {
-     "titulo": "Energy & Utilities Roundup: Market Talk",
+     "titulo": "Oil Falls as Market Assesses Supply Outlook Against Geopolitical Tensions",
      "medio": "WSJ Mercados",
-     "tono": 0.0
-    }
-   ]
-  },
-  {
-   "tema": "Pánico y volatilidad",
-   "titulares": 14,
-   "medios": 11,
-   "tono": -0.45,
-   "ejemplos": [
-    {
-     "titulo": "Philip Lane: el BCE solo ayudará a Francia ante un pánico \"injustificado\" en los mercados",
-     "medio": "Expansión",
-     "tono": 0.0
-    },
-    {
-     "titulo": "El bitcoin reacciona tras un desplome del 30% en tres días",
-     "medio": "Expansión",
-     "tono": -1.0
-    },
-    {
-     "titulo": "Bankinter ve más volatilidad en tecnología y mantiene su confianza en los semiconductores",
-     "medio": "Bolsamanía (vía Google)",
      "tono": -1.0
     }
    ]
   },
   {
    "tema": "Resultados empresariales",
-   "titulares": 11,
-   "medios": 11,
-   "tono": -0.12,
+   "titulares": 14,
+   "medios": 12,
+   "tono": -0.1,
    "ejemplos": [
     {
      "titulo": "Portada Resultados de la Busqueda Noticias",
@@ -216,25 +194,25 @@
    ]
   },
   {
-   "tema": "Empleo y crecimiento",
-   "titulares": 3,
-   "medios": 3,
-   "tono": -1.0,
+   "tema": "Pánico y volatilidad",
+   "titulares": 14,
+   "medios": 10,
+   "tono": -0.45,
    "ejemplos": [
     {
-     "titulo": "Volkswagen rebaja su previsión de ingresos para este año y planea recortar 15.000 empleos",
-     "medio": "Bolsamanía (vía Google)",
+     "titulo": "Philip Lane: el BCE solo ayudará a Francia ante un pánico \"injustificado\" en los mercados",
+     "medio": "Expansión",
+     "tono": 0.0
+    },
+    {
+     "titulo": "El bitcoin reacciona tras un desplome del 30% en tres días",
+     "medio": "Expansión",
      "tono": -1.0
     },
     {
-     "titulo": "Spotify recortará unos 400 empleos, el 5% de su plantilla",
-     "medio": "Europa Press Economía",
-     "tono": -1.0
-    },
-    {
-     "titulo": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+     "titulo": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
      "medio": "CNBC",
-     "tono": -1.0
+     "tono": 0.0
     }
    ]
   },
@@ -255,16 +233,29 @@
      "tono": -1.0
     }
    ]
+  },
+  {
+   "tema": "Empleo y crecimiento",
+   "titulares": 1,
+   "medios": 1,
+   "tono": -1.0,
+   "ejemplos": [
+    {
+     "titulo": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+     "medio": "CNBC",
+     "tono": -1.0
+    }
+   ]
   }
  ],
  "valores": {
   "itx": {
    "nombre": "Inditex",
    "grupo": "seguimiento",
-   "titulares": 20,
-   "medios": 17,
-   "tono": 0.25,
-   "lectura": "muy positivo",
+   "titulares": 22,
+   "medios": 18,
+   "tono": 0.15,
+   "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -275,32 +266,32 @@
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSGFMYjZzeVczcDBNU2tRbHhnNGJMUTlIYXF2a2VHQ1JZQjFCNFhMenY0ZWRUeElGMU9qQlo0MWNmeTVWaEQ4VkY2VTR2YmR3RDNVU0E0ZGxtQ0djdWUyX0wxWDFlb1BuTFFBeDZncFFkenB5SFdlcUdsQnRaY0dxc2V6LWIyUmFpNi1YWHhuUTlsY3E5bDNlNzZYQXNJRzNtX1I5R1VkeEk5aE5VbkxyZnZqaXpKem5LWXc4QtIBwgFBVV95cUxPMnhzRUpIdVFnck1rSXdUam5yUklmTV9rTktIcGRWMG1OQTI0b1Jmc0EyYTAyeGdJSzM2cnhGQV9GN212SGpsYU42V0s4ZGt3YTltX1ZZeWs1NmhfSkZLZk1ta2Z1MjJlTzB2dDQ3QVVvWm9ER1V2dUNiLTVPWDJFdDY4WjRaLWdvRTVsbVVVQk02cGNtcGhDYXVGVmZZVFFXajA3TXNrRlZyRDZnMExwSm1ESzlRMDNjSXlsQlhpUnhXZw?oc=5"
     },
     {
-     "titulo": "Inditex y las universidades gallegas impulsan la moda sostenible",
-     "medio": "Xornal21",
+     "titulo": "6 tiendas para comprar vestidos de invitada de otoño más allá de Inditex",
+     "medio": "Cosmopolitan",
      "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYXl1aWVpYy1qVnFTSGtSSENlY3ZlQnhfWkNlUXJINEZSWUdDajBJejE4VkVWSlZPbEFTWkEyQlJCeWFUVTNrUEFyNFdhY3hRQng0aGY3LS1GQjFCMmR5Q3hsLTNKYktnTHZDRmdPMk41eUtFTjRvYmxDbEZyZzlKc2VranR5OW9qMGlhNGRYcUlCOW9rUGRlcDFPSQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEt6T2pIOWlZdkFCc19sLUNMamg0X3diTS1BN1RMTGMyajhwalY5QXU0d2NYUWxLUGxLZEJkN2pXTWFreWFHR1ZyaUtxdDFiMllsLTVyS3h0OU1LeGF5a2QtT01rSGZRWUNsX3RCSEtRZXFFTXQ1Y2c1ZFdwbHpkRXFnMUZtOEdVRlhwZkIzYm9iY0ViZGtsZGFB?oc=5"
     },
     {
-     "titulo": "Inditex reports 8.4% sales growth in first nine months of 2026",
-     "medio": "International Leather Maker",
+     "titulo": "Inditex stock: Deutsche Bank raises target to EUR 64",
+     "medio": "ad-hoc-news.de",
      "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV2tqTG9XZlFocGVKVTVpcWJidkpuX0FialNONmtUQXZNZERKeEhkWEFmNHg5VkNzNU9pRTBnNS1PalBMaUY2YlZLek53bXRwZ3pkbHpnMDluNkxVTXktR05RbEVNYnV6aHpVX09rVFZvWlppS0FDY1g2dTUwWldreXp6RXhWa2ZBNkJlblhpc0NFa1lyS2JuZ1dIR3Vpck9JNVE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaTZRcWlwWjFXVmNZN0xfVnYwTzUxSHNEb2M0R3VoR0QxMmhkOWQtT1BwQUxMcUtaOGRxeUFiU2NBZ2t4RzFZMFg0WXJfWjZ0bDhXUF9qSlk2Zmo1MkV6aFJ2Y3B2cWJESXBzY0RxcVpPQTVpeDkwS2JEbjJkVjRJVERRNUs2U09FZTd2aHhJRGhjR1pQcTlpcWVzZjNkSWFBanV3VEhYMGtteTFkc1IySmFwSjU?oc=5"
     },
     {
-     "titulo": "Earnings Insights 3Q26, Week 6: Inditex and Ulta Extend Growth Momentum While Kroger Faces Pharmacy Headwinds",
-     "medio": "Coresight Research",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yQ3dLSjUyR0p5ODZ1SFZiZ3BkcEU1WG9OQWN0X1VySWtfNDd3WFNYYTBxRmhmY25OcWVjQms1NUJ2aUJ1XzJxWi1xNTc4Qi1CcXZnaUdzQUNTaFRFd2ZsWW84MDQ?oc=5"
+     "titulo": "Rally de Amancio Ortega en la lista ‘Forbes’ de fortunas: sube al séptimo puesto por la caída de las tecnológicas",
+     "medio": "Economía Digital",
+     "tono": 0.33,
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObm5HUFY4QzFMQTY1QVFFNUszR3NMUWZiOTdoNl8zM3BVeUxLTG85emNQNkd1VWpyYkZMSDQ0OXFva3g3anhnYjJJLXEtVnl6eUZodldRS2JYanBhcENVSmN3T21WUTRkNGU0V1did3J3S1kyUl9SNGtpN3lRTFNCcl9nakJFQUptc25mbzZWS1BYTy1GWDl0RlFRYzJKT1hpdmVhTXB2OE4tbXhGMU1NV0NVWTBocWdYWTBTd1MwemtRMFFEdGFIbHZHX3ROdGvSAdQBQVVfeXFMUF8zQ2hRRU1STVNvSjVWbDFwUkFVeG5KUUtXa0s3c2R3UnFuNVZpaUduZjlBUFRMbjRyQ1JJNy1ZVFdBN1RJN3llXzJZZEt0VzgySlpXc1FYUGlNbFFpSXlibWM1NGJPUWVJTFNWTDZpRG1BZ0lVV1VZdUFvQ3JOUHoxNnB6b2lXZFcxUHZYSFAxRWtKQXUwRWRiNHJRclZ0cDZ6WTB1Q0ROYmVXMVFRcmx1VG5uUDFaTkFmSHFNSGpVWkduOUx4Vk84WnlYSzJQMldRTEM?oc=5"
     }
    ]
   },
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 13,
-   "medios": 10,
-   "tono": -0.08,
-   "lectura": "negativo",
+   "titulares": 17,
+   "medios": 13,
+   "tono": -0.06,
+   "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -311,22 +302,22 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXRZRVNYb3prdnVNcVdSNVcydnozVHVoaGNGX1VkR0tvLWVlWXpNZ2loQ3I0OWV4RkJvV3hpX1kxcDRNSzRYOE12UzZNU3ZObGFfVzUxZy11MW1yR0I0d1ZTQ1FqX1hoS0gyNmJBM19qRWNWVHg4RUdKV1Z2MTNqQ1VRU1UzQks2Y0wxU2JuU0tFSncyejd6Sk84NU0xTjlwNWhxbUhVTGlLRkxY?oc=5"
     },
     {
+     "titulo": "Visa Inc. recibe una propuesta de los accionistas procedente del National Center for Public Policy Research",
+     "medio": "MarketScreener España",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYnNUdkhiMmlBbFJMVkNkVi10bmFPSTZDdjdqR1NVNWhQcGRWUFFYcTFXM1FGNU1oaURKeEhPdlE5Szd2aUo3VlJZZWV4amlVQTdqRzlZZDR0NFhmSWtwUU9IWV9nZkxRSW9qLVVOX3J4NkV3MDR4M2xuYkJYcDNXZzduNmZmNkl1ZHNQWFZINl80SHpkSWcySUptcm41Y2M3ZkUyVmIyX2RRLXYzWURaZnNwSUtscGVJakdLdU10LVRNbDBqdjhSXzZGV0tEMXZ1RUFGR2xWUmhHRHJwelFlWGpFYklKVnF1NEVF?oc=5"
+    },
+    {
+     "titulo": "Visa Inc. Receives Shareholder Proposal from National Center for Public Policy Research",
+     "medio": "marketscreener.com",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMkZHckFSb1dHdjFGR3ZYdGdsQkxwNnVpdzU4Nm5TWE9mMEVvMEs1QXAteksweXJiQ3llLXM1bWtmYnp2MWZOOTFzT19abXFUVTRRTEpGR2oxSUptSU8wTXdCSjhRUVNuUTYxeHRmcmcxVGt6V0NnbTVkWk4yYl81SjctV1VGMDQtaDFieHNPRUxMd2ZwVmJPeEtUUHFqcFd1SzRMc2prWlZkR3ZOdVlmSmtPSm1mckNqMDdTSERpN3AxdXR5T3M4U3FUZGNhYWtvakl4NE5B?oc=5"
+    },
+    {
      "titulo": "Here’s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
      "medio": "Yahoo Finance",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1BYMnIxSGhwbVZ0aGtzLVhaZGJOVU1KekhRSng5SXByVFJhNDdIV1hBVmx1TUtnNmtJWmswZWpxdDA2RTFfUU5weHlNeUhDZEh3RFk2U1pmcWVtNm85NncwWUlhWGFmRUhvTjYyZGYtc1J1cmRFNUpybjc1LVROcFZ0dUdtVG8zU0ZONkxTWkhyLXRFOVQxUWdROENPd2c?oc=5"
-    },
-    {
-     "titulo": "Visa Inc Class A Shares Earnings — 2026-12-09 Analysis & Highlights",
-     "medio": "Smartkarma",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXVDeE0wX0lXa0kzbnpGSVlOLXF1bTYxei1yeC1fQzc2d2JWUWd5bnZuME1RMjNmVmZmNmQ5d3NiMWpRa1VoRXpuWHZEaW9lQk41SnYxUUxoZnVQYVJrT2JtNFk3Y2c0LWVXVUJXUjJyRmwwVmR5VHpIMmZXZGtDaEQ0R2hIdEE?oc=5"
-    },
-    {
-     "titulo": "Visa Discloses Plan to Combine CEO, Board Chair Roles in January",
-     "medio": "Bloomberg Law News",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTERFUXBTU3NuSGNtOGxzWi1RSXNNYTN3MkFoMTFuaW9KZnRHdE9iYTloVnNfdGdjdVowbUF2UnFqQVZvUnA4YktFa282TldfN1RCbTFYSDh3dXdQTl9fbEhxc2UycVIyV2hBWWV2RUk2cDR4UW56VWhqd3BiVzhpekJsSWw2dkFHWHFPejRZSkRQNF80c1FHZ2NSTGtpZw?oc=5"
     }
    ]
   },
@@ -369,19 +360,13 @@
   "asml": {
    "nombre": "ASML",
    "grupo": "vigilancia",
-   "titulares": 56,
-   "medios": 43,
-   "tono": -0.32,
+   "titulares": 59,
+   "medios": 44,
+   "tono": -0.34,
    "lectura": "muy negativo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
-    {
-     "titulo": "ASML advierte que la MATCH Act podría impulsar la industria china de chips",
-     "medio": "https://fomoera.com/",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUnlFbF85TkFiMlFBNHp4cWdLX0NWOFlidFJmeW14VkhLRDRtLXhjU0xNTXdFdlZhWDRXRmc5aEtGUWpiNHhBcEp4aGl6YUZuZHZJa0s1WEIyM1FJNzJXaWNJS1VCSWhBZmdmNQ?oc=5"
-    },
     {
      "titulo": "ASML advierte que nuevas restricciones de EE.UU. a China podrían debilitar su liderazgo tecnológico",
      "medio": "Bloomberg Línea",
@@ -389,40 +374,46 @@
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFhJLWJaMjh2Q3R6UE5EdXJ5WktoT3M2MlMtVHc4MHQyd2pvTE5oOGpEbERuQjRMa3oxQ0w1OUs2Ml9WMGpFamRucHQ0WXNpREpTWTc0TmlRWkVJLUc3VWNBd09xYk5QRWFna1NYRFlDQzlqRlpXZy1QN3JvazdsQkRDcFd4ZURnZ3lOQlNacm5DM253Yk1TWldkODlCSW1JRzhRU3dQX3BSOE9hU1ZhMjljcDlESFZfZ2JLZzVsblpKRWFob2E5SzlSVl9uUHlFTnlXTNIB6AFBVV95cUxQaHg5TFRlV1ZIU2h6TE1qNzdabmRVNE8wU1dzODlWNjFVbXJWTW9mUFZ3UUI5MlV2R1dLNDFxamhmTlE5d3RxQm5yOXFvZmFpTVBjMnEtbG5VQ3hDQ1BOVFloTkYzbjBRLVJyc0htXzlCaWZCRnpta083MVNzZkFoTi1KdHF2TDRNT1hXOWQ0TWFHSHRPMHF2NmdzdGx0MXJ6eDZzbjlsdG8zbkl0XzdEQy1MdUdmRGhMTWc2ZHUzNHp0S2Y0cXJHVnp1a2JjV1JXY0lyQlM1YVE1ajNjNXhIeDUtOTc5ckRv?oc=5"
     },
     {
-     "titulo": "ASML warns on US bill that could curb its China sales",
-     "medio": "TradingView",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVkRhaDJ2UThlSUlVUi1zOXpwRzVsdUctak5WcUxBNzduVGZUdnFwcDlHLWxLYm15cmFQaVZXY2E1b0FjOUpqbS1vR0E3OEVFQUoxVFd1RGc2UGcydHdfV2t0ajVFWG9ZVDdWb2k1NFpVWXV2b1NWdkE5OVYxay1udTBzMzJxdDlQWndzVGVBZ0s4RmJQSVZONzFoUXkza3NmTFp5YXhTRWJta2VEaVNTdDdKbFdGSHBFd2R0eUlNSmxGUXYyOVhfbi1XN2FIVUh1UFZxcXBFMlU?oc=5"
+     "titulo": "ASML advierte que la MATCH Act podría impulsar la industria china de chips",
+     "medio": "https://fomoera.com/",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUnlFbF85TkFiMlFBNHp4cWdLX0NWOFlidFJmeW14VkhLRDRtLXhjU0xNTXdFdlZhWDRXRmc5aEtGUWpiNHhBcEp4aGl6YUZuZHZJa0s1WEIyM1FJNzJXaWNJS1VCSWhBZmdmNQ?oc=5"
     },
     {
      "titulo": "Las acciones de ASML caen ante la amenaza de la Match Act",
      "medio": "XTB.com",
      "tono": -1.0,
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYnJyNlIteEVzdE9ockM0RVo3TGN2SU91YWNjLXhmQ3BvNF9xMjZPR3F5OWFQQXJ2eTBNY3Jnbkh0Um8wNW9MRVlZcDliT3lLNHJ4QUlYeDdJN3ZQYnktUU9pNHNQT3F6dVAtRkxHbjBISkdtelpVNTRnOVFqMW5hRUNIVGRvZUNWOVBZQmZzZGxhMmdSM0dIOW83RW9YNktNUzV4QlJFbFlBMHhScVR1RnhndmxJdzNKLW52ZGQzbG8xWmNNWFVLRDZSbmdSZ0VrMjQyclpYRUExOHFWSjJTX3lhbkwwT3AyR2J2UGlR?oc=5"
+    },
+    {
+     "titulo": "Restricciones NDAA, ASML y China: qué se propone",
+     "medio": "NeoTeo",
+     "tono": -1.0,
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaVU4Rk9LOEZfNmJsWG51QmdWMFdpYWdfMzc5SFJ1Sm5ta0V5ZDhfM3JFZDdWYUstUkdQd2xGWmU0WFQ2UE43OFYxaVRZdUlhbU1LdGNpSW1EVEZxcEJJVl9uUHZQSnBJWkNhcVdGMFExYzNuZ0c3Z2Jlb05FcVRCVE9fa3RHNWxMQU1ZQ1V0MU1TTmtqZnp0NkE3NXZOZ2huNjdnMEFVcw?oc=5"
     }
    ]
   },
   "unp": {
    "nombre": "Union Pacific",
    "grupo": "vigilancia",
-   "titulares": 25,
-   "medios": 19,
+   "titulares": 26,
+   "medios": 20,
    "tono": 0.08,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
     {
+     "titulo": "New Mexico State vs Pacific » Mejores Cuotas y Estadísticas (15/12)",
+     "medio": "Odds Scanner",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBY3ZIalh5UU1JU2k4dkFwQXBUOTZPUWsyZUsyMDF6Wnh2T2xQeU95T1BzMnVUSnRvaGloekVDdm1SN2tGRElJZEhDaVFFVlFlTFk1enRobEw5ckpVQU9qM1RlNHB2MEUzTkdmcllqS1JBS3M?oc=5"
+    },
+    {
      "titulo": "New Mexico State vs Pacific » Mejores Cuotas y Estadísticas (16/12)",
      "medio": "Odds Scanner",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiaExvSHE0ZFUtNjhkekRhVnpiN0RNZmtNMFFGUEMzU2Q1SXpISGtvLXNadFB3cjc2Sm90bmJ2ekNyLS1vN29qcEt6Q01JMm9heTllQUtxdDFKLXNRTmNhTHRrZ21sM0IyMWQ4N25KcjZONWc?oc=5"
-    },
-    {
-     "titulo": "New Mexico State vs Pacific » Mejores Cuotas y Estadísticas (15/12)",
-     "medio": "Odds Scanner",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1cEtZLWd0TDR1dDRYR3A4aVVhS0dNbDhXaERGaUZhRV9GTWdXSGZaVmk4WTIxcEJpNVJRamJsTFgtWE04ZnFvZWRYalBad2RoUEItNmFaZVBGRkFHel9DNUU4UG5ZbVBpYm5pTDdSRzloczA?oc=5"
     },
     {
      "titulo": "2026 Intermodal Christmas and New Year's Holiday Plans",
@@ -441,22 +432,12 @@
   "novo": {
    "nombre": "Novo Nordisk",
    "grupo": "vigilancia",
-   "titulares": 38,
-   "medios": 30,
-   "tono": 0.16,
-   "lectura": "aviso de un solo medio: comprobar",
+   "titulares": 35,
+   "medios": 29,
+   "tono": 0.23,
+   "lectura": "positivo",
    "alarma_confirmada": false,
-   "alarmas": [
-    {
-     "titulo": "Novo Nordisk Faces Investor Skepticism Over CagriSema as BofA Downgrades Stock",
-     "medio": "ad-hoc-news.de",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRV9ySW1QVjJoSDA5RS1jcUNsVTBVUHF6MzRMOFFlbFNhSTBoNXZBUnM0S0NzUnh4cTNqYTVhblEyeXZMRExnTENMT3c4OTFQU2prUEZJVmdaOElzZF9ZeUZHUHpmSVpxTVNEV2wwb0g5ZldKZktzc3RwUlRaSUZ2WWJJWG9wTDM3MG9HS3VLS2Q2ZXhheHBKNk43bVJFbnNEZnBCYUtJVkExX1MwaGtVeVE2UVZaU0JpLVh6N2VCSkN4b3RLcWJYb1NGZ1QxODM5Y0lHa0h5ZWN5MnFmZzhlU0dUbEE?oc=5",
-     "fecha": null,
-     "motivo": [
-      "downgrade"
-     ]
-    }
-   ],
+   "alarmas": [],
    "ejemplos": [
     {
      "titulo": "BNP Paribas eleva el precio objetivo de Novo Nordisk a 308 DKK (desde 295) y reitera su recomendación neutral - BN",
@@ -477,19 +458,19 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNVhqQlNqZDVnd0VUZndUTElXTXJYSm1uR1RCeWtKc2pkRmVLaWpDRU1VWUg5Wm1UeHQ3djM1T0oxNjNYWjFpcXR0a2hlbGE5TVpHRDZwM2NYZ3FKVEd3cE0tTEQ3Qi1HeVRFOG5IdXRRaHExOV8tZ1A5Y3pfTi1QS0FGZWlRUXhCUVZ6dzdjTmlyYnRlMVVLWU9PeC16bm5JM3hlRmFuZmZkdGtKM0dTX2lRbw?oc=5"
     },
     {
-     "titulo": "Datos clave: Wegovy logra una pérdida de peso de hasta el 17.8%; la semaglutida beneficia a mujeres en distintas etapas de la menopausia",
-     "medio": "TradingView",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KQ2hGY3NIcXpNc1JxVG9qLUtvZU5KNGUyVFcxRzlHOUNwS2UtRHhNel9CV2NzLXdLWER6Z3loQnFGaC1tYTY0TExROG9nNW9pSXVCRHJtUndINWRkUUw5TVB2bG00ckxTN2t6OQ?oc=5"
+     "titulo": "Cofepris alerta por la venta de productos falsificados de Ozempic, Duvalín y Filatil: ¿Qué recomiendan las autoridades?",
+     "medio": "Grupo Animal",
+     "tono": -1.0,
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORnpuVFZQU2tsYUpWbkhPajVUUDRVWmIxRG9vS0pKX2t1MFpSY042TzlBNHZNd1dqWVFVZzByd2hWZ1I2WjNBSnE3MUh0VGVsNVl3YU5kNmVoNmV1cHJEaWU3eWxHVDJaTThKak92VmUxcEhZV3NMZE9LcDEzVFdZVmNR?oc=5"
     }
    ]
   },
   "tte": {
    "nombre": "TotalEnergies",
    "grupo": "vigilancia",
-   "titulares": 33,
+   "titulares": 31,
    "medios": 28,
-   "tono": 0.15,
+   "tono": 0.16,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -523,10 +504,10 @@
   "lly": {
    "nombre": "Eli Lilly",
    "grupo": "vigilancia",
-   "titulares": 53,
-   "medios": 39,
-   "tono": 0.25,
-   "lectura": "muy positivo",
+   "titulares": 51,
+   "medios": 37,
+   "tono": 0.24,
+   "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -559,29 +540,42 @@
  },
  "importantes": [
   {
-   "titulo": "Listado de noticias para la categoría Ultimas noticias - 2026-12-09 - 2",
+   "titulo": "Listado de noticias para la categoría Ultimas noticias - 2026-12-10",
    "medios": [
     "Bolsamanía (vía Google)"
    ],
    "n_medios": 1,
    "tono": 0.0,
    "alarma": false,
-   "importancia": 14,
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UTWFkV2FNamhVLTg2aEVETFRxbWx0MDdIbVNXanB6TDNCY3dvTkxGSXFVVTl6c1R0X2p6VXFtVF85MkIyRV9oMXRRN1dVaWJ4ZHo4cjQyMHVnVFV4YUF2bDZ6ZG1lTzVwSzRkWVBn?oc=5"
+   "importancia": 15,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82dDRPbEc0N1Rfb0ZJWjh4RFQ1cUYwQk5PTWd6MjJybmd1aDlqc3hreldDcm9wSVJqVUdEalY3RmVUWjd1RnozQXROLTVMSlBEX3BJc2k2eFQ1Q1hjTFVCeURSZ0o?oc=5"
   },
   {
-   "titulo": "BME y el Banco Europeo de Inversiones se alían para incentivar las salidas a Bolsa",
+   "titulo": "Delhi High Court Refuses To Stop Torrent's Oral Semaglutide Sales In Novo Nordisk Patent Dispute",
    "medios": [
-    "ABC",
-    "Cinco Días",
-    "El Boletín",
-    "Expansión"
+    "Business Standard",
+    "Business Today",
+    "LawChakra",
+    "LiveLawBiz"
    ],
    "n_medios": 4,
    "tono": 0.5,
    "alarma": false,
-   "importancia": 12,
-   "url": "https://www.expansion.com/mercados/2026/12/09/bme-banco-europeo-inversiones-alian-incentivar-salidas-bolsa.html"
+   "importancia": 14,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSXZOczQ1b2F0aE5ZX1gxWExFcmg4SUk5N3RFS3FyZzdWbXBTbU5nZW5veTZvSnI4UVFhWF9TaHgxOGtUZUNwWGNLT01NWDdoNUlmVTNMT21TT1JBTllwbU1kTzU4RWI3Z05QVWxZTG5YdzJ6QUlpTmN6dm5aYW0yRTJfSGdNeWlETGJLUG85TWR1djNUSDQ4aUx5anZfY2oxRURWN1RqMTVVUUM2bElhZV8tUnBYU1RRaXE2cTZEZ1gwbHh0M2hxUXdSSGhvOE92R1HSAdcBQVVfeXFMTzVFaTJzRE0tV00yWXVhTjdQMDRvNWg0ZHd5ajJKVWc0cUpvVVpwTHFWQ2hVSlFqZkg1RUFUc0FIMFNfUGJaSF81N1M2MjZYVGJnMEFuWFpycTZJa2lYd0o1ZXdIOFgzNjZPV1lmcjBFYlJtdTdGUk5KbVlVWHhVYVAtcDBYT2JieVZPaGNFd29mUDd2dEdmdkV1R09La1VhWFROWnNLaGF6NWRkcTJtNHZHRDhBVkxrRi13VzVWbk43aEJMdklHRVNnOUlGRWFhQkJXX3RCVG8?oc=5"
+  },
+  {
+   "titulo": "Visa Inc. recibe una propuesta de los accionistas procedente del National Center for Public Policy Research",
+   "medios": [
+    "MarketScreener España",
+    "marketscreener.com",
+    "www.marketscreener.com"
+   ],
+   "n_medios": 3,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 11,
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYnNUdkhiMmlBbFJMVkNkVi10bmFPSTZDdjdqR1NVNWhQcGRWUFFYcTFXM1FGNU1oaURKeEhPdlE5Szd2aUo3VlJZZWV4amlVQTdqRzlZZDR0NFhmSWtwUU9IWV9nZkxRSW9qLVVOX3J4NkV3MDR4M2xuYkJYcDNXZzduNmZmNkl1ZHNQWFZINl80SHpkSWcySUptcm41Y2M3ZkUyVmIyX2RRLXYzWURaZnNwSUtscGVJakdLdU10LVRNbDBqdjhSXzZGV0tEMXZ1RUFGR2xWUmhHRHJwelFlWGpFYklKVnF1NEVF?oc=5"
   },
   {
    "titulo": "ASML advierte sobre proyecto de ley de EEUU que podría limitar sus ventas en China",
@@ -623,6 +617,19 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV0E3U3VSRXl1OVRibkRpaUZhV091TEFPNzlYNW1Fc2VWU0tmMzlkazY5MnFQbWVTWExWLWRFNkZJVWQ3MW9Pa0xHbDlNTnExWDItV2Q0R0hqdzZYeEwwd1RkNUxUcEwxMWhhaThBRWtnYjZiV0NXNmtMSUpjUmdIVUczcktPOEpJQXhaLWI2WDFYdld0MXFfd1RSdXphcS1xbENGZEZKQ1ZyRkRf?oc=5"
   },
   {
+   "titulo": "ERG to Supply TotalEnergies With 530 GWh of Renewable Power in France",
+   "medios": [
+    "Wisevoter",
+    "energynews.pro",
+    "reNEWS"
+   ],
+   "n_medios": 3,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 11,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU1VCWUFkSGJjZXNLclNmX3BCcHduSDZvbldTeTlCcU4xVmd4WWpCVEV1WERIR1ZhQVQ0WjlBRkJWeVp0VDVkSXEzNklFdkJnZEg5VUtKRzVpMlRXd21rbDRWaWdZdEFvS0NCXzNDNzlpcTJzT2RqZGJNXzQzRy1WTHltYS1tZzZYOHJmYXctYS1haU1GellWX09LUQ?oc=5"
+  },
+  {
    "titulo": "TotalEnergies Advances Papua LNG With 15-Year Marubeni Supply Deal",
    "medios": [
     "Kalkine Media",
@@ -636,68 +643,55 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFFnX2dUdS01UV9pMkIyMkRzSnNuakpPX214dmVyTUprWDRRem1jakU0akp3U2ZETmRCSEU1dnN0emMtWG5WME85SHllNkpXYW1wdDdSWHNmX09JNmlnS093UzNtNXMyWXBVbklJOXZ3MHU2WG5oelp2XzBUZ1JLY1BQM3pvYm1HZXI2Qw?oc=5"
   },
   {
-   "titulo": "TotalEnergies (ENXTPA:TTE) Threatens To Sue Over German Offshore Wind Reforms",
+   "titulo": "BME y el Banco Europeo de Inversiones se alían para incentivar las salidas a Bolsa",
    "medios": [
-    "IndexBox",
-    "Simply Wall St",
-    "Splash247"
+    "ABC",
+    "Cinco Días",
+    "Expansión"
    ],
    "n_medios": 3,
-   "tono": 0.0,
+   "tono": 0.5,
    "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSXFBM2wwbzhoZklFWkNKeWM0cHRKV3dNNjJrdG9xMG5PZHExbVJQZktsRk9nem42UFdjTmd0MDRkOHNjU2kxVDVmMzZSb3BTYTQ1ajNkOWhwazU1RkdpWEt6a1k1QzJQNHBVRi0zRkROaUxlY2JVQzdyeno1NDNGN3RVNGNhUURka21wYzYxNjhvaUY4UjZWbnNwLVZ4cEpTREEyZnU5Y2I0Rk04bnJSQlJobXh4MlNMUmRUOXozTVV0NThzbTVUNXFlUDNnUdIB0wFBVV95cUxOam9nX3luakprQlZlS09fc244aGdHeFJpZG1CVkRqVGI5Mm1qUEdXOWdQNlZxU3J6WlcyQ1RrdC1BNTc5cURQTGVMWmxNTXc1TlgxZ1pCM1R2MFlTS2xsTEx1Y0UwTDBFRHdZZXVHZjlMdlpLLUZBWVoyY1pfQkQyMkE1WGUybThOcHY3eVZHU3JOSzZrMjk4dG5aQklXcU4tcF9zNzdqSndRSjhoNVdOYjl6SHRacXc1clV4eE5nY19TenNPY3RrLXg2bm9oczRNS0Y4?oc=5"
+   "importancia": 10,
+   "url": "https://www.expansion.com/mercados/2026/12/09/bme-banco-europeo-inversiones-alian-incentivar-salidas-bolsa.html"
   },
   {
-   "titulo": "ERG strikes wind power play with TotalEnergies",
-   "medios": [
-    "Renewables Now",
-    "Wisevoter",
-    "reNEWS"
-   ],
-   "n_medios": 3,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdXprVUlYTElCNEV6VDlHUnJyNFotdm9fZ1Z5WXVLS0VjU0FaUTdBMXBzdWU1TERwYlhiVElKejFYX05ZY3hxYXJFbmdZRDdfY25jWkhjbVdoa25LYUk4Zi1EaEZtcUhfaTdiVEt1cFNwVGFIZHp6TFBDbVpQQWVCVDR0enVGOWRvRWMw?oc=5"
-  },
-  {
-   "titulo": "Economía.- La CNMV pide al nuevo Gobierno transponer con urgencia las directivas europeas de criptos y salidas a Bolsa",
+   "titulo": "El Ibex, pendiente del IPC de EEUU y de Huang tras la subida de tipos de la Fed",
    "medios": [
     "Bolsamanía (vía Google)",
     "El Boletín",
-    "Radio Intereconomía"
+    "El Nacional.cat"
    ],
    "n_medios": 3,
-   "tono": 0.0,
+   "tono": -1.0,
    "alarma": false,
-   "importancia": 9,
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObWRFWVdnU3JtRGRhNGRMT0NjRDdTOUQ2RkNuTkk1V1Bud0p1NExIMDY3VkoxRjhxS0t6ZDVRVEgyaTlrVXdoMlB2bnBrb2JabHNFMUNOdzJncEdGaFBRSFRrak0ydzkydHZWMUZobnRHbmdUV1pSZ2ZRZ05iSWJab1B0SUVNeXlEMFNxU2puV1g0b3NjQ3J1TU5aNkxEaEc4aloxbkFBVE04UjY4bkZETlg2a21qTF9oQ1J1Qk00NDNCLUtzclNfN0NudjluY2xEczdhZ2E2NnlsNkZaa2k1a1d2b0dlMl9fZ1pDQmJ4ZFZ3MEJsZ0ZvaWNUWVg1eDRHLU1hRlNnZGbSAY4CQVVfeXFMTXRWNnk1SUYtWWhRQmxoQkFBLWdEZlhiaHZuNm5vWGhGb1lkQTFuWUluUHdQQmFUM25NMU1iT0F5NWhuaXhQUEFNYUFMRGtZSjBXcEF0aWZWTWYwQm9Ib29vNFhCa2hXY29CSGtUdzJpOEd2Mi1uQlU4cTRwamZQZU9VaHNHcU1rT3NEVVhrZ0dqRXlFc0dEeHByMEtITHc0bVBVaURrZnU0M3l6d2hpNW1VRFowTnFmLXlHREVoQ085U0JqelhqampCdW9ZcTRySGRseDNDbUJNQ21BNHoxS2tvSGlrMkVvV3hlTm8zZ0ZrY2x0aTZYckJ5Ym5mR01mdkRSa0dvX1RXY1paQ0xB?oc=5"
+   "importancia": 10,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMGpTLUJDZGhqcVFYM0VNcktqTk1mSUlDZmlSaWFwcU5hd05hdlZfQzM5VFp1S3lEUXk3bno0d2IwM0pMYkVPano2ZFdFN3o3cnFLODd5TWtveVA4VnF3ZmhTVVlrYzhzRHMzeUl4ZS1TelJNaXlJQVFLTDFSaktDTk1qdEtuaDdqenhKc2xHYWRMa1hTUDBtc3NQYTF0RTJMM2fSAacBQVVfeXFMUEZOaWw1ZVBCbnl5VXR3bXJRMWJUclBPSFN0TWhta1lBRG1OWnhpai11VGNINUZVMjJIUWE0U1RMaUZWOEhuc2dfTy04Z21lMXBGdkJMemxxV2FMN3hwXzZSb3RYWFJHOUxZV1VSWFhzX1U2Z0Z2QlVSdGp4X2RFTzE5QTc5VmswTFRHbmdDQnFYVlZLQlFITk1JU0Q0QzlTSmJqR05SZUk?oc=5"
   },
   {
-   "titulo": "Asian Stock Markets Rise Post-Fed as AI Gains",
+   "titulo": "Nvidia presenta el 10-Q ante la SEC y anuncia una rebaja del salario de Jensen Huang hasta un dólar",
    "medios": [
-    "Bloomberg (vía Google)",
-    "WSJ Mercados",
-    "Yahoo Finance"
+    "Bolsamanía (vía Google)",
+    "Europa Press Economía",
+    "elEconomista (vía Google)"
    ],
    "n_medios": 3,
-   "tono": 0.67,
+   "tono": -0.33,
    "alarma": false,
    "importancia": 9,
-   "url": "https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f?mod=rss_markets_main"
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMUM4MktZd2xFVzBVNWFNZ2FWQXlhSXB2cmhCTWdoZ2dKQ3ctSVhYazR3b0RJTVNfdWFGQlc2b1dvSWJFdnBXWGpZZjdMQ2Q2T1R4UzZwbFdULTVmVUttYXFrS0swMXZHTktKRWVXcXlwTUZaU1A2SVdTeDhlRUZhMDY5YXFONEtPU3ROVjkteUFJUDdkVGNaeUZLOVhNV3Q4akltSjItQ2ZuTHBXczJodG9PRWVvSW9FYjFLcVhEeEFYT0I0TDZPMGxKNUNlTm1OSnc0XzhPYU9yLVRDWlM3SndKVG8xOHF3cmJoWGJTdFU4bUJuU05yRTBKRlZCT3NIVVUyOEgzVVY4RkZDdklrM9IB-wFBVV95cUxQeW9Ub2ppcFRBTW1acWZTeV9oUHpSZmwtVU9EenBOLUpLSFQxRTM2bWdoR2JMSkJ2OFhSd041c1BOX0ZGTEtCTWtKaUc3Sl9zN1J5LVI1NzNhUm4tcmlQb2d0Ym9rVzVMTE1wX3RtbG4wN1dCME8zMTRnbTZNMWtkR3J6cUJ4UG5QV3lzZlRveDBPM2NNSElGcW12UUZZdXdxeThTX1RkbG14WndhRlNzSmwyaXdvWXBEb3ZVNGhWcFU5TjFOclFmb0JUVjhPVHhoXzZ1cGt1c3pkRlRjcmpiS3ZqbWZLMm50TENQSURmY1dRT1QybWpWV1pxTQ?oc=5"
   },
   {
-   "titulo": "US to probe Brazilian-owned meatpackers JBS, National Beef under antitrust law",
+   "titulo": "Experian cae tras la rebaja de Deutsche Bank a ’mantener’ tras un rally del 20%",
    "medios": [
-    "Reuters (vía Google)",
-    "Seeking Alpha"
+    "Investing España",
+    "Investing.com"
    ],
    "n_medios": 2,
-   "tono": -1.0,
+   "tono": -0.17,
    "alarma": true,
    "importancia": 9,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzg3eGs0YXpiVXI0bGstMjJiSHF2YVQxOEQxTTJJQWltaEhtUGttSUtqaW1qMV9tbGNIWHlYVURrY1JqVkNSOHNYTEVTbXlpZXRodFJiUm9KMWFyRWw4bTdnOHQxU1p0c2hlZ0hDVTdOWVNULWRSbXJna0EyNEVfMEtsY1VHc3I1THlCTGUta3NyWHdVMnhvWDh3UzFBWFYwYWljMjFxb01jS1c1VVpONXJZTkhyaEQ5Mm9Yeg?oc=5"
+   "url": "https://es.investing.com/news/stock-market-news/experian-cae-tras-la-rebaja-de-deutsche-bank-a-mantener-tras-un-rally-del-20-3960325"
   },
   {
    "titulo": "Britain probes Meta over access for rival AI agents on WhatsApp",
@@ -735,18 +729,6 @@
    "alarma": false,
    "importancia": 9,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGt0Y1ZNUl9tOGY0bE9idFNtRGZUaGV3dG4xR3pscUVwRFpjOUpwNkpYUTAxSUMydlVwOXZZczVpUGdNVDNqTmZkcnZtVldMdHRYS1dyREN6VEtYZ3ZsZjFvRDBrVElDZ20wMVNwNXoyQy1oT0dObXpwbDRVNjRodlE3SnByQW5ma0ktTWc0anVCNTAwXy13MXFuYjNieFdhd0FnaldFaHZ3WVlQRUdneWNWT1U3TTQ?oc=5"
-  },
-  {
-   "titulo": "Norfolk Southern-Union Pacific merger hits new speed bump",
-   "medios": [
-    "11Alive.com",
-    "FreightWaves"
-   ],
-   "n_medios": 2,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 9,
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQUxCa0g5aHZYeWh1MkI1Wmk0Y2ZpeHpPSkp2aWJxRWdob3duNE1nNldYM2ZjVFVIZnFYZm5CNE1MWHc1LUttNXBHU3pHVHZEYVg1YXE0YmM5T241dExXb21BN2NhMkNTRTl2VlFLeURPMDF4M1A2VXVTMzN3N3ZWeUwta2NaNG1WR1lfdWVFNnB1dDRYS3JmNGltdHZmMnBZMHVWeHNOWVRmcktKQ2x1cHhDejRRVXVocUZMTjdGUzFGMUg2emVRY09qZFU0MTRvaHFHVQ?oc=5"
   }
  ],
  "fuentes": [
@@ -758,17 +740,17 @@
   {
    "nombre": "Cinco Días",
    "ok": true,
-   "titulares_24h": 86
+   "titulares_24h": 87
   },
   {
    "nombre": "elEconomista (vía Google)",
    "ok": true,
-   "titulares_24h": 53
+   "titulares_24h": 55
   },
   {
    "nombre": "El Confidencial",
    "ok": true,
-   "titulares_24h": 9
+   "titulares_24h": 10
   },
   {
    "nombre": "Bolsamanía (vía Google)",
@@ -823,7 +805,7 @@
   {
    "nombre": "BBC Economía",
    "ok": true,
-   "titulares_24h": 50
+   "titulares_24h": 51
   },
   {
    "nombre": "The Guardian Economía",
@@ -842,8 +824,8 @@
   },
   {
    "nombre": "Les Echos (vía Google)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "titulares_24h": 100
   },
   {
    "nombre": "BCE (comunicados)",
@@ -868,7 +850,7 @@
   {
    "nombre": "Google Noticias: Inditex",
    "ok": true,
-   "titulares_24h": 14
+   "titulares_24h": 16
   },
   {
    "nombre": "Google News: Inditex",
@@ -878,12 +860,12 @@
   {
    "nombre": "Google Noticias: Visa Inc",
    "ok": true,
-   "titulares_24h": 0
+   "titulares_24h": 1
   },
   {
    "nombre": "Google News: Visa Inc",
    "ok": true,
-   "titulares_24h": 13
+   "titulares_24h": 16
   },
   {
    "nombre": "Google Noticias: Air Liquide",
@@ -898,12 +880,12 @@
   {
    "nombre": "Google Noticias: ASML",
    "ok": true,
-   "titulares_24h": 16
+   "titulares_24h": 18
   },
   {
    "nombre": "Google News: ASML",
    "ok": true,
-   "titulares_24h": 68
+   "titulares_24h": 74
   },
   {
    "nombre": "Google Noticias: Union Pacific",
@@ -913,7 +895,7 @@
   {
    "nombre": "Google News: Union Pacific",
    "ok": true,
-   "titulares_24h": 23
+   "titulares_24h": 24
   },
   {
    "nombre": "Google Noticias: Novo Nordisk",
@@ -923,7 +905,7 @@
   {
    "nombre": "Google News: Novo Nordisk",
    "ok": true,
-   "titulares_24h": 32
+   "titulares_24h": 30
   },
   {
    "nombre": "Google Noticias: TotalEnergies",
@@ -933,17 +915,17 @@
   {
    "nombre": "Google News: TotalEnergies",
    "ok": true,
-   "titulares_24h": 27
+   "titulares_24h": 25
   },
   {
    "nombre": "Google Noticias: Eli Lilly",
    "ok": true,
-   "titulares_24h": 20
+   "titulares_24h": 22
   },
   {
    "nombre": "Google News: Eli Lilly",
    "ok": true,
-   "titulares_24h": 38
+   "titulares_24h": 35
   }
  ],
  "aviso": "Tono automático de titulares (-1 muy negativo, +1 muy positivo) con diccionario financiero. Es un termómetro, no una orden: la interpretación la hace el informe."
