@@ -124,7 +124,7 @@ def main():
     alarmas = alarmas_noticias()
     for i, x in enumerate(filas, 1):
         x["puesto"] = i
-        if i > VERIFICAR_TOP:
+        if i > VERIFICAR_TOP and not x.get("ya_seguida"):  # lo que ya sigues se verifica siempre, aunque no esté arriba
             continue
         f, m, pl = extra[x["yahoo"]]
         try:
@@ -165,7 +165,7 @@ def main():
     candidatas = [x for x in filas if x.get("decision") == "candidata"]
     nuevas = [x for x in candidatas if not x["ya_seguida"]][:8]
     json.dump({"generado_utc": AHORA.isoformat(timespec="minutes"), "fuente": "Yahoo Finance + Tradegate (nota 0-100 v3 y verificación)",
-               "analizadas": len(filas), "verificadas": min(VERIFICAR_TOP, len(filas)),
+               "analizadas": len(filas), "verificadas": sum(1 for x in filas if x.get("verificacion")),
                "candidatas": [x["nombre"] for x in candidatas], "candidatas_nuevas": [x["nombre"] for x in nuevas],
                "ranking": filas}, open("ranking.json", "w"), ensure_ascii=False, indent=1, default=str)
     print("ok", len(filas), "candidatas", len(candidatas))
