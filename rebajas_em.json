@@ -1,0 +1,425 @@
+{
+ "generado_utc": "2026-12-11T11:17+00:00",
+ "metodo": "Prueba 2010-hoy: ¿meter los emergentes en la escalera de rebajas?\nA: escalera solo en el MSCI World (IWDA, sustituto del All-World) -10/-15/-20 % -> 100/150/250 EUR.\nB: A + escalera de emergentes con medio importe (50/75/125). C: A + emergentes con importe completo.\nLos dos indices comparten una reserva de ejemplo de 500 EUR que se repone cada mes (REPOSICION) hasta 500.\nSi un dia saltan los dos, va primero el World. Si no hay dinero suficiente se compra lo que haya y se anota.\nContrafactual: el dinero de cada escalon de emergentes metido ese mismo dia en el World.\nEscribe rebajas_em.json. Sin importes personales.",
+ "world": "IWDA.AS",
+ "emergentes": "IQQE.DE",
+ "emergentes_desde": "2008-06-02",
+ "periodo": "2010-2026",
+ "plan_semanal_ejemplo_eur": 50.0,
+ "resultados": {
+  "reposicion_100_eur_mes": {
+   "A": {
+    "activaciones_world": 22,
+    "activaciones_emergentes": 0,
+    "invertido_eur": 3150,
+    "valor_hoy_eur": 10816,
+    "tir_escalones_pct": 13.19,
+    "faltas": [],
+    "faltas_world": 0,
+    "fechas_emergentes": [],
+    "tir_total_pct": 12.33
+   },
+   "B": {
+    "activaciones_world": 22,
+    "activaciones_emergentes": 27,
+    "invertido_eur": 4825,
+    "valor_hoy_eur": 12868,
+    "tir_escalones_pct": 11.02,
+    "faltas": [
+     {
+      "fecha": "2011-08-19",
+      "indice": "World",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 50
+     },
+     {
+      "fecha": "2020-03-09",
+      "indice": "Emergentes",
+      "escalon": -15,
+      "pedia_eur": 75,
+      "habia_eur": 50
+     },
+     {
+      "fecha": "2020-03-09",
+      "indice": "Emergentes",
+      "escalon": -20,
+      "pedia_eur": 125,
+      "habia_eur": 0
+     },
+     {
+      "fecha": "2025-04-07",
+      "indice": "Emergentes",
+      "escalon": -15,
+      "pedia_eur": 75,
+      "habia_eur": 50
+     }
+    ],
+    "faltas_world": 1,
+    "fechas_emergentes": [
+     "2010-05",
+     "2011-02",
+     "2011-08",
+     "2011-08",
+     "2013-06",
+     "2013-06",
+     "2013-06",
+     "2014-10",
+     "2015-06",
+     "2015-07",
+     "2015-08",
+     "2018-02",
+     "2018-09",
+     "2019-08",
+     "2020-02",
+     "2020-03",
+     "2021-05",
+     "2022-03",
+     "2022-10",
+     "2024-08",
+     "2025-04",
+     "2025-04",
+     "2026-03",
+     "2026-07",
+     "2026-10",
+     "2026-11",
+     "2026-11"
+    ],
+    "emergentes": {
+     "invertido_eur": 1875,
+     "valor_hoy_eur": 3456,
+     "tir_pct": 6.95,
+     "subida_media_12m_pct": 9.8
+    },
+    "mismo_dinero_en_world": {
+     "valor_hoy_eur": 5928,
+     "tir_pct": 12.47,
+     "subida_media_12m_pct": 13.4
+    },
+    "tir_total_pct": 12.15,
+    "mejora_frente_a_A_pp": -0.18,
+    "euros_mas_que_A": 377
+   },
+   "C": {
+    "activaciones_world": 21,
+    "activaciones_emergentes": 25,
+    "invertido_eur": 6150,
+    "valor_hoy_eur": 14819,
+    "tir_escalones_pct": 10.13,
+    "faltas": [
+     {
+      "fecha": "2011-08-05",
+      "indice": "Emergentes",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 100
+     },
+     {
+      "fecha": "2011-08-19",
+      "indice": "World",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 0
+     },
+     {
+      "fecha": "2013-06-24",
+      "indice": "Emergentes",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 150
+     },
+     {
+      "fecha": "2015-08-24",
+      "indice": "World",
+      "escalon": -15,
+      "pedia_eur": 150,
+      "habia_eur": 100
+     },
+     {
+      "fecha": "2020-03-09",
+      "indice": "Emergentes",
+      "escalon": -15,
+      "pedia_eur": 150,
+      "habia_eur": 0
+     },
+     {
+      "fecha": "2020-03-09",
+      "indice": "Emergentes",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 0
+     },
+     {
+      "fecha": "2025-04-07",
+      "indice": "Emergentes",
+      "escalon": -15,
+      "pedia_eur": 150,
+      "habia_eur": 0
+     }
+    ],
+    "faltas_world": 2,
+    "fechas_emergentes": [
+     "2010-05",
+     "2011-02",
+     "2011-08",
+     "2011-08",
+     "2013-06",
+     "2013-06",
+     "2013-06",
+     "2014-10",
+     "2015-06",
+     "2015-07",
+     "2015-08",
+     "2018-02",
+     "2018-09",
+     "2019-08",
+     "2020-02",
+     "2021-05",
+     "2022-03",
+     "2022-10",
+     "2024-08",
+     "2025-04",
+     "2026-03",
+     "2026-07",
+     "2026-10",
+     "2026-11",
+     "2026-11"
+    ],
+    "emergentes": {
+     "invertido_eur": 3300,
+     "valor_hoy_eur": 5944,
+     "tir_pct": 6.9,
+     "subida_media_12m_pct": 6.7
+    },
+    "mismo_dinero_en_world": {
+     "valor_hoy_eur": 9957,
+     "tir_pct": 12.31,
+     "subida_media_12m_pct": 11.8
+    },
+    "tir_total_pct": 12.05,
+    "mejora_frente_a_A_pp": -0.28,
+    "euros_mas_que_A": 1003
+   }
+  },
+  "reposicion_50_eur_mes": {
+   "A": {
+    "activaciones_world": 22,
+    "activaciones_emergentes": 0,
+    "invertido_eur": 3150,
+    "valor_hoy_eur": 10816,
+    "tir_escalones_pct": 13.19,
+    "faltas": [],
+    "faltas_world": 0,
+    "fechas_emergentes": [],
+    "tir_total_pct": 12.33
+   },
+   "B": {
+    "activaciones_world": 22,
+    "activaciones_emergentes": 25,
+    "invertido_eur": 4625,
+    "valor_hoy_eur": 12310,
+    "tir_escalones_pct": 10.95,
+    "faltas": [
+     {
+      "fecha": "2011-08-19",
+      "indice": "World",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 50
+     },
+     {
+      "fecha": "2016-02-09",
+      "indice": "World",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 150
+     },
+     {
+      "fecha": "2020-03-09",
+      "indice": "Emergentes",
+      "escalon": -15,
+      "pedia_eur": 75,
+      "habia_eur": 0
+     },
+     {
+      "fecha": "2020-03-09",
+      "indice": "Emergentes",
+      "escalon": -20,
+      "pedia_eur": 125,
+      "habia_eur": 0
+     },
+     {
+      "fecha": "2025-04-07",
+      "indice": "Emergentes",
+      "escalon": -15,
+      "pedia_eur": 75,
+      "habia_eur": 0
+     }
+    ],
+    "faltas_world": 2,
+    "fechas_emergentes": [
+     "2010-05",
+     "2011-02",
+     "2011-08",
+     "2011-08",
+     "2013-06",
+     "2013-06",
+     "2013-06",
+     "2014-10",
+     "2015-06",
+     "2015-07",
+     "2015-08",
+     "2018-02",
+     "2018-09",
+     "2019-08",
+     "2020-02",
+     "2021-05",
+     "2022-03",
+     "2022-10",
+     "2024-08",
+     "2025-04",
+     "2026-03",
+     "2026-07",
+     "2026-10",
+     "2026-11",
+     "2026-11"
+    ],
+    "emergentes": {
+     "invertido_eur": 1775,
+     "valor_hoy_eur": 3283,
+     "tir_pct": 6.83,
+     "subida_media_12m_pct": 6.7
+    },
+    "mismo_dinero_en_world": {
+     "valor_hoy_eur": 5725,
+     "tir_pct": 12.42,
+     "subida_media_12m_pct": 11.8
+    },
+    "tir_total_pct": 12.15,
+    "mejora_frente_a_A_pp": -0.18,
+    "euros_mas_que_A": 19
+   },
+   "C": {
+    "activaciones_world": 20,
+    "activaciones_emergentes": 25,
+    "invertido_eur": 5750,
+    "valor_hoy_eur": 13474,
+    "tir_escalones_pct": 9.88,
+    "faltas": [
+     {
+      "fecha": "2011-08-05",
+      "indice": "Emergentes",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 100
+     },
+     {
+      "fecha": "2011-08-19",
+      "indice": "World",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 0
+     },
+     {
+      "fecha": "2013-06-24",
+      "indice": "Emergentes",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 150
+     },
+     {
+      "fecha": "2015-08-24",
+      "indice": "World",
+      "escalon": -15,
+      "pedia_eur": 150,
+      "habia_eur": 0
+     },
+     {
+      "fecha": "2016-02-09",
+      "indice": "World",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 50
+     },
+     {
+      "fecha": "2020-03-09",
+      "indice": "World",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 200
+     },
+     {
+      "fecha": "2020-03-09",
+      "indice": "Emergentes",
+      "escalon": -15,
+      "pedia_eur": 150,
+      "habia_eur": 0
+     },
+     {
+      "fecha": "2020-03-09",
+      "indice": "Emergentes",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 0
+     },
+     {
+      "fecha": "2025-04-07",
+      "indice": "World",
+      "escalon": -20,
+      "pedia_eur": 250,
+      "habia_eur": 200
+     },
+     {
+      "fecha": "2025-04-07",
+      "indice": "Emergentes",
+      "escalon": -15,
+      "pedia_eur": 150,
+      "habia_eur": 0
+     }
+    ],
+    "faltas_world": 5,
+    "fechas_emergentes": [
+     "2010-05",
+     "2011-02",
+     "2011-08",
+     "2011-08",
+     "2013-06",
+     "2013-06",
+     "2013-06",
+     "2014-10",
+     "2015-06",
+     "2015-07",
+     "2015-08",
+     "2018-02",
+     "2018-09",
+     "2019-08",
+     "2020-02",
+     "2021-05",
+     "2022-03",
+     "2022-10",
+     "2024-08",
+     "2025-04",
+     "2026-03",
+     "2026-07",
+     "2026-10",
+     "2026-11",
+     "2026-11"
+    ],
+    "emergentes": {
+     "invertido_eur": 3300,
+     "valor_hoy_eur": 5944,
+     "tir_pct": 6.9,
+     "subida_media_12m_pct": 6.7
+    },
+    "mismo_dinero_en_world": {
+     "valor_hoy_eur": 9957,
+     "tir_pct": 12.31,
+     "subida_media_12m_pct": 11.8
+    },
+    "tir_total_pct": 12.04,
+    "mejora_frente_a_A_pp": -0.29,
+    "euros_mas_que_A": 58
+   }
+  }
+ }
+}
