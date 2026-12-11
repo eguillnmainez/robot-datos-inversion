@@ -1,0 +1,26 @@
+name: prueba-nota-larga
+on:
+  schedule:
+    - cron: "0 6 2 * *"   # el día 2 de cada mes
+  push:
+    paths: ["prueba_nota_larga.py", ".github/workflows/prueba_nota_larga.yml"]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install yfinance pandas
+      - run: python prueba_nota_larga.py
+      - run: |
+          git config user.name "robot-datos"
+          git config user.email "robot-datos@users.noreply.github.com"
+          git add prueba_nota_larga.json
+          git commit -m "prueba nota larga $(date -u +%F_%H%M)" || echo "sin cambios"
+          git pull --rebase -X theirs || true
+          git push
