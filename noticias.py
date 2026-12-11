@@ -41,18 +41,18 @@ POS = """sube subid alza alcist record maximo gana ganancia beneficio mejora mej
 impuls crece crecimiento optimis compra eleva elevan recupera rebot fuerte solido acuerdo logra acelera convence
 rally surge soar jump gain gains beat beats record high upgrade upgraded raises raised strong growth rebound
 outperform bullish optimism profit profits boost tops recovery deal approval approved hausse progresse
-breakthrough buyback recompra""".split()
+breakthrough buyback recompra rise rises rising rose resiste conquista""".split()
 NEG = """baja bajad cae caida desplom hund pierde perdida perdidas recorta recorte rebaja rebajan peor bajist
 minimo alerta riesgo crisis temor miedo incertidumbre guerra arancel sancion multa investigacion fraude
 dimite despid quiebra impago recesion inflacion desacelera debil volatil tension conflicto
 fall falls fell drop drops plunge plunges slump tumble tumbles loss losses miss misses cut cuts downgrade
 downgraded warning warns weak fear fears risk risks crisis recession inflation tariff tariffs war sanction
 probe lawsuit fraud default layoffs bearish selloff sell-off slowdown baisse chute recul
-descien desciend retroced deterior frena amenaz congel restriccion correccion correction slid slump""".split()
+descien desciend retroced deterior frena amenaz congel restriccion correccion correction slid slump lag sacud ciberataq curb tighten""".split()
 # 8-dic: raices cortas en ingles que daban falsos aciertos (war-ner, high-er, miss-ion, deal-er, bate-rias...):
 # solo cuentan como palabra entera o con terminaciones normales
 CORTAS = {"war", "cut", "cuts", "miss", "deal", "high", "gain", "gains", "beat", "beats", "fall", "drop", "loss", "risk",
-          "fear", "weak", "jump", "soar", "tops", "bate", "slid", "probe", "rally", "surge", "boost"}
+          "fear", "weak", "jump", "soar", "tops", "bate", "slid", "probe", "rally", "surge", "boost", "lag", "curb", "rise", "rose"}
 SUFIJOS = ("", "s", "es", "ed", "ing", "n", "en", "ped", "ping", "ting", "ning", "est", "ged", "ging")
 # frases que cambian el sentido de sus palabras sueltas: se puntuan como frase y se quitan antes de mirar palabras
 FRASES = {"weight loss": 0, "weight-loss": 0, "perdida de peso": 0, "rate hike": -1, "rate hikes": -1, "subida de tipos": -1,
@@ -93,7 +93,7 @@ BUSQUEDA = {"itx": "Inditex", "v": "Visa Inc", "ai": "Air Liquide", "asml": "ASM
             "novo": "Novo Nordisk", "tte": "TotalEnergies", "lly": "Eli Lilly"}
 
 
-BASURA = re.compile(r"\b(call|put) \(|Stock Price, News, Quote|Interactive Stock Chart|[A-Z]{1,5}\d{6}[CP]\d{8}")
+BASURA = re.compile(r"\b(call|put) \(|Stock Price, News, Quote|Interactive Stock Chart|Mejores Cuotas|[A-Z]{1,5}\d{6}[CP]\d{8}")
 
 
 def norm(s):

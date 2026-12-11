@@ -30,12 +30,23 @@ def semaforo(res):
     color = "verde" if puntos >= 2 else ("rojo" if puntos <= -2 else "amarillo")
     return {"color": color, "puntos": puntos, "motivos": motivos}
 
+def _verificacion():
+    """Decisión del buscador (ranking.json) por ticker: reglas del 8-dic, solo se compra lo que queda en 'candidata'."""
+    import json
+    try:
+        rk = json.load(open("ranking.json"))
+        return {x["ticker"]: x for x in rk.get("ranking", []) if x.get("decision")}
+    except Exception:
+        return {}
+
+
 def alertas(res, cfg):
     out = []
+    verif = _verificacion()
     rojo = res["semaforo"]["color"] == "rojo"
     vix = next((x.get("valor") for x in res.get("mercado", []) if x.get("nombre") == "VIX"), None)
     if vix is not None and vix > 30:
-        out.append({"valor": "Mercado", "tipo": "verde", "texto": f"PÁNICO: VIX {vix} > 30. Regla de pánico activa: proponer usar la mitad de la hucha (acción en zona o índice), máx. 1 vez cada 30 días."})
+        out.append({"valor": "Mercado", "tipo": "verde", "texto": f"PÁNICO: VIX {vix} > 30. Regla de pánico activa: proponer usar la mitad de la reserva para oportunidades (acción en zona o índice), máx. 1 vez cada 30 días."})
     for v in cfg["valores"]:
         x = res["valores"].get(v["id"], {})
         p = x.get("precio_eur")
@@ -55,6 +66,10 @@ def alertas(res, cfg):
             if nota is not None and nota < 70: bloqueos.append(f"nota {nota} < 70")
             if dias is not None and 0 <= dias <= 7: bloqueos.append(f"resultados en {dias} días")
             if rojo: bloqueos.append("semáforo de mercado en rojo")
+            vr = verif.get(v.get("yahoo"))
+            if vr and vr["decision"] != "candidata":
+                fallos = [t_["prueba"] for t_ in vr.get("verificacion") or [] if t_.get("ok") is False]
+                bloqueos.append(f"la verificación la deja en «{vr['decision']}»" + (f" (no pasa: {'; '.join(fallos)})" if fallos else ""))
             if bloqueos: out.append({"valor": nombre, "tipo": "amarillo", "texto": f"{nombre} en zona de entrada ({p} €), pero: " + ", ".join(bloqueos) + "."})
             else: out.append({"valor": nombre, "tipo": "verde", "texto": f"{nombre} en zona de entrada ({p} €, {lo}-{hi} €) con nota {nota}: candidata a compra (confirmar con una 2.ª fuente)."})
         if nota is not None and nota < 40:
