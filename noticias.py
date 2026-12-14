@@ -93,7 +93,10 @@ BUSQUEDA = {"itx": "Inditex", "v": "Visa Inc", "ai": "Air Liquide", "asml": "ASM
             "novo": "Novo Nordisk", "tte": "TotalEnergies", "lly": "Eli Lilly"}
 
 
-BASURA = re.compile(r"\b(call|put) \(|Stock Price, News, Quote|Interactive Stock Chart|Mejores Cuotas|[A-Z]{1,5}\d{6}[CP]\d{8}")
+BASURA = re.compile(r"\b(call|put) \(|Stock Price, News, Quote|Interactive Stock Chart|Mejores Cuotas|Listado de noticias para la categor|Composition Indices|[A-Z]{1,5}\d{6}[CP]\d{8}")
+# nombres que también son palabras corrientes: el titular debe nombrarlos y no hablar de otra cosa (11-dic: "visa" de inmigración)
+REQUIERE = {"v": re.compile(r"(?i)\bvisa\b")}
+EXCLUIR = {"v": re.compile(r"(?i)visa (rules|requirements|applications?|holders?|policy|policies|fees?|ban|waiver|free|on arrival|system|scheme|route|sponsor)|\bvisas\b|passport|immigra|inmigra|schengen|golden visa|visado|work visa|student visa|h-1b|travel ban|asylum")}
 
 
 def norm(s):
@@ -229,6 +232,8 @@ def main():
             continue
         alias = [norm(a).strip() for a in ALIAS.get(vid, [])] + [norm(v["nombre"]).strip()]
         sel = [x for x in unicos if x["busqueda"] == vid or any((" " + a) in norm(x["titulo"]) for a in alias if a)]
+        if vid in REQUIERE:
+            sel = [x for x in sel if REQUIERE[vid].search(x["titulo"]) and not EXCLUIR[vid].search(x["titulo"])]
         medios = sorted({x["medio"] for x in sel})
         alarmas = [{"titulo": x["titulo"], "medio": x["medio"], "url": x["url"], "fecha": x["fecha"], "motivo": es_alarma(x["titulo"])}
                    for x in sel if es_alarma(x["titulo"]) and x["tono"] <= 0]

@@ -63,6 +63,24 @@ def main():
             moneda = "EUR" if v["yahoo"].endswith((".DE", ".AS", ".PA", ".MC", ".MI")) else ("USD" if "." not in v["yahoo"] else None)
             if p and moneda and fx.get(moneda):
                 r = {"precio_eur": round(p / fx[moneda], 4), "fuente": "Yahoo Finance (unos 15 min de retraso)", "var_dia_pct": None, "hora_utc": hora}
+        if r and r["fuente"].startswith("Tradegate") and v.get("yahoo"):
+            # segunda fuente (12-dic): si Tradegate y Yahoo no cuadran, se avisa para comprobar (no se cambia el precio)
+            p2, hora2 = yahoo(v["yahoo"])
+            moneda = "EUR" if v["yahoo"].endswith((".DE", ".AS", ".PA", ".MC", ".MI", ".CO")) else ("USD" if "." not in v["yahoo"] else None)
+            if moneda == "EUR" and v["yahoo"].endswith(".CO"):
+                moneda = None  # coronas danesas: sin cambio fiable aquí
+            if p2 and moneda and fx.get(moneda):
+                p2 = p2 / fx[moneda]
+                dif = (r["precio_eur"] / p2 - 1) * 100
+                try:
+                    min_ = abs((AHORA - dt.datetime.fromisoformat(hora2)).total_seconds()) / 60
+                except Exception:
+                    min_ = 999
+                limite = 2.0 if min_ <= 45 else 4.0
+                r["segunda_fuente"] = {"yahoo_eur": round(p2, 4), "hora_utc": hora2, "dif_pct": round(dif, 2)}
+                if abs(dif) > limite:
+                    r["dudoso"] = True
+                    r["aviso"] = f"Tradegate y Yahoo difieren {str(round(dif, 1)).replace('.', ',')} %: comprobar en la app antes de decidir"
         if r:
             out[v["id"]] = dict(r, nombre=v["nombre"], isin=v.get("isin"))
         else:
