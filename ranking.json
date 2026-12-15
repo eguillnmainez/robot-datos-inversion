@@ -1,27 +1,28 @@
 {
- "generado_utc": "2026-12-14T07:42+00:00",
+ "generado_utc": "2026-12-15T07:23+00:00",
  "fuente": "Yahoo Finance + Tradegate (nota 0-100 v3 y verificación)",
  "analizadas": 63,
- "verificadas": 27,
+ "verificadas": 26,
  "candidatas": [
   "Union Pacific",
   "Eli Lilly",
   "AstraZeneca",
   "Adidas",
+  "Heineken",
   "Costco",
   "Mastercard",
   "Allianz",
-  "Novo Nordisk",
-  "Heineken",
+  "Novartis",
   "Moody's"
  ],
  "candidatas_nuevas": [
   "AstraZeneca",
   "Adidas",
+  "Heineken",
   "Costco",
   "Mastercard",
   "Allianz",
-  "Heineken",
+  "Novartis",
   "Moody's"
  ],
  "ranking": [
@@ -30,8 +31,8 @@
    "ticker": "HON",
    "nombre": "Honeywell",
    "moneda_original": "USD",
-   "precio_eur": 211.63,
-   "fecha": "2026-12-11",
+   "precio_eur": 207.85,
+   "fecha": "2026-12-14",
    "puntuacion": 81,
    "bloques": {
     "calidad": 19,
@@ -48,11 +49,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 19.25 %; 6.81 % sobre media 200"
+     "motivo": "momentum 12-1 meses 17.48 %; 4.92 % sobre media 200"
     },
     "valoracion": {
      "puntos": 12,
-     "motivo": "PER 23.1; EBIT/valor empresa 8.2 %; potencial al objetivo medio 12.5 %"
+     "motivo": "PER 22.7; EBIT/valor empresa 8.3 %; potencial al objetivo medio 14.4 %"
     },
     "revisiones": {
      "puntos": 20,
@@ -67,16 +68,16 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 24.22,
-   "sobre_media200_pct": 6.81,
-   "media50_eur": 198.88,
-   "fuerza_vs_allworld_12m": 8.95,
-   "per_futuro": 23.065449,
-   "potencial_analistas_pct": 12.5,
-   "objetivo_eur": 238.11,
+   "var_12m": 21.63,
+   "sobre_media200_pct": 4.92,
+   "media50_eur": 199.25,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 22.701887,
+   "potencial_analistas_pct": 14.4,
+   "objetivo_eur": 237.69,
    "proximos_resultados": "2027-01-28",
    "fscore": 5,
-   "altman_z": 2.63,
+   "altman_z": 2.62,
    "sector": "Industrials",
    "ya_seguida": false,
    "puesto": 1,
@@ -89,7 +90,7 @@
     {
      "prueba": "Riesgo de quiebra (Altman Z)",
      "ok": true,
-     "dato": "2.63 (zona gris)"
+     "dato": "2.62 (zona gris)"
     },
     {
      "prueba": "Beneficio positivo todos los años",
@@ -109,12 +110,12 @@
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": true,
-     "dato": "6.81 %"
+     "dato": "4.92 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 45 días"
+     "dato": "resultados en 44 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
@@ -124,18 +125,18 @@
    ],
    "decision": "vigilar",
    "umbrales": {
-    "entrada": "Zona de compra 188.94–208.82 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por encima (211.63 €)",
-    "entrada_min_eur": 188.94,
-    "entrada_max_eur": 208.82,
-    "en_zona": false,
+    "entrada": "Zona de compra 189.29–209.21 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
+    "entrada_min_eur": 189.29,
+    "entrada_max_eur": 209.21,
+    "en_zona": true,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 156.62 € si compras a 208.82 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "238.11 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 238.11,
-    "stop_eur": 156.62
+    "vender": "Vender si cae un 25 % desde la compra (≈ 155.89 € si compras a 207.85 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "237.69 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 237.69,
+    "stop_eur": 155.89
    },
    "por_que": [
-    "Momentum 10/10: momentum 12-1 meses 19.25 %; 6.81 % sobre media 200",
+    "Momentum 10/10: momentum 12-1 meses 17.48 %; 4.92 % sobre media 200",
     "Revisiones de beneficios 20/20: estimaciones 30 días: 12.0 suben / 2.0 bajan; última sorpresa 4.9 %",
     "Dinero inteligente 10/10: compras de directivos 6 meses: 435.0; neto 2194247.0 (13F: lo añade el informe)"
    ],
@@ -143,7 +144,7 @@
     "Aviso: Salud contable (Piotroski F-Score)",
     "Aviso: Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)"
    ],
-   "resumen": "Vigilar: nota 81/100, pasa 5 de 7 pruebas, F-Score 5/9",
+   "resumen": "Vigilar: nota 81/100, pasa 5 de 7 pruebas, F-Score 5/9 y está en zona de compra",
    "justificacion": "Honeywell queda en el puesto 1 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
@@ -157,8 +158,8 @@
    "ticker": "UNP",
    "nombre": "Union Pacific",
    "moneda_original": "USD",
-   "precio_eur": 266.31,
-   "fecha": "2026-12-11",
+   "precio_eur": 263.52,
+   "fecha": "2026-12-14",
    "puntuacion": 81,
    "bloques": {
     "calidad": 23,
@@ -175,11 +176,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 35.61 %; 10.64 % sobre media 200"
+     "motivo": "momentum 12-1 meses 37.93 %; 9.38 % sobre media 200"
     },
     "valoracion": {
      "puntos": 14,
-     "motivo": "PER 19.8; EBIT/valor empresa 5.3 %; potencial al objetivo medio 16.1 %"
+     "motivo": "PER 19.7; EBIT/valor empresa 5.3 %; potencial al objetivo medio 17.1 %"
     },
     "revisiones": {
      "puntos": 20,
@@ -194,16 +195,16 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 34.14,
-   "sobre_media200_pct": 10.64,
-   "media50_eur": 263.81,
-   "fuerza_vs_allworld_12m": 17.65,
-   "per_futuro": 19.822031,
-   "potencial_analistas_pct": 16.1,
-   "objetivo_eur": 309.23,
+   "var_12m": 33.19,
+   "sobre_media200_pct": 9.38,
+   "media50_eur": 264.16,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 19.65604,
+   "potencial_analistas_pct": 17.1,
+   "objetivo_eur": 308.58,
    "proximos_resultados": "2027-01-26",
    "fscore": 7,
-   "altman_z": 4.21,
+   "altman_z": 4.2,
    "sector": "Industrials",
    "ya_seguida": true,
    "puesto": 2,
@@ -216,7 +217,7 @@
     {
      "prueba": "Riesgo de quiebra (Altman Z)",
      "ok": true,
-     "dato": "4.21 (sana)"
+     "dato": "4.2 (sana)"
     },
     {
      "prueba": "Beneficio positivo todos los años",
@@ -236,17 +237,17 @@
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": true,
-     "dato": "10.64 %"
+     "dato": "9.38 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 43 días"
+     "dato": "resultados en 42 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 266.31 € / Tradegate 265.0 €: -0.5 %"
+     "dato": "Yahoo 263.52 € / Tradegate 264.6 €: 0.4 %"
     },
     {
      "prueba": "Sin noticias graves confirmadas por ≥ 2 medios",
@@ -261,13 +262,13 @@
     "entrada_max_eur": 270,
     "en_zona": true,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 199.73 € si compras a 266.31 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "vender": "Vender si cae un 25 % desde la compra (≈ 197.64 € si compras a 263.52 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
     "objetivo": "305 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
     "objetivo_eur": 305,
-    "stop_eur": 199.73
+    "stop_eur": 197.64
    },
    "por_que": [
-    "Momentum 10/10: momentum 12-1 meses 35.61 %; 10.64 % sobre media 200",
+    "Momentum 10/10: momentum 12-1 meses 37.93 %; 9.38 % sobre media 200",
     "Revisiones de beneficios 20/20: estimaciones 30 días: 11.0 suben / 6.0 bajan; última sorpresa 1.6 %",
     "Calidad 23/30: ROE 39 %, margen 41 %, deuda/capital 141, F-Score 7/9, rentab. bruta 16 %"
    ],
@@ -276,6 +277,138 @@
    ],
    "resumen": "Candidata: nota 81/100, pasa 8 de 9 pruebas, F-Score 7/9 y está en zona de compra",
    "justificacion": "Union Pacific queda en el puesto 2 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "fuentes": [
+    "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
+    "Tradegate: segunda fuente de precio, en €",
+    "Lector de noticias del robot (22 medios)",
+    "13F de grandes fondos revisado a mano (cuando lo hay)"
+   ]
+  },
+  {
+   "yahoo": "LLY",
+   "ticker": "LLY",
+   "nombre": "Eli Lilly",
+   "moneda_original": "USD",
+   "precio_eur": 1264.13,
+   "fecha": "2026-12-14",
+   "puntuacion": 80,
+   "bloques": {
+    "calidad": 25,
+    "tendencia": 10,
+    "valoracion": 6,
+    "revisiones": 20,
+    "dinero_inteligente": 9,
+    "riesgo": 10
+   },
+   "puntuacion_bloques": {
+    "calidad": {
+     "puntos": 25,
+     "motivo": "ROE 86 %, margen 51 %, deuda/capital 123, F-Score 7/9, rentab. bruta 48 %"
+    },
+    "tendencia": {
+     "puntos": 10,
+     "motivo": "momentum 12-1 meses 49.85 %; 26.25 % sobre media 200"
+    },
+    "valoracion": {
+     "puntos": 6,
+     "motivo": "PER 26.7; EBIT/valor empresa 2.4 %; potencial al objetivo medio 10.7 %"
+    },
+    "revisiones": {
+     "puntos": 20,
+     "motivo": "estimaciones 30 días: 2.0 suben / 1.0 bajan; última sorpresa 17.9 %"
+    },
+    "dinero_inteligente": {
+     "puntos": 9,
+     "motivo": "13F 3T-2026: 6 gestores aumentan y 0 reducen"
+    },
+    "riesgo": {
+     "puntos": 10,
+     "motivo": "sin alertas"
+    }
+   },
+   "var_12m": 47.43,
+   "sobre_media200_pct": 26.25,
+   "media50_eur": 1207.47,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 26.705458,
+   "potencial_analistas_pct": 10.7,
+   "objetivo_eur": 1399.73,
+   "proximos_resultados": "2027-02-03",
+   "fscore": 7,
+   "altman_z": 10.45,
+   "sector": "Healthcare",
+   "ya_seguida": true,
+   "puesto": 3,
+   "verificacion": [
+    {
+     "prueba": "Salud contable (Piotroski F-Score)",
+     "ok": true,
+     "dato": "7/9 (≥ 6 sana; ≤ 3 descartar)"
+    },
+    {
+     "prueba": "Riesgo de quiebra (Altman Z)",
+     "ok": true,
+     "dato": "10.45 (sana)"
+    },
+    {
+     "prueba": "Beneficio positivo todos los años",
+     "ok": true,
+     "dato": "4 años revisados"
+    },
+    {
+     "prueba": "Deuda razonable (deuda neta / EBITDA < 3)",
+     "ok": true,
+     "dato": "1.0 veces"
+    },
+    {
+     "prueba": "Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
+     "ok": true,
+     "dato": "48 %"
+    },
+    {
+     "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
+     "ok": true,
+     "dato": "26.25 %"
+    },
+    {
+     "prueba": "Sin resultados en los próximos 7 días",
+     "ok": true,
+     "dato": "resultados en 50 días"
+    },
+    {
+     "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
+     "ok": true,
+     "dato": "Yahoo 1264.13 € / Tradegate 1268.4 €: 0.3 %"
+    },
+    {
+     "prueba": "Sin noticias graves confirmadas por ≥ 2 medios",
+     "ok": true,
+     "dato": "nada grave"
+    }
+   ],
+   "decision": "candidata",
+   "umbrales": {
+    "entrada": "Zona de compra 1100–1200 € (fijada en su ficha) · hoy está por encima (1264.13 €)",
+    "entrada_min_eur": 1100,
+    "entrada_max_eur": 1200,
+    "en_zona": false,
+    "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
+    "vender": "Vender si cae un 25 % desde la compra (≈ 900.0 € si compras a 1200 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "1400 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 1400,
+    "stop_eur": 900.0
+   },
+   "por_que": [
+    "Momentum 10/10: momentum 12-1 meses 49.85 %; 26.25 % sobre media 200",
+    "Revisiones de beneficios 20/20: estimaciones 30 días: 2.0 suben / 1.0 bajan; última sorpresa 17.9 %",
+    "Dinero inteligente 9/10: 13F 3T-2026: 6 gestores aumentan y 0 reducen"
+   ],
+   "riesgos": [
+    "Más débil en valoración: PER 26.7; EBIT/valor empresa 2.4 %; potencial al objetivo medio 10.7 %",
+    "Ha subido mucho: 26.25 % sobre su media de 200 sesiones"
+   ],
+   "resumen": "Candidata: nota 80/100, pasa 9 de 9 pruebas, F-Score 7/9",
+   "justificacion": "Eli Lilly queda en el puesto 3 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -310,7 +443,7 @@
     },
     "valoracion": {
      "puntos": 17,
-     "motivo": "PER 7.3; EBIT/valor empresa s/d %; potencial al objetivo medio 22.4 %"
+     "motivo": "PER 7.2; EBIT/valor empresa s/d %; potencial al objetivo medio 23.2 %"
     },
     "revisiones": {
      "puntos": 20,
@@ -329,15 +462,15 @@
    "sobre_media200_pct": 0.85,
    "media50_eur": 80.16,
    "fuerza_vs_allworld_12m": 26.74,
-   "per_futuro": 7.2601943,
-   "potencial_analistas_pct": 22.4,
-   "objetivo_eur": 93.21,
+   "per_futuro": 7.247797,
+   "potencial_analistas_pct": 23.2,
+   "objetivo_eur": 93.61,
    "proximos_resultados": "2027-02-10",
    "fscore": 4,
    "altman_z": null,
    "sector": "Energy",
    "ya_seguida": true,
-   "puesto": 3,
+   "puesto": 4,
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
@@ -372,12 +505,12 @@
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 58 días"
+     "dato": "resultados en 57 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 76.13 € / Tradegate 76.6 €: 0.6 %"
+     "dato": "Yahoo 76.13 € / Tradegate 76.09 €: -0.1 %"
     },
     {
      "prueba": "Sin noticias graves confirmadas por ≥ 2 medios",
@@ -400,14 +533,14 @@
    "por_que": [
     "Momentum 10/10: momentum 12-1 meses 55.49 %; 0.85 % sobre media 200",
     "Revisiones de beneficios 20/20: estimaciones 30 días: 5.0 suben / 0.0 bajan; última sorpresa 1.5 %",
-    "Valoración 17/20: PER 7.3; EBIT/valor empresa s/d %; potencial al objetivo medio 22.4 %"
+    "Valoración 17/20: PER 7.2; EBIT/valor empresa s/d %; potencial al objetivo medio 23.2 %"
    ],
    "riesgos": [
     "Aviso: Salud contable (Piotroski F-Score)",
     "Aviso: Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)"
    ],
    "resumen": "Vigilar: nota 78/100, pasa 6 de 8 pruebas, F-Score 4/9 y está en zona de compra",
-   "justificacion": "TotalEnergies queda en el puesto 3 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "justificacion": "TotalEnergies queda en el puesto 4 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -420,8 +553,8 @@
    "ticker": "UNH",
    "nombre": "UnitedHealth",
    "moneda_original": "USD",
-   "precio_eur": 317.5,
-   "fecha": "2026-12-11",
+   "precio_eur": 315.09,
+   "fecha": "2026-12-14",
    "puntuacion": 78,
    "bloques": {
     "calidad": 14,
@@ -438,11 +571,11 @@
     },
     "tendencia": {
      "puntos": 6,
-     "motivo": "momentum 12-1 meses 30.28 %; -1.53 % sobre media 200"
+     "motivo": "momentum 12-1 meses 29.39 %; -2.38 % sobre media 200"
     },
     "valoracion": {
      "puntos": 18,
-     "motivo": "PER 14.6; EBIT/valor empresa 5.2 %; potencial al objetivo medio 38.1 %"
+     "motivo": "PER 14.5; EBIT/valor empresa 5.2 %; potencial al objetivo medio 38.7 %"
     },
     "revisiones": {
      "puntos": 20,
@@ -457,19 +590,19 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 15.4,
-   "sobre_media200_pct": -1.53,
-   "media50_eur": 342.77,
-   "fuerza_vs_allworld_12m": 1.21,
-   "per_futuro": 14.565742,
-   "potencial_analistas_pct": 38.1,
-   "objetivo_eur": 438.55,
+   "var_12m": 12.38,
+   "sobre_media200_pct": -2.38,
+   "media50_eur": 342.5,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 14.486027,
+   "potencial_analistas_pct": 38.7,
+   "objetivo_eur": 437.01,
    "proximos_resultados": "2027-01-12",
    "fscore": 6,
-   "altman_z": 2.87,
+   "altman_z": 2.86,
    "sector": "Healthcare",
    "ya_seguida": false,
-   "puesto": 4,
+   "puesto": 5,
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
@@ -479,7 +612,7 @@
     {
      "prueba": "Riesgo de quiebra (Altman Z)",
      "ok": true,
-     "dato": "2.87 (zona gris)"
+     "dato": "2.86 (zona gris)"
     },
     {
      "prueba": "Beneficio positivo todos los años",
@@ -499,174 +632,42 @@
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": false,
-     "dato": "-1.53 %"
+     "dato": "-2.38 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 29 días"
+     "dato": "resultados en 28 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 317.5 € / Tradegate 318.0 €: 0.2 %"
+     "dato": "Yahoo 315.09 € / Tradegate 319.8 €: 1.5 %"
     }
    ],
    "decision": "descartada",
    "umbrales": {
-    "entrada": "Zona de compra 325.63–359.91 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por debajo (317.5 €)",
-    "entrada_min_eur": 325.63,
-    "entrada_max_eur": 359.91,
+    "entrada": "Zona de compra 325.38–359.62 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por debajo (315.09 €)",
+    "entrada_min_eur": 325.38,
+    "entrada_max_eur": 359.62,
     "en_zona": false,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 238.12 € si compras a 317.5 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "438.55 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 438.55,
-    "stop_eur": 238.12
+    "vender": "Vender si cae un 25 % desde la compra (≈ 236.32 € si compras a 315.09 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "437.01 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 437.01,
+    "stop_eur": 236.32
    },
    "por_que": [
     "Revisiones de beneficios 20/20: estimaciones 30 días: 1.0 suben / 0.0 bajan; última sorpresa 13.3 %",
     "Dinero inteligente 10/10: compras de directivos 6 meses: 47.0; neto 9122.0 (13F: lo añade el informe)",
-    "Valoración 18/20: PER 14.6; EBIT/valor empresa 5.2 %; potencial al objetivo medio 38.1 %"
+    "Valoración 18/20: PER 14.5; EBIT/valor empresa 5.2 %; potencial al objetivo medio 38.7 %"
    ],
    "riesgos": [
     "No pasa: Precio por encima de su media de 200 sesiones (filtro de riesgo)",
     "Más débil en calidad: ROE 16 %, margen 6 %, deuda/capital 70, F-Score 6/9, rentab. bruta 27 %"
    ],
    "resumen": "Descartada: nota 78/100, pasa 7 de 8 pruebas, F-Score 6/9",
-   "justificacion": "UnitedHealth queda en el puesto 4 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: revisiones de beneficios, dinero inteligente. No pasa: Precio por encima de su media de 200 sesiones (filtro de riesgo). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
-   "fuentes": [
-    "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
-    "Tradegate: segunda fuente de precio, en €",
-    "Lector de noticias del robot (22 medios)",
-    "13F de grandes fondos revisado a mano (cuando lo hay)"
-   ]
-  },
-  {
-   "yahoo": "LLY",
-   "ticker": "LLY",
-   "nombre": "Eli Lilly",
-   "moneda_original": "USD",
-   "precio_eur": 1277.52,
-   "fecha": "2026-12-11",
-   "puntuacion": 78,
-   "bloques": {
-    "calidad": 25,
-    "tendencia": 10,
-    "valoracion": 4.5,
-    "revisiones": 20,
-    "dinero_inteligente": 9,
-    "riesgo": 10
-   },
-   "puntuacion_bloques": {
-    "calidad": {
-     "puntos": 25,
-     "motivo": "ROE 86 %, margen 51 %, deuda/capital 123, F-Score 7/9, rentab. bruta 48 %"
-    },
-    "tendencia": {
-     "puntos": 10,
-     "motivo": "momentum 12-1 meses 51.33 %; 27.83 % sobre media 200"
-    },
-    "valoracion": {
-     "puntos": 4.5,
-     "motivo": "PER 27.0; EBIT/valor empresa 2.3 %; potencial al objetivo medio 9.8 %"
-    },
-    "revisiones": {
-     "puntos": 20,
-     "motivo": "estimaciones 30 días: 14.0 suben / 0.0 bajan; última sorpresa 17.9 %"
-    },
-    "dinero_inteligente": {
-     "puntos": 9,
-     "motivo": "13F 3T-2026: 6 gestores aumentan y 0 reducen"
-    },
-    "riesgo": {
-     "puntos": 10,
-     "motivo": "sin alertas"
-    }
-   },
-   "var_12m": 50.41,
-   "sobre_media200_pct": 27.83,
-   "media50_eur": 1202.48,
-   "fuerza_vs_allworld_12m": 31.92,
-   "per_futuro": 26.984919,
-   "potencial_analistas_pct": 9.8,
-   "objetivo_eur": 1402.71,
-   "proximos_resultados": "2027-02-03",
-   "fscore": 7,
-   "altman_z": 10.52,
-   "sector": "Healthcare",
-   "ya_seguida": true,
-   "puesto": 5,
-   "verificacion": [
-    {
-     "prueba": "Salud contable (Piotroski F-Score)",
-     "ok": true,
-     "dato": "7/9 (≥ 6 sana; ≤ 3 descartar)"
-    },
-    {
-     "prueba": "Riesgo de quiebra (Altman Z)",
-     "ok": true,
-     "dato": "10.52 (sana)"
-    },
-    {
-     "prueba": "Beneficio positivo todos los años",
-     "ok": true,
-     "dato": "4 años revisados"
-    },
-    {
-     "prueba": "Deuda razonable (deuda neta / EBITDA < 3)",
-     "ok": true,
-     "dato": "1.0 veces"
-    },
-    {
-     "prueba": "Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
-     "ok": true,
-     "dato": "48 %"
-    },
-    {
-     "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
-     "ok": true,
-     "dato": "27.83 %"
-    },
-    {
-     "prueba": "Sin resultados en los próximos 7 días",
-     "ok": true,
-     "dato": "resultados en 51 días"
-    },
-    {
-     "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
-     "ok": true,
-     "dato": "Yahoo 1277.52 € / Tradegate 1274.8 €: -0.2 %"
-    },
-    {
-     "prueba": "Sin noticias graves confirmadas por ≥ 2 medios",
-     "ok": true,
-     "dato": "nada grave"
-    }
-   ],
-   "decision": "candidata",
-   "umbrales": {
-    "entrada": "Zona de compra 1100–1200 € (fijada en su ficha) · hoy está por encima (1277.52 €)",
-    "entrada_min_eur": 1100,
-    "entrada_max_eur": 1200,
-    "en_zona": false,
-    "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 900.0 € si compras a 1200 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "1400 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 1400,
-    "stop_eur": 900.0
-   },
-   "por_que": [
-    "Momentum 10/10: momentum 12-1 meses 51.33 %; 27.83 % sobre media 200",
-    "Revisiones de beneficios 20/20: estimaciones 30 días: 14.0 suben / 0.0 bajan; última sorpresa 17.9 %",
-    "Dinero inteligente 9/10: 13F 3T-2026: 6 gestores aumentan y 0 reducen"
-   ],
-   "riesgos": [
-    "Más débil en valoración: PER 27.0; EBIT/valor empresa 2.3 %; potencial al objetivo medio 9.8 %",
-    "Ha subido mucho: 27.83 % sobre su media de 200 sesiones"
-   ],
-   "resumen": "Candidata: nota 78/100, pasa 9 de 9 pruebas, F-Score 7/9",
-   "justificacion": "Eli Lilly queda en el puesto 5 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "justificacion": "UnitedHealth queda en el puesto 5 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: revisiones de beneficios, dinero inteligente. No pasa: Precio por encima de su media de 200 sesiones (filtro de riesgo). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -701,7 +702,7 @@
     },
     "valoracion": {
      "puntos": 12,
-     "motivo": "PER 21.3; EBIT/valor empresa 2.5 %; potencial al objetivo medio 69.9 %"
+     "motivo": "PER 21.3; EBIT/valor empresa 2.5 %; potencial al objetivo medio 67.3 %"
     },
     "revisiones": {
      "puntos": 20,
@@ -720,9 +721,9 @@
    "sobre_media200_pct": -13.05,
    "media50_eur": 1362.97,
    "fuerza_vs_allworld_12m": 16.12,
-   "per_futuro": 21.319162,
-   "potencial_analistas_pct": 69.9,
-   "objetivo_eur": 2064.12,
+   "per_futuro": 21.31565,
+   "potencial_analistas_pct": 67.3,
+   "objetivo_eur": 2032.52,
    "proximos_resultados": "2027-01-27",
    "fscore": 8,
    "altman_z": 11.11,
@@ -763,12 +764,12 @@
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 44 días"
+     "dato": "resultados en 43 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 1214.8 € / Tradegate 1216.6 €: 0.1 %"
+     "dato": "Yahoo 1214.8 € / Tradegate 1185.6 €: -2.4 %"
     },
     {
      "prueba": "Sin noticias graves confirmadas por ≥ 2 medios",
@@ -832,7 +833,7 @@
     },
     "valoracion": {
      "puntos": 17,
-     "motivo": "PER 8.3; EBIT/valor empresa s/d %; potencial al objetivo medio 32.3 %"
+     "motivo": "PER 8.2; EBIT/valor empresa s/d %; potencial al objetivo medio 33.2 %"
     },
     "revisiones": {
      "puntos": 20,
@@ -851,8 +852,8 @@
    "sobre_media200_pct": -7.34,
    "media50_eur": 11.06,
    "fuerza_vs_allworld_12m": -6.85,
-   "per_futuro": 8.288321,
-   "potencial_analistas_pct": 32.3,
+   "per_futuro": 8.2306185,
+   "potencial_analistas_pct": 33.2,
    "objetivo_eur": 13.68,
    "proximos_resultados": "2027-02-03",
    "fscore": 5,
@@ -889,12 +890,12 @@
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 51 días"
+     "dato": "resultados en 50 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 10.34 € / Tradegate 10.334 €: -0.1 %"
+     "dato": "Yahoo 10.34 € / Tradegate 10.27 €: -0.7 %"
     }
    ],
    "decision": "descartada",
@@ -911,7 +912,7 @@
    },
    "por_que": [
     "Revisiones de beneficios 20/20: estimaciones 30 días: 1.0 suben / 0.0 bajan; última sorpresa 5.9 %",
-    "Valoración 17/20: PER 8.3; EBIT/valor empresa s/d %; potencial al objetivo medio 32.3 %",
+    "Valoración 17/20: PER 8.2; EBIT/valor empresa s/d %; potencial al objetivo medio 33.2 %",
     "Momentum 6/10: momentum 12-1 meses 15.63 %; -7.34 % sobre media 200"
    ],
    "riesgos": [
@@ -932,8 +933,8 @@
    "ticker": "AZN.L",
    "nombre": "AstraZeneca",
    "moneda_original": "GBp",
-   "precio_eur": 172.27,
-   "fecha": "2026-12-14",
+   "precio_eur": 172.58,
+   "fecha": "2026-12-11",
    "puntuacion": 73,
    "bloques": {
     "calidad": 29,
@@ -950,11 +951,11 @@
     },
     "tendencia": {
      "puntos": 8,
-     "motivo": "momentum 12-1 meses 8.03 %; 10.32 % sobre media 200"
+     "motivo": "momentum 12-1 meses 8.71 %; 10.51 % sobre media 200"
     },
     "valoracion": {
      "puntos": 13,
-     "motivo": "PER 17.0; EBIT/valor empresa s/d %; potencial al objetivo medio 16.1 %"
+     "motivo": "PER 16.8; EBIT/valor empresa s/d %; potencial al objetivo medio 17.9 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -969,13 +970,13 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 11.14,
-   "sobre_media200_pct": 10.32,
-   "media50_eur": 160.74,
-   "fuerza_vs_allworld_12m": -3.37,
-   "per_futuro": 17.008808,
-   "potencial_analistas_pct": 16.1,
-   "objetivo_eur": 200.0,
+   "var_12m": 12.54,
+   "sobre_media200_pct": 10.51,
+   "media50_eur": 160.07,
+   "fuerza_vs_allworld_12m": -2.34,
+   "per_futuro": 16.755827,
+   "potencial_analistas_pct": 17.9,
+   "objetivo_eur": 200.37,
    "proximos_resultados": "2027-02-09",
    "fscore": 8,
    "altman_z": null,
@@ -1011,35 +1012,35 @@
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": true,
-     "dato": "10.32 %"
+     "dato": "10.51 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 57 días"
+     "dato": "resultados en 56 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 172.27 € / Tradegate 174.3 €: 1.2 %"
+     "dato": "Yahoo 172.58 € / Tradegate 167.9 €: -2.7 %"
     }
    ],
    "decision": "candidata",
    "umbrales": {
-    "entrada": "Zona de compra 152.7–168.78 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por encima (172.27 €)",
-    "entrada_min_eur": 152.7,
-    "entrada_max_eur": 168.78,
+    "entrada": "Zona de compra 152.07–168.07 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por encima (172.58 €)",
+    "entrada_min_eur": 152.07,
+    "entrada_max_eur": 168.07,
     "en_zona": false,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 126.59 € si compras a 168.78 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "200.0 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 200.0,
-    "stop_eur": 126.59
+    "vender": "Vender si cae un 25 % desde la compra (≈ 126.05 € si compras a 168.07 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "200.37 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 200.37,
+    "stop_eur": 126.05
    },
    "por_que": [
     "Calidad 29/30: ROE 23 %, margen 26 %, deuda/capital 66, F-Score 8/9, rentab. bruta 42 %",
-    "Momentum 8/10: momentum 12-1 meses 8.03 %; 10.32 % sobre media 200",
-    "Valoración 13/20: PER 17.0; EBIT/valor empresa s/d %; potencial al objetivo medio 16.1 %"
+    "Momentum 8/10: momentum 12-1 meses 8.71 %; 10.51 % sobre media 200",
+    "Valoración 13/20: PER 16.8; EBIT/valor empresa s/d %; potencial al objetivo medio 17.9 %"
    ],
    "riesgos": [
     "Más débil en revisiones de beneficios: estimaciones 30 días: 0.0 suben / 3.0 bajan; última sorpresa 7.9 %"
@@ -1080,7 +1081,7 @@
     },
     "valoracion": {
      "puntos": 18,
-     "motivo": "PER 14.1; EBIT/valor empresa 6.2 %; potencial al objetivo medio 20.0 %"
+     "motivo": "PER 13.9; EBIT/valor empresa 6.2 %; potencial al objetivo medio 20.5 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -1099,12 +1100,12 @@
    "sobre_media200_pct": 4.85,
    "media50_eur": 165.68,
    "fuerza_vs_allworld_12m": -12.99,
-   "per_futuro": 14.055638,
-   "potencial_analistas_pct": 20.0,
-   "objetivo_eur": 197.84,
+   "per_futuro": 13.932006,
+   "potencial_analistas_pct": 20.5,
+   "objetivo_eur": 196.83,
    "proximos_resultados": "2027-03-03",
    "fscore": 7,
-   "altman_z": 3.31,
+   "altman_z": 3.3,
    "sector": "Consumer Cyclical",
    "ya_seguida": false,
    "puesto": 9,
@@ -1117,7 +1118,7 @@
     {
      "prueba": "Riesgo de quiebra (Altman Z)",
      "ok": true,
-     "dato": "3.31 (sana)"
+     "dato": "3.3 (sana)"
     },
     {
      "prueba": "Beneficio positivo todos los años",
@@ -1142,12 +1143,12 @@
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 79 días"
+     "dato": "resultados en 78 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 164.85 € / Tradegate 163.9 €: -0.6 %"
+     "dato": "Yahoo 164.85 € / Tradegate 163.05 €: -1.1 %"
     }
    ],
    "decision": "candidata",
@@ -1158,12 +1159,12 @@
     "en_zona": true,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
     "vender": "Vender si cae un 25 % desde la compra (≈ 123.64 € si compras a 164.85 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "197.84 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 197.84,
+    "objetivo": "196.83 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 196.83,
     "stop_eur": 123.64
    },
    "por_que": [
-    "Valoración 18/20: PER 14.1; EBIT/valor empresa 6.2 %; potencial al objetivo medio 20.0 %",
+    "Valoración 18/20: PER 13.9; EBIT/valor empresa 6.2 %; potencial al objetivo medio 20.5 %",
     "Momentum 8/10: momentum 12-1 meses 7.62 %; 4.85 % sobre media 200",
     "Calidad 23/30: ROE 26 %, margen 9 %, deuda/capital 90, F-Score 7/9, rentab. bruta 63 %"
    ],
@@ -1181,12 +1182,138 @@
    ]
   },
   {
+   "yahoo": "HEIA.AS",
+   "ticker": "HEIA.AS",
+   "nombre": "Heineken",
+   "moneda_original": "EUR",
+   "precio_eur": 86.06,
+   "fecha": "2026-12-11",
+   "puntuacion": 72,
+   "bloques": {
+    "calidad": 18,
+    "tendencia": 10,
+    "valoracion": 14.5,
+    "revisiones": 15.5,
+    "dinero_inteligente": 4,
+    "riesgo": 10
+   },
+   "puntuacion_bloques": {
+    "calidad": {
+     "puntos": 18,
+     "motivo": "ROE 12 %, margen 12 %, deuda/capital 95, F-Score 7/9, rentab. bruta 19 %"
+    },
+    "tendencia": {
+     "puntos": 10,
+     "motivo": "momentum 12-1 meses 21.13 %; 17.9 % sobre media 200"
+    },
+    "valoracion": {
+     "puntos": 14.5,
+     "motivo": "PER 15.0; EBIT/valor empresa 5.4 %; potencial al objetivo medio 7.7 %"
+    },
+    "revisiones": {
+     "puntos": 15.5,
+     "motivo": "estimaciones 30 días: 1.0 suben / 0.0 bajan; última sorpresa None %"
+    },
+    "dinero_inteligente": {
+     "puntos": 4,
+     "motivo": "compras de directivos 6 meses: 0.0; neto 0.0 (13F: lo añade el informe)"
+    },
+    "riesgo": {
+     "puntos": 10,
+     "motivo": "sin alertas"
+    }
+   },
+   "var_12m": 24.25,
+   "sobre_media200_pct": 17.9,
+   "media50_eur": 80.67,
+   "fuerza_vs_allworld_12m": 7.26,
+   "per_futuro": 14.990703,
+   "potencial_analistas_pct": 7.7,
+   "objetivo_eur": 92.22,
+   "proximos_resultados": "2027-02-10",
+   "fscore": 7,
+   "altman_z": 2.11,
+   "sector": "Consumer Defensive",
+   "ya_seguida": false,
+   "puesto": 10,
+   "verificacion": [
+    {
+     "prueba": "Salud contable (Piotroski F-Score)",
+     "ok": true,
+     "dato": "7/9 (≥ 6 sana; ≤ 3 descartar)"
+    },
+    {
+     "prueba": "Riesgo de quiebra (Altman Z)",
+     "ok": true,
+     "dato": "2.11 (zona gris)"
+    },
+    {
+     "prueba": "Beneficio positivo todos los años",
+     "ok": true,
+     "dato": "4 años revisados"
+    },
+    {
+     "prueba": "Deuda razonable (deuda neta / EBITDA < 3)",
+     "ok": true,
+     "dato": "2.08 veces"
+    },
+    {
+     "prueba": "Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
+     "ok": false,
+     "dato": "19 %"
+    },
+    {
+     "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
+     "ok": true,
+     "dato": "17.9 %"
+    },
+    {
+     "prueba": "Sin resultados en los próximos 7 días",
+     "ok": true,
+     "dato": "resultados en 57 días"
+    },
+    {
+     "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
+     "ok": true,
+     "dato": "Yahoo 86.06 € / Tradegate 85.58 €: -0.6 %"
+    }
+   ],
+   "decision": "candidata",
+   "umbrales": {
+    "entrada": "Zona de compra 76.64–84.7 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por encima (86.06 €)",
+    "entrada_min_eur": 76.64,
+    "entrada_max_eur": 84.7,
+    "en_zona": false,
+    "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
+    "vender": "Vender si cae un 25 % desde la compra (≈ 63.53 € si compras a 84.7 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "92.22 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 92.22,
+    "stop_eur": 63.53
+   },
+   "por_que": [
+    "Momentum 10/10: momentum 12-1 meses 21.13 %; 17.9 % sobre media 200",
+    "Revisiones de beneficios 15.5/20: estimaciones 30 días: 1.0 suben / 0.0 bajan; última sorpresa None %",
+    "Valoración 14.5/20: PER 15.0; EBIT/valor empresa 5.4 %; potencial al objetivo medio 7.7 %"
+   ],
+   "riesgos": [
+    "Aviso: Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)"
+   ],
+   "resumen": "Candidata: nota 72/100, pasa 7 de 8 pruebas, F-Score 7/9",
+   "justificacion": "Heineken queda en el puesto 10 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "fuentes": [
+    "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
+    "Tradegate: segunda fuente de precio, en €",
+    "Lector de noticias del robot (22 medios)",
+    "13F de grandes fondos revisado a mano (cuando lo hay)"
+   ]
+  },
+  {
    "yahoo": "COST",
    "ticker": "COST",
    "nombre": "Costco",
    "moneda_original": "USD",
-   "precio_eur": 974.62,
-   "fecha": "2026-12-11",
+   "precio_eur": 961.12,
+   "fecha": "2026-12-14",
    "puntuacion": 72,
    "bloques": {
     "calidad": 20,
@@ -1203,11 +1330,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 30.26 %; 16.31 % sobre media 200"
+     "motivo": "momentum 12-1 meses 31.0 %; 14.61 % sobre media 200"
     },
     "valoracion": {
      "puntos": 2.5,
-     "motivo": "PER 41.9; EBIT/valor empresa 2.7 %; potencial al objetivo medio 5.7 %"
+     "motivo": "PER 41.4; EBIT/valor empresa 2.8 %; potencial al objetivo medio 7.6 %"
     },
     "revisiones": {
      "puntos": 20,
@@ -1222,19 +1349,19 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 34.04,
-   "sobre_media200_pct": 16.31,
-   "media50_eur": 916.8,
-   "fuerza_vs_allworld_12m": 17.56,
-   "per_futuro": 41.858757,
-   "potencial_analistas_pct": 5.7,
-   "objetivo_eur": 1030.54,
+   "var_12m": 31.49,
+   "sobre_media200_pct": 14.61,
+   "media50_eur": 920.13,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 41.367092,
+   "potencial_analistas_pct": 7.6,
+   "objetivo_eur": 1034.57,
    "proximos_resultados": "2027-03-04",
    "fscore": 6,
-   "altman_z": 9.59,
+   "altman_z": 9.53,
    "sector": "Consumer Defensive",
    "ya_seguida": false,
-   "puesto": 10,
+   "puesto": 11,
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
@@ -1244,7 +1371,7 @@
     {
      "prueba": "Riesgo de quiebra (Altman Z)",
      "ok": true,
-     "dato": "9.59 (sana)"
+     "dato": "9.53 (sana)"
     },
     {
      "prueba": "Beneficio positivo todos los años",
@@ -1264,41 +1391,41 @@
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": true,
-     "dato": "16.31 %"
+     "dato": "14.61 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 80 días"
+     "dato": "resultados en 79 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 974.62 € / Tradegate 968.0 €: -0.7 %"
+     "dato": "Yahoo 961.12 € / Tradegate 972.0 €: 1.1 %"
     }
    ],
    "decision": "candidata",
    "umbrales": {
-    "entrada": "Zona de compra 870.96–962.64 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por encima (974.62 €)",
-    "entrada_min_eur": 870.96,
-    "entrada_max_eur": 962.64,
-    "en_zona": false,
+    "entrada": "Zona de compra 874.12–966.14 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
+    "entrada_min_eur": 874.12,
+    "entrada_max_eur": 966.14,
+    "en_zona": true,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 721.98 € si compras a 962.64 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "1030.54 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 1030.54,
-    "stop_eur": 721.98
+    "vender": "Vender si cae un 25 % desde la compra (≈ 720.84 € si compras a 961.12 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "1034.57 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 1034.57,
+    "stop_eur": 720.84
    },
    "por_que": [
-    "Momentum 10/10: momentum 12-1 meses 30.26 %; 16.31 % sobre media 200",
+    "Momentum 10/10: momentum 12-1 meses 31.0 %; 14.61 % sobre media 200",
     "Revisiones de beneficios 20/20: estimaciones 30 días: 10.0 suben / 2.0 bajan; última sorpresa 14.5 %",
     "Dinero inteligente 10/10: compras de directivos 6 meses: 39.0; neto 64291.0 (13F: lo añade el informe)"
    ],
    "riesgos": [
-    "Más débil en valoración: PER 41.9; EBIT/valor empresa 2.7 %; potencial al objetivo medio 5.7 %"
+    "Más débil en valoración: PER 41.4; EBIT/valor empresa 2.8 %; potencial al objetivo medio 7.6 %"
    ],
-   "resumen": "Candidata: nota 72/100, pasa 8 de 8 pruebas, F-Score 6/9",
-   "justificacion": "Costco queda en el puesto 10 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "resumen": "Candidata: nota 72/100, pasa 8 de 8 pruebas, F-Score 6/9 y está en zona de compra",
+   "justificacion": "Costco queda en el puesto 11 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -1311,8 +1438,8 @@
    "ticker": "MA",
    "nombre": "Mastercard",
    "moneda_original": "USD",
-   "precio_eur": 614.51,
-   "fecha": "2026-12-11",
+   "precio_eur": 608.86,
+   "fecha": "2026-12-14",
    "puntuacion": 71,
    "bloques": {
     "calidad": 26,
@@ -1329,15 +1456,15 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 28.48 %; 26.91 % sobre media 200"
+     "motivo": "momentum 12-1 meses 22.95 %; 25.52 % sobre media 200"
     },
     "valoracion": {
      "puntos": 9,
-     "motivo": "PER 28.6; EBIT/valor empresa s/d %; potencial al objetivo medio 10.7 %"
+     "motivo": "PER 28.4; EBIT/valor empresa s/d %; potencial al objetivo medio 11.7 %"
     },
     "revisiones": {
      "puntos": 9,
-     "motivo": "estimaciones 30 días: 5.0 suben / 20.0 bajan; última sorpresa 2.7 %"
+     "motivo": "estimaciones 30 días: 1.0 suben / 6.0 bajan; última sorpresa 2.7 %"
     },
     "dinero_inteligente": {
      "puntos": 7,
@@ -1348,19 +1475,19 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 33.46,
-   "sobre_media200_pct": 26.91,
-   "media50_eur": 573.04,
-   "fuerza_vs_allworld_12m": 17.06,
-   "per_futuro": 28.553665,
-   "potencial_analistas_pct": 10.7,
-   "objetivo_eur": 680.37,
+   "var_12m": 27.27,
+   "sobre_media200_pct": 25.52,
+   "media50_eur": 575.41,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 28.351603,
+   "potencial_analistas_pct": 11.7,
+   "objetivo_eur": 680.08,
    "proximos_resultados": "2027-01-28",
    "fscore": 9,
    "altman_z": null,
    "sector": "Financial Services",
    "ya_seguida": false,
-   "puesto": 11,
+   "puesto": 12,
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
@@ -1385,43 +1512,43 @@
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": true,
-     "dato": "26.91 %"
+     "dato": "25.52 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 45 días"
+     "dato": "resultados en 44 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 614.51 € / Tradegate 617.8 €: 0.5 %"
+     "dato": "Yahoo 608.86 € / Tradegate 616.0 €: 1.2 %"
     }
    ],
    "decision": "candidata",
    "umbrales": {
-    "entrada": "Zona de compra 544.39–601.69 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por encima (614.51 €)",
-    "entrada_min_eur": 544.39,
-    "entrada_max_eur": 601.69,
+    "entrada": "Zona de compra 546.64–604.18 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por encima (608.86 €)",
+    "entrada_min_eur": 546.64,
+    "entrada_max_eur": 604.18,
     "en_zona": false,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 451.27 € si compras a 601.69 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "680.37 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 680.37,
-    "stop_eur": 451.27
+    "vender": "Vender si cae un 25 % desde la compra (≈ 453.13 € si compras a 604.18 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "680.08 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 680.08,
+    "stop_eur": 453.13
    },
    "por_que": [
-    "Momentum 10/10: momentum 12-1 meses 28.48 %; 26.91 % sobre media 200",
+    "Momentum 10/10: momentum 12-1 meses 22.95 %; 25.52 % sobre media 200",
     "Calidad 26/30: ROE 231 %, margen 60 %, deuda/capital 355, F-Score 9/9, rentab. bruta 47 %",
-    "Valoración 9/20: PER 28.6; EBIT/valor empresa s/d %; potencial al objetivo medio 10.7 %"
+    "Valoración 9/20: PER 28.4; EBIT/valor empresa s/d %; potencial al objetivo medio 11.7 %"
    ],
    "riesgos": [
-    "Más débil en valoración: PER 28.6; EBIT/valor empresa s/d %; potencial al objetivo medio 10.7 %",
-    "Más débil en revisiones de beneficios: estimaciones 30 días: 5.0 suben / 20.0 bajan; última sorpresa 2.7 %",
-    "Ha subido mucho: 26.91 % sobre su media de 200 sesiones"
+    "Más débil en valoración: PER 28.4; EBIT/valor empresa s/d %; potencial al objetivo medio 11.7 %",
+    "Más débil en revisiones de beneficios: estimaciones 30 días: 1.0 suben / 6.0 bajan; última sorpresa 2.7 %",
+    "Ha subido mucho: 25.52 % sobre su media de 200 sesiones"
    ],
    "resumen": "Candidata: nota 71/100, pasa 6 de 6 pruebas, F-Score 9/9",
-   "justificacion": "Mastercard queda en el puesto 11 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "justificacion": "Mastercard queda en el puesto 12 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -1456,7 +1583,7 @@
     },
     "valoracion": {
      "puntos": 13.5,
-     "motivo": "PER 13.6; EBIT/valor empresa s/d %; potencial al objetivo medio 1.4 %"
+     "motivo": "PER 13.6; EBIT/valor empresa s/d %; potencial al objetivo medio 1.1 %"
     },
     "revisiones": {
      "puntos": 11,
@@ -1475,15 +1602,15 @@
    "sobre_media200_pct": 10.02,
    "media50_eur": 448.18,
    "fuerza_vs_allworld_12m": 7.83,
-   "per_futuro": 13.587847,
-   "potencial_analistas_pct": 1.4,
+   "per_futuro": 13.629942,
+   "potencial_analistas_pct": 1.1,
    "objetivo_eur": 458.43,
    "proximos_resultados": "2027-02-24",
    "fscore": 8,
    "altman_z": null,
    "sector": "Financial Services",
    "ya_seguida": false,
-   "puesto": 12,
+   "puesto": 13,
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
@@ -1513,12 +1640,12 @@
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 72 días"
+     "dato": "resultados en 71 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 451.9 € / Tradegate 453.8 €: 0.4 %"
+     "dato": "Yahoo 451.9 € / Tradegate 453.5 €: 0.4 %"
     }
    ],
    "decision": "candidata",
@@ -1536,11 +1663,11 @@
    "por_que": [
     "Momentum 10/10: momentum 12-1 meses 29.9 %; 10.02 % sobre media 200",
     "Calidad 21/30: ROE 19 %, margen 16 %, deuda/capital None, F-Score 8/9, rentab. bruta s/d %",
-    "Valoración 13.5/20: PER 13.6; EBIT/valor empresa s/d %; potencial al objetivo medio 1.4 %"
+    "Valoración 13.5/20: PER 13.6; EBIT/valor empresa s/d %; potencial al objetivo medio 1.1 %"
    ],
    "riesgos": [],
    "resumen": "Candidata: nota 70/100, pasa 5 de 5 pruebas, F-Score 8/9 y está en zona de compra",
-   "justificacion": "Allianz queda en el puesto 12 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "justificacion": "Allianz queda en el puesto 13 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -1575,7 +1702,7 @@
     },
     "valoracion": {
      "puntos": 7.5,
-     "motivo": "PER 22.2; EBIT/valor empresa s/d %; potencial al objetivo medio 5.1 %"
+     "motivo": "PER 22.4; EBIT/valor empresa s/d %; potencial al objetivo medio 4.0 %"
     },
     "revisiones": {
      "puntos": 20,
@@ -1594,15 +1721,15 @@
    "sobre_media200_pct": 13.3,
    "media50_eur": 313.85,
    "fuerza_vs_allworld_12m": 26.88,
-   "per_futuro": 22.191631,
-   "potencial_analistas_pct": 5.1,
+   "per_futuro": 22.421896,
+   "potencial_analistas_pct": 4.0,
    "objetivo_eur": 324.21,
    "proximos_resultados": "2027-02-10",
    "fscore": 5,
    "altman_z": null,
    "sector": "Financial Services",
    "ya_seguida": false,
-   "puesto": 13,
+   "puesto": 14,
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
@@ -1632,12 +1759,12 @@
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 58 días"
+     "dato": "resultados en 57 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 308.4 € / Tradegate 308.9 €: 0.2 %"
+     "dato": "Yahoo 308.4 € / Tradegate 311.4 €: 1.0 %"
     }
    ],
    "decision": "vigilar",
@@ -1660,10 +1787,10 @@
    "riesgos": [
     "Aviso: Salud contable (Piotroski F-Score)",
     "Aviso: Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
-    "Más débil en valoración: PER 22.2; EBIT/valor empresa s/d %; potencial al objetivo medio 5.1 %"
+    "Más débil en valoración: PER 22.4; EBIT/valor empresa s/d %; potencial al objetivo medio 4.0 %"
    ],
    "resumen": "Vigilar: nota 70/100, pasa 4 de 6 pruebas, F-Score 5/9 y está en zona de compra",
-   "justificacion": "Deutsche Börse queda en el puesto 13 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "justificacion": "Deutsche Börse queda en el puesto 14 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -1698,7 +1825,7 @@
     },
     "valoracion": {
      "puntos": 16.5,
-     "motivo": "PER 12.7; EBIT/valor empresa 10.0 %; potencial al objetivo medio 3.9 %"
+     "motivo": "PER 12.3; EBIT/valor empresa 10.2 %; potencial al objetivo medio 6.8 %"
     },
     "revisiones": {
      "puntos": 20,
@@ -1717,15 +1844,15 @@
    "sobre_media200_pct": 3.96,
    "media50_eur": 36.04,
    "fuerza_vs_allworld_12m": -14.76,
-   "per_futuro": 12.68262,
-   "potencial_analistas_pct": 3.9,
+   "per_futuro": 12.344034,
+   "potencial_analistas_pct": 6.8,
    "objetivo_eur": 39.84,
    "proximos_resultados": "2027-02-03",
    "fscore": 5,
-   "altman_z": 4.74,
+   "altman_z": 4.68,
    "sector": "Healthcare",
    "ya_seguida": true,
-   "puesto": 14,
+   "puesto": 15,
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
@@ -1735,7 +1862,7 @@
     {
      "prueba": "Riesgo de quiebra (Altman Z)",
      "ok": true,
-     "dato": "4.74 (sana)"
+     "dato": "4.68 (sana)"
     },
     {
      "prueba": "Beneficio positivo todos los años",
@@ -1760,12 +1887,12 @@
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 51 días"
+     "dato": "resultados en 50 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
-     "ok": true,
-     "dato": "Yahoo 38.34 € / Tradegate 38.1 €: -0.6 %"
+     "ok": false,
+     "dato": "Yahoo 38.34 € / Tradegate 36.84 €: -3.9 %"
     },
     {
      "prueba": "Sin noticias graves confirmadas por ≥ 2 medios",
@@ -1773,7 +1900,7 @@
      "dato": "nada grave"
     }
    ],
-   "decision": "candidata",
+   "decision": "descartada",
    "umbrales": {
     "entrada": "Zona de compra 34–38 € (fijada en su ficha) · hoy está por encima (38.34 €)",
     "entrada_min_eur": 34,
@@ -1787,15 +1914,16 @@
    },
    "por_que": [
     "Revisiones de beneficios 20/20: estimaciones 30 días: 3.0 suben / 2.0 bajan; última sorpresa 18.3 %",
-    "Valoración 16.5/20: PER 12.7; EBIT/valor empresa 10.0 %; potencial al objetivo medio 3.9 %",
+    "Valoración 16.5/20: PER 12.3; EBIT/valor empresa 10.2 %; potencial al objetivo medio 6.8 %",
     "Calidad 23/30: ROE 58 %, margen 51 %, deuda/capital 62, F-Score 5/9, rentab. bruta 46 %"
    ],
    "riesgos": [
+    "No pasa: Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
     "Aviso: Salud contable (Piotroski F-Score)",
     "Más débil en momentum: momentum 12-1 meses -6.77 %; 3.96 % sobre media 200"
    ],
-   "resumen": "Candidata: nota 70/100, pasa 8 de 9 pruebas, F-Score 5/9",
-   "justificacion": "Novo Nordisk queda en el puesto 14 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: revisiones de beneficios, valoración. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "resumen": "Descartada: nota 70/100, pasa 7 de 9 pruebas, F-Score 5/9",
+   "justificacion": "Novo Nordisk queda en el puesto 15 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: revisiones de beneficios, valoración. No pasa: Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -1804,37 +1932,37 @@
    ]
   },
   {
-   "yahoo": "HEIA.AS",
-   "ticker": "HEIA.AS",
-   "nombre": "Heineken",
-   "moneda_original": "EUR",
-   "precio_eur": 86.06,
+   "yahoo": "NOVN.SW",
+   "ticker": "NOVN.SW",
+   "nombre": "Novartis",
+   "moneda_original": "CHF",
+   "precio_eur": 141.3,
    "fecha": "2026-12-11",
    "puntuacion": 70,
    "bloques": {
-    "calidad": 18,
+    "calidad": 25,
     "tendencia": 10,
-    "valoracion": 12.5,
-    "revisiones": 15.5,
+    "valoracion": 11.5,
+    "revisiones": 9,
     "dinero_inteligente": 4,
     "riesgo": 10
    },
    "puntuacion_bloques": {
     "calidad": {
-     "puntos": 18,
-     "motivo": "ROE 12 %, margen 12 %, deuda/capital 95, F-Score 7/9, rentab. bruta 19 %"
+     "puntos": 25,
+     "motivo": "ROE 24 %, margen 34 %, deuda/capital 129, F-Score 7/9, rentab. bruta 39 %"
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 21.13 %; 17.9 % sobre media 200"
+     "motivo": "momentum 12-1 meses 31.66 %; 6.31 % sobre media 200"
     },
     "valoracion": {
-     "puntos": 12.5,
-     "motivo": "PER 15.1; EBIT/valor empresa 5.4 %; potencial al objetivo medio 6.5 %"
+     "puntos": 11.5,
+     "motivo": "PER 15.7; EBIT/valor empresa s/d %; potencial al objetivo medio 3.2 %"
     },
     "revisiones": {
-     "puntos": 15.5,
-     "motivo": "estimaciones 30 días: 1.0 suben / 0.0 bajan; última sorpresa None %"
+     "puntos": 9,
+     "motivo": "estimaciones 30 días: 0.0 suben / 2.0 bajan; última sorpresa 8.6 %"
     },
     "dinero_inteligente": {
      "puntos": 4,
@@ -1845,19 +1973,19 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 24.25,
-   "sobre_media200_pct": 17.9,
-   "media50_eur": 80.67,
-   "fuerza_vs_allworld_12m": 7.26,
-   "per_futuro": 15.0677395,
-   "potencial_analistas_pct": 6.5,
-   "objetivo_eur": 91.66,
-   "proximos_resultados": "2027-02-10",
+   "var_12m": 27.98,
+   "sobre_media200_pct": 6.31,
+   "media50_eur": 139.28,
+   "fuerza_vs_allworld_12m": 12.45,
+   "per_futuro": 15.691311,
+   "potencial_analistas_pct": 3.2,
+   "objetivo_eur": 143.57,
+   "proximos_resultados": "2027-02-03",
    "fscore": 7,
-   "altman_z": 2.12,
-   "sector": "Consumer Defensive",
+   "altman_z": null,
+   "sector": "Healthcare",
    "ya_seguida": false,
-   "puesto": 15,
+   "puesto": 16,
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
@@ -1866,8 +1994,8 @@
     },
     {
      "prueba": "Riesgo de quiebra (Altman Z)",
-     "ok": true,
-     "dato": "2.12 (zona gris)"
+     "ok": null,
+     "dato": "sin dato"
     },
     {
      "prueba": "Beneficio positivo todos los años",
@@ -1877,51 +2005,51 @@
     {
      "prueba": "Deuda razonable (deuda neta / EBITDA < 3)",
      "ok": true,
-     "dato": "2.08 veces"
+     "dato": "1.04 veces"
     },
     {
      "prueba": "Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
-     "ok": false,
-     "dato": "19 %"
+     "ok": true,
+     "dato": "39 %"
     },
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": true,
-     "dato": "17.9 %"
+     "dato": "6.31 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 58 días"
+     "dato": "resultados en 50 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 86.06 € / Tradegate 86.0 €: -0.1 %"
+     "dato": "Yahoo 141.3 € / Tradegate 139.84 €: -1.0 %"
     }
    ],
    "decision": "candidata",
    "umbrales": {
-    "entrada": "Zona de compra 76.64–84.7 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por encima (86.06 €)",
-    "entrada_min_eur": 76.64,
-    "entrada_max_eur": 84.7,
-    "en_zona": false,
+    "entrada": "Zona de compra 132.32–146.24 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
+    "entrada_min_eur": 132.32,
+    "entrada_max_eur": 146.24,
+    "en_zona": true,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 63.53 € si compras a 84.7 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "91.66 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 91.66,
-    "stop_eur": 63.53
+    "vender": "Vender si cae un 25 % desde la compra (≈ 105.98 € si compras a 141.3 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "143.57 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 143.57,
+    "stop_eur": 105.98
    },
    "por_que": [
-    "Momentum 10/10: momentum 12-1 meses 21.13 %; 17.9 % sobre media 200",
-    "Revisiones de beneficios 15.5/20: estimaciones 30 días: 1.0 suben / 0.0 bajan; última sorpresa None %",
-    "Valoración 12.5/20: PER 15.1; EBIT/valor empresa 5.4 %; potencial al objetivo medio 6.5 %"
+    "Momentum 10/10: momentum 12-1 meses 31.66 %; 6.31 % sobre media 200",
+    "Calidad 25/30: ROE 24 %, margen 34 %, deuda/capital 129, F-Score 7/9, rentab. bruta 39 %",
+    "Valoración 11.5/20: PER 15.7; EBIT/valor empresa s/d %; potencial al objetivo medio 3.2 %"
    ],
    "riesgos": [
-    "Aviso: Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)"
+    "Más débil en revisiones de beneficios: estimaciones 30 días: 0.0 suben / 2.0 bajan; última sorpresa 8.6 %"
    ],
-   "resumen": "Candidata: nota 70/100, pasa 7 de 8 pruebas, F-Score 7/9",
-   "justificacion": "Heineken queda en el puesto 15 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "resumen": "Candidata: nota 70/100, pasa 7 de 7 pruebas, F-Score 7/9 y está en zona de compra",
+   "justificacion": "Novartis queda en el puesto 16 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -1934,8 +2062,8 @@
    "ticker": "MCO",
    "nombre": "Moody's",
    "moneda_original": "USD",
-   "precio_eur": 441.36,
-   "fecha": "2026-12-11",
+   "precio_eur": 434.01,
+   "fecha": "2026-12-14",
    "puntuacion": 70,
    "bloques": {
     "calidad": 26,
@@ -1952,11 +2080,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 12.44 %; 7.99 % sobre media 200"
+     "motivo": "momentum 12-1 meses 10.77 %; 6.15 % sobre media 200"
     },
     "valoracion": {
      "puntos": 9,
-     "motivo": "PER 25.5; EBIT/valor empresa s/d %; potencial al objetivo medio 17.3 %"
+     "motivo": "PER 25.2; EBIT/valor empresa s/d %; potencial al objetivo medio 19.0 %"
     },
     "revisiones": {
      "puntos": 5.5,
@@ -1971,19 +2099,19 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 7.87,
-   "sobre_media200_pct": 7.99,
-   "media50_eur": 436.84,
-   "fuerza_vs_allworld_12m": -5.38,
-   "per_futuro": 25.54777,
-   "potencial_analistas_pct": 17.3,
-   "objetivo_eur": 517.69,
+   "var_12m": 5.53,
+   "sobre_media200_pct": 6.15,
+   "media50_eur": 437.69,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 25.176107,
+   "potencial_analistas_pct": 19.0,
+   "objetivo_eur": 516.58,
    "proximos_resultados": "2027-02-17",
    "fscore": 8,
    "altman_z": null,
    "sector": "Financial Services",
    "ya_seguida": false,
-   "puesto": 16,
+   "puesto": 17,
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
@@ -2008,42 +2136,42 @@
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": true,
-     "dato": "7.99 %"
+     "dato": "6.15 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 65 días"
+     "dato": "resultados en 64 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 441.36 € / Tradegate 445.0 €: 0.8 %"
+     "dato": "Yahoo 434.01 € / Tradegate 442.0 €: 1.8 %"
     }
    ],
    "decision": "candidata",
    "umbrales": {
-    "entrada": "Zona de compra 415.0–458.68 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
-    "entrada_min_eur": 415.0,
-    "entrada_max_eur": 458.68,
+    "entrada": "Zona de compra 415.81–459.57 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
+    "entrada_min_eur": 415.81,
+    "entrada_max_eur": 459.57,
     "en_zona": true,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 331.02 € si compras a 441.36 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "517.69 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 517.69,
-    "stop_eur": 331.02
+    "vender": "Vender si cae un 25 % desde la compra (≈ 325.51 € si compras a 434.01 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "516.58 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 516.58,
+    "stop_eur": 325.51
    },
    "por_que": [
-    "Momentum 10/10: momentum 12-1 meses 12.44 %; 7.99 % sobre media 200",
+    "Momentum 10/10: momentum 12-1 meses 10.77 %; 6.15 % sobre media 200",
     "Dinero inteligente 10/10: compras de directivos 6 meses: 14.0; neto 20455.0 (13F: lo añade el informe)",
     "Calidad 26/30: ROE 77 %, margen 46 %, deuda/capital 223, F-Score 8/9, rentab. bruta 36 %"
    ],
    "riesgos": [
-    "Más débil en valoración: PER 25.5; EBIT/valor empresa s/d %; potencial al objetivo medio 17.3 %",
+    "Más débil en valoración: PER 25.2; EBIT/valor empresa s/d %; potencial al objetivo medio 19.0 %",
     "Más débil en revisiones de beneficios: estimaciones 30 días: 2.0 suben / 2.0 bajan; última sorpresa -2.5 %"
    ],
    "resumen": "Candidata: nota 70/100, pasa 6 de 6 pruebas, F-Score 8/9 y está en zona de compra",
-   "justificacion": "Moody's queda en el puesto 16 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, dinero inteligente. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "justificacion": "Moody's queda en el puesto 17 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, dinero inteligente. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -2052,184 +2180,57 @@
    ]
   },
   {
-   "yahoo": "JNJ",
-   "ticker": "JNJ",
-   "nombre": "Johnson & Johnson",
+   "yahoo": "ABBV",
+   "ticker": "ABBV",
+   "nombre": "AbbVie",
    "moneda_original": "USD",
-   "precio_eur": 240.18,
-   "fecha": "2026-12-11",
+   "precio_eur": 265.72,
+   "fecha": "2026-12-14",
    "puntuacion": 69,
    "bloques": {
-    "calidad": 23,
+    "calidad": 20,
     "tendencia": 10,
     "valoracion": 10,
     "revisiones": 9,
-    "dinero_inteligente": 7,
+    "dinero_inteligente": 10,
     "riesgo": 10
    },
    "puntuacion_bloques": {
     "calidad": {
-     "puntos": 23,
-     "motivo": "ROE 20 %, margen 27 %, deuda/capital 55, F-Score 4/9, rentab. bruta 32 %"
+     "puntos": 20,
+     "motivo": "ROE None %, margen 37 %, deuda/capital None, F-Score 8/9, rentab. bruta 32 %"
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 43.62 %; 9.71 % sobre media 200"
+     "motivo": "momentum 12-1 meses 42.79 %; 23.72 % sobre media 200"
     },
     "valoracion": {
      "puntos": 10,
-     "motivo": "PER 23.0; EBIT/valor empresa 5.2 %; potencial al objetivo medio 10.1 %"
+     "motivo": "PER 17.7; EBIT/valor empresa 1.6 %; potencial al objetivo medio 11.7 %"
     },
     "revisiones": {
      "puntos": 9,
-     "motivo": "estimaciones 30 días: 0.0 suben / 2.0 bajan; última sorpresa 2.7 %"
+     "motivo": "estimaciones 30 días: 3.0 suben / 7.0 bajan; última sorpresa 1.5 %"
     },
     "dinero_inteligente": {
-     "puntos": 7,
-     "motivo": "compras de directivos 6 meses: 5.0; neto -55054.0 (13F: lo añade el informe)"
+     "puntos": 10,
+     "motivo": "compras de directivos 6 meses: 4.0; neto 27385.0 (13F: lo añade el informe)"
     },
     "riesgo": {
      "puntos": 10,
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 38.08,
-   "sobre_media200_pct": 9.71,
-   "media50_eur": 240.34,
-   "fuerza_vs_allworld_12m": 21.11,
-   "per_futuro": 22.967508,
-   "potencial_analistas_pct": 10.1,
-   "objetivo_eur": 264.51,
-   "proximos_resultados": "2027-01-26",
-   "fscore": 4,
-   "altman_z": null,
-   "sector": "Healthcare",
-   "ya_seguida": false,
-   "puesto": 17,
-   "verificacion": [
-    {
-     "prueba": "Salud contable (Piotroski F-Score)",
-     "ok": false,
-     "dato": "4/9 (≥ 6 sana; ≤ 3 descartar)"
-    },
-    {
-     "prueba": "Riesgo de quiebra (Altman Z)",
-     "ok": null,
-     "dato": "sin dato"
-    },
-    {
-     "prueba": "Beneficio positivo todos los años",
-     "ok": true,
-     "dato": "4 años revisados"
-    },
-    {
-     "prueba": "Deuda razonable (deuda neta / EBITDA < 3)",
-     "ok": true,
-     "dato": "0.8 veces"
-    },
-    {
-     "prueba": "Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
-     "ok": true,
-     "dato": "32 %"
-    },
-    {
-     "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
-     "ok": true,
-     "dato": "9.71 %"
-    },
-    {
-     "prueba": "Sin resultados en los próximos 7 días",
-     "ok": true,
-     "dato": "resultados en 43 días"
-    },
-    {
-     "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
-     "ok": true,
-     "dato": "Yahoo 240.18 € / Tradegate 240.6 €: 0.2 %"
-    }
-   ],
-   "decision": "vigilar",
-   "umbrales": {
-    "entrada": "Zona de compra 228.32–252.36 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
-    "entrada_min_eur": 228.32,
-    "entrada_max_eur": 252.36,
-    "en_zona": true,
-    "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 180.13 € si compras a 240.18 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "264.51 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 264.51,
-    "stop_eur": 180.13
-   },
-   "por_que": [
-    "Momentum 10/10: momentum 12-1 meses 43.62 %; 9.71 % sobre media 200",
-    "Calidad 23/30: ROE 20 %, margen 27 %, deuda/capital 55, F-Score 4/9, rentab. bruta 32 %",
-    "Valoración 10/20: PER 23.0; EBIT/valor empresa 5.2 %; potencial al objetivo medio 10.1 %"
-   ],
-   "riesgos": [
-    "Aviso: Salud contable (Piotroski F-Score)",
-    "Más débil en revisiones de beneficios: estimaciones 30 días: 0.0 suben / 2.0 bajan; última sorpresa 2.7 %"
-   ],
-   "resumen": "Vigilar: nota 69/100, pasa 6 de 7 pruebas, F-Score 4/9 y está en zona de compra",
-   "justificacion": "Johnson & Johnson queda en el puesto 17 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
-   "fuentes": [
-    "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
-    "Tradegate: segunda fuente de precio, en €",
-    "Lector de noticias del robot (22 medios)",
-    "13F de grandes fondos revisado a mano (cuando lo hay)"
-   ]
-  },
-  {
-   "yahoo": "ISRG",
-   "ticker": "ISRG",
-   "nombre": "Intuitive Surgical",
-   "moneda_original": "USD",
-   "precio_eur": 374.16,
-   "fecha": "2026-12-11",
-   "puntuacion": 69,
-   "bloques": {
-    "calidad": 25,
-    "tendencia": 4,
-    "valoracion": 6,
-    "revisiones": 20,
-    "dinero_inteligente": 7,
-    "riesgo": 7
-   },
-   "puntuacion_bloques": {
-    "calidad": {
-     "puntos": 25,
-     "motivo": "ROE 18 %, margen 32 %, deuda/capital None, F-Score 8/9, rentab. bruta 32 %"
-    },
-    "tendencia": {
-     "puntos": 4,
-     "motivo": "momentum 12-1 meses -15.81 %; 1.39 % sobre media 200"
-    },
-    "valoracion": {
-     "puntos": 6,
-     "motivo": "PER 32.3; EBIT/valor empresa 2.2 %; potencial al objetivo medio 21.1 %"
-    },
-    "revisiones": {
-     "puntos": 20,
-     "motivo": "estimaciones 30 días: 22.0 suben / 2.0 bajan; última sorpresa 13.6 %"
-    },
-    "dinero_inteligente": {
-     "puntos": 7,
-     "motivo": "compras de directivos 6 meses: 8.0; neto -37002.0 (13F: lo añade el informe)"
-    },
-    "riesgo": {
-     "puntos": 7,
-     "motivo": "caída >30 % en el año"
-    }
-   },
-   "var_12m": -21.74,
-   "sobre_media200_pct": 1.39,
-   "media50_eur": 387.58,
-   "fuerza_vs_allworld_12m": -31.36,
-   "per_futuro": 32.292316,
-   "potencial_analistas_pct": 21.1,
-   "objetivo_eur": 453.19,
-   "proximos_resultados": "2027-01-21",
+   "var_12m": 42.97,
+   "sobre_media200_pct": 23.72,
+   "media50_eur": 258.94,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 17.670761,
+   "potencial_analistas_pct": 11.7,
+   "objetivo_eur": 296.78,
+   "proximos_resultados": "2027-02-03",
    "fscore": 8,
-   "altman_z": 35.18,
+   "altman_z": 2.62,
    "sector": "Healthcare",
    "ya_seguida": false,
    "puesto": 18,
@@ -2242,7 +2243,7 @@
     {
      "prueba": "Riesgo de quiebra (Altman Z)",
      "ok": true,
-     "dato": "35.18 (sana)"
+     "dato": "2.62 (zona gris)"
     },
     {
      "prueba": "Beneficio positivo todos los años",
@@ -2251,8 +2252,8 @@
     },
     {
      "prueba": "Deuda razonable (deuda neta / EBITDA < 3)",
-     "ok": null,
-     "dato": "sin dato"
+     "ok": true,
+     "dato": "2.74 veces"
     },
     {
      "prueba": "Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
@@ -2262,42 +2263,41 @@
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": true,
-     "dato": "1.39 %"
+     "dato": "23.72 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 38 días"
+     "dato": "resultados en 50 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 374.16 € / Tradegate 373.9 €: -0.1 %"
+     "dato": "Yahoo 265.72 € / Tradegate 269.4 €: 1.4 %"
     }
    ],
    "decision": "vigilar",
    "umbrales": {
-    "entrada": "Zona de compra 368.2–406.96 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
-    "entrada_min_eur": 368.2,
-    "entrada_max_eur": 406.96,
+    "entrada": "Zona de compra 245.99–271.89 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
+    "entrada_min_eur": 245.99,
+    "entrada_max_eur": 271.89,
     "en_zona": true,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 280.62 € si compras a 374.16 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "453.19 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 453.19,
-    "stop_eur": 280.62
+    "vender": "Vender si cae un 25 % desde la compra (≈ 199.29 € si compras a 265.72 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "296.78 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 296.78,
+    "stop_eur": 199.29
    },
    "por_que": [
-    "Revisiones de beneficios 20/20: estimaciones 30 días: 22.0 suben / 2.0 bajan; última sorpresa 13.6 %",
-    "Calidad 25/30: ROE 18 %, margen 32 %, deuda/capital None, F-Score 8/9, rentab. bruta 32 %",
-    "Momentum 4/10: momentum 12-1 meses -15.81 %; 1.39 % sobre media 200"
+    "Momentum 10/10: momentum 12-1 meses 42.79 %; 23.72 % sobre media 200",
+    "Dinero inteligente 10/10: compras de directivos 6 meses: 4.0; neto 27385.0 (13F: lo añade el informe)",
+    "Calidad 20/30: ROE None %, margen 37 %, deuda/capital None, F-Score 8/9, rentab. bruta 32 %"
    ],
    "riesgos": [
-    "Más débil en momentum: momentum 12-1 meses -15.81 %; 1.39 % sobre media 200",
-    "Más débil en valoración: PER 32.3; EBIT/valor empresa 2.2 %; potencial al objetivo medio 21.1 %"
+    "Más débil en revisiones de beneficios: estimaciones 30 días: 3.0 suben / 7.0 bajan; última sorpresa 1.5 %"
    ],
-   "resumen": "Vigilar: nota 69/100, pasa 7 de 7 pruebas, F-Score 8/9 y está en zona de compra",
-   "justificacion": "Intuitive Surgical queda en el puesto 18 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: revisiones de beneficios, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "resumen": "Vigilar: nota 69/100, pasa 8 de 8 pruebas, F-Score 8/9 y está en zona de compra",
+   "justificacion": "AbbVie queda en el puesto 18 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, dinero inteligente. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -2332,11 +2332,11 @@
     },
     "valoracion": {
      "puntos": 6.5,
-     "motivo": "PER 24.7; EBIT/valor empresa 4.7 %; potencial al objetivo medio 8.1 %"
+     "motivo": "PER 24.6; EBIT/valor empresa 4.7 %; potencial al objetivo medio 8.5 %"
     },
     "revisiones": {
      "puntos": 9,
-     "motivo": "estimaciones 30 días: 0.0 suben / 2.0 bajan; última sorpresa 0.2 %"
+     "motivo": "estimaciones 30 días: 0.0 suben / 4.0 bajan; última sorpresa 0.2 %"
     },
     "dinero_inteligente": {
      "puntos": 4,
@@ -2351,12 +2351,12 @@
    "sobre_media200_pct": 8.6,
    "media50_eur": 57.18,
    "fuerza_vs_allworld_12m": -4.16,
-   "per_futuro": 24.742928,
-   "potencial_analistas_pct": 8.1,
+   "per_futuro": 24.641663,
+   "potencial_analistas_pct": 8.5,
    "objetivo_eur": 63.37,
    "proximos_resultados": "2027-03-10",
    "fscore": 8,
-   "altman_z": 10.05,
+   "altman_z": 10.02,
    "sector": "Consumer Cyclical",
    "ya_seguida": true,
    "puesto": 19,
@@ -2369,7 +2369,7 @@
     {
      "prueba": "Riesgo de quiebra (Altman Z)",
      "ok": true,
-     "dato": "10.05 (sana)"
+     "dato": "10.02 (sana)"
     },
     {
      "prueba": "Beneficio positivo todos los años",
@@ -2394,17 +2394,17 @@
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 86 días"
+     "dato": "resultados en 85 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 58.64 € / Tradegate 58.8 €: 0.3 %"
+     "dato": "Yahoo 58.64 € / Tradegate 58.66 €: 0.0 %"
     },
     {
      "prueba": "Sin noticias graves confirmadas por ≥ 2 medios",
-     "ok": true,
-     "dato": "nada grave"
+     "ok": false,
+     "dato": "alarma en las noticias"
     }
    ],
    "decision": "vigilar",
@@ -2422,13 +2422,14 @@
    "por_que": [
     "Momentum 10/10: momentum 12-1 meses 12.99 %; 8.6 % sobre media 200",
     "Calidad 28/30: ROE 34 %, margen 20 %, deuda/capital 31, F-Score 8/9, rentab. bruta 65 %",
-    "Revisiones de beneficios 9/20: estimaciones 30 días: 0.0 suben / 2.0 bajan; última sorpresa 0.2 %"
+    "Revisiones de beneficios 9/20: estimaciones 30 días: 0.0 suben / 4.0 bajan; última sorpresa 0.2 %"
    ],
    "riesgos": [
-    "Más débil en revisiones de beneficios: estimaciones 30 días: 0.0 suben / 2.0 bajan; última sorpresa 0.2 %",
-    "Más débil en valoración: PER 24.7; EBIT/valor empresa 4.7 %; potencial al objetivo medio 8.1 %"
+    "Aviso: Sin noticias graves confirmadas por ≥ 2 medios",
+    "Más débil en revisiones de beneficios: estimaciones 30 días: 0.0 suben / 4.0 bajan; última sorpresa 0.2 %",
+    "Más débil en valoración: PER 24.6; EBIT/valor empresa 4.7 %; potencial al objetivo medio 8.5 %"
    ],
-   "resumen": "Vigilar: nota 68/100, pasa 9 de 9 pruebas, F-Score 8/9 y está en zona de compra",
+   "resumen": "Vigilar: nota 68/100, pasa 8 de 9 pruebas, F-Score 8/9 y está en zona de compra",
    "justificacion": "Inditex queda en el puesto 19 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
@@ -2464,7 +2465,7 @@
     },
     "valoracion": {
      "puntos": 20,
-     "motivo": "PER 10.6; EBIT/valor empresa 8.8 %; potencial al objetivo medio 28.7 %"
+     "motivo": "PER 10.7; EBIT/valor empresa 8.8 %; potencial al objetivo medio 27.7 %"
     },
     "revisiones": {
      "puntos": 14.5,
@@ -2483,8 +2484,8 @@
    "sobre_media200_pct": -3.01,
    "media50_eur": 26.29,
    "fuerza_vs_allworld_12m": -9.91,
-   "per_futuro": 10.565961,
-   "potencial_analistas_pct": 28.7,
+   "per_futuro": 10.652182,
+   "potencial_analistas_pct": 27.7,
    "objetivo_eur": 34.7,
    "proximos_resultados": "2027-02-25",
    "fscore": 6,
@@ -2526,12 +2527,12 @@
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 73 días"
+     "dato": "resultados en 72 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 26.96 € / Tradegate 26.85 €: -0.4 %"
+     "dato": "Yahoo 26.96 € / Tradegate 27.15 €: 0.7 %"
     }
    ],
    "decision": "descartada",
@@ -2547,7 +2548,7 @@
     "stop_eur": 20.22
    },
    "por_que": [
-    "Valoración 20/20: PER 10.6; EBIT/valor empresa 8.8 %; potencial al objetivo medio 28.7 %",
+    "Valoración 20/20: PER 10.7; EBIT/valor empresa 8.8 %; potencial al objetivo medio 27.7 %",
     "Revisiones de beneficios 14.5/20: estimaciones 30 días: 1.0 suben / 1.0 bajan; última sorpresa 2.1 %",
     "Calidad 16/30: ROE 15 %, margen 22 %, deuda/capital 160, F-Score 6/9, rentab. bruta 25 %"
    ],
@@ -2566,56 +2567,56 @@
    ]
   },
   {
-   "yahoo": "NOVN.SW",
-   "ticker": "NOVN.SW",
-   "nombre": "Novartis",
-   "moneda_original": "CHF",
-   "precio_eur": 141.3,
-   "fecha": "2026-12-11",
+   "yahoo": "JNJ",
+   "ticker": "JNJ",
+   "nombre": "Johnson & Johnson",
+   "moneda_original": "USD",
+   "precio_eur": 240.65,
+   "fecha": "2026-12-14",
    "puntuacion": 68,
    "bloques": {
-    "calidad": 25,
+    "calidad": 23,
     "tendencia": 10,
-    "valoracion": 10,
+    "valoracion": 8.5,
     "revisiones": 9,
-    "dinero_inteligente": 4,
+    "dinero_inteligente": 7,
     "riesgo": 10
    },
    "puntuacion_bloques": {
     "calidad": {
-     "puntos": 25,
-     "motivo": "ROE 24 %, margen 34 %, deuda/capital 129, F-Score 7/9, rentab. bruta 39 %"
+     "puntos": 23,
+     "motivo": "ROE 20 %, margen 27 %, deuda/capital 55, F-Score 4/9, rentab. bruta 32 %"
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 31.66 %; 6.31 % sobre media 200"
+     "motivo": "momentum 12-1 meses 44.67 %; 9.84 % sobre media 200"
     },
     "valoracion": {
-     "puntos": 10,
-     "motivo": "PER 15.9; EBIT/valor empresa s/d %; potencial al objetivo medio -0.2 %"
+     "puntos": 8.5,
+     "motivo": "PER 23.0; EBIT/valor empresa 5.1 %; potencial al objetivo medio 9.9 %"
     },
     "revisiones": {
      "puntos": 9,
-     "motivo": "estimaciones 30 días: 0.0 suben / 2.0 bajan; última sorpresa 8.6 %"
+     "motivo": "estimaciones 30 días: 0.0 suben / 2.0 bajan; última sorpresa 2.7 %"
     },
     "dinero_inteligente": {
-     "puntos": 4,
-     "motivo": "compras de directivos 6 meses: 0.0; neto 0.0 (13F: lo añade el informe)"
+     "puntos": 7,
+     "motivo": "compras de directivos 6 meses: 5.0; neto -55054.0 (13F: lo añade el informe)"
     },
     "riesgo": {
      "puntos": 10,
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 27.98,
-   "sobre_media200_pct": 6.31,
-   "media50_eur": 139.28,
-   "fuerza_vs_allworld_12m": 12.45,
-   "per_futuro": 15.920921,
-   "potencial_analistas_pct": -0.2,
-   "objetivo_eur": 141.02,
-   "proximos_resultados": "2027-02-03",
-   "fscore": 7,
+   "var_12m": 36.92,
+   "sobre_media200_pct": 9.84,
+   "media50_eur": 240.62,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 22.998468,
+   "potencial_analistas_pct": 9.9,
+   "objetivo_eur": 264.54,
+   "proximos_resultados": "2027-01-26",
+   "fscore": 4,
    "altman_z": null,
    "sector": "Healthcare",
    "ya_seguida": false,
@@ -2623,8 +2624,8 @@
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
-     "ok": true,
-     "dato": "7/9 (≥ 6 sana; ≤ 3 descartar)"
+     "ok": false,
+     "dato": "4/9 (≥ 6 sana; ≤ 3 descartar)"
     },
     {
      "prueba": "Riesgo de quiebra (Altman Z)",
@@ -2639,177 +2640,53 @@
     {
      "prueba": "Deuda razonable (deuda neta / EBITDA < 3)",
      "ok": true,
-     "dato": "1.04 veces"
+     "dato": "0.8 veces"
     },
     {
      "prueba": "Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
      "ok": true,
-     "dato": "39 %"
+     "dato": "32 %"
     },
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": true,
-     "dato": "6.31 %"
+     "dato": "9.84 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 51 días"
+     "dato": "resultados en 42 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 141.3 € / Tradegate 140.98 €: -0.2 %"
+     "dato": "Yahoo 240.65 € / Tradegate 244.6 €: 1.6 %"
     }
    ],
    "decision": "vigilar",
    "umbrales": {
-    "entrada": "Zona de compra 132.32–146.24 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
-    "entrada_min_eur": 132.32,
-    "entrada_max_eur": 146.24,
+    "entrada": "Zona de compra 228.59–252.65 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
+    "entrada_min_eur": 228.59,
+    "entrada_max_eur": 252.65,
     "en_zona": true,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 105.98 € si compras a 141.3 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "141.02 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 141.02,
-    "stop_eur": 105.98
+    "vender": "Vender si cae un 25 % desde la compra (≈ 180.49 € si compras a 240.65 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "264.54 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 264.54,
+    "stop_eur": 180.49
    },
    "por_que": [
-    "Momentum 10/10: momentum 12-1 meses 31.66 %; 6.31 % sobre media 200",
-    "Calidad 25/30: ROE 24 %, margen 34 %, deuda/capital 129, F-Score 7/9, rentab. bruta 39 %",
-    "Valoración 10/20: PER 15.9; EBIT/valor empresa s/d %; potencial al objetivo medio -0.2 %"
+    "Momentum 10/10: momentum 12-1 meses 44.67 %; 9.84 % sobre media 200",
+    "Calidad 23/30: ROE 20 %, margen 27 %, deuda/capital 55, F-Score 4/9, rentab. bruta 32 %",
+    "Revisiones de beneficios 9/20: estimaciones 30 días: 0.0 suben / 2.0 bajan; última sorpresa 2.7 %"
    ],
    "riesgos": [
-    "Más débil en revisiones de beneficios: estimaciones 30 días: 0.0 suben / 2.0 bajan; última sorpresa 8.6 %"
+    "Aviso: Salud contable (Piotroski F-Score)",
+    "Más débil en revisiones de beneficios: estimaciones 30 días: 0.0 suben / 2.0 bajan; última sorpresa 2.7 %",
+    "Más débil en valoración: PER 23.0; EBIT/valor empresa 5.1 %; potencial al objetivo medio 9.9 %"
    ],
-   "resumen": "Vigilar: nota 68/100, pasa 7 de 7 pruebas, F-Score 7/9 y está en zona de compra",
-   "justificacion": "Novartis queda en el puesto 21 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
-   "fuentes": [
-    "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
-    "Tradegate: segunda fuente de precio, en €",
-    "Lector de noticias del robot (22 medios)",
-    "13F de grandes fondos revisado a mano (cuando lo hay)"
-   ]
-  },
-  {
-   "yahoo": "WKL.AS",
-   "ticker": "WKL.AS",
-   "nombre": "Wolters Kluwer",
-   "moneda_original": "EUR",
-   "precio_eur": 93.88,
-   "fecha": "2026-12-11",
-   "puntuacion": 68,
-   "bloques": {
-    "calidad": 24,
-    "tendencia": 8,
-    "valoracion": 14.5,
-    "revisiones": 10.0,
-    "dinero_inteligente": 4,
-    "riesgo": 7
-   },
-   "puntuacion_bloques": {
-    "calidad": {
-     "puntos": 24,
-     "motivo": "ROE 146 %, margen 26 %, deuda/capital 590, F-Score 7/9, rentab. bruta 47 %"
-    },
-    "tendencia": {
-     "puntos": 8,
-     "motivo": "momentum 12-1 meses 2.94 %; 35.75 % sobre media 200"
-    },
-    "valoracion": {
-     "puntos": 14.5,
-     "motivo": "PER 15.0; EBIT/valor empresa 7.1 %; potencial al objetivo medio 9.0 %"
-    },
-    "revisiones": {
-     "puntos": 10.0,
-     "motivo": "estimaciones 30 días: None suben / None bajan; última sorpresa None %"
-    },
-    "dinero_inteligente": {
-     "puntos": 4,
-     "motivo": "compras de directivos 6 meses: 0.0; neto 0.0 (13F: lo añade el informe)"
-    },
-    "riesgo": {
-     "puntos": 7,
-     "motivo": "caída >30 % en el año"
-    }
-   },
-   "var_12m": 7.98,
-   "sobre_media200_pct": 35.75,
-   "media50_eur": 85.68,
-   "fuerza_vs_allworld_12m": -6.78,
-   "per_futuro": 14.99417,
-   "potencial_analistas_pct": 9.0,
-   "objetivo_eur": 102.38,
-   "proximos_resultados": "2027-02-24",
-   "fscore": 7,
-   "altman_z": 2.67,
-   "sector": "Industrials",
-   "ya_seguida": false,
-   "puesto": 22,
-   "verificacion": [
-    {
-     "prueba": "Salud contable (Piotroski F-Score)",
-     "ok": true,
-     "dato": "7/9 (≥ 6 sana; ≤ 3 descartar)"
-    },
-    {
-     "prueba": "Riesgo de quiebra (Altman Z)",
-     "ok": true,
-     "dato": "2.67 (zona gris)"
-    },
-    {
-     "prueba": "Beneficio positivo todos los años",
-     "ok": true,
-     "dato": "4 años revisados"
-    },
-    {
-     "prueba": "Deuda razonable (deuda neta / EBITDA < 3)",
-     "ok": true,
-     "dato": "1.73 veces"
-    },
-    {
-     "prueba": "Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
-     "ok": true,
-     "dato": "47 %"
-    },
-    {
-     "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
-     "ok": true,
-     "dato": "35.75 %"
-    },
-    {
-     "prueba": "Sin resultados en los próximos 7 días",
-     "ok": true,
-     "dato": "resultados en 72 días"
-    },
-    {
-     "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
-     "ok": true,
-     "dato": "Yahoo 93.88 € / Tradegate 93.78 €: -0.1 %"
-    }
-   ],
-   "decision": "vigilar",
-   "umbrales": {
-    "entrada": "Zona de compra 81.4–89.96 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por encima (93.88 €)",
-    "entrada_min_eur": 81.4,
-    "entrada_max_eur": 89.96,
-    "en_zona": false,
-    "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 67.47 € si compras a 89.96 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "102.38 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 102.38,
-    "stop_eur": 67.47
-   },
-   "por_que": [
-    "Calidad 24/30: ROE 146 %, margen 26 %, deuda/capital 590, F-Score 7/9, rentab. bruta 47 %",
-    "Momentum 8/10: momentum 12-1 meses 2.94 %; 35.75 % sobre media 200",
-    "Valoración 14.5/20: PER 15.0; EBIT/valor empresa 7.1 %; potencial al objetivo medio 9.0 %"
-   ],
-   "riesgos": [
-    "Ha subido mucho: 35.75 % sobre su media de 200 sesiones"
-   ],
-   "resumen": "Vigilar: nota 68/100, pasa 8 de 8 pruebas, F-Score 7/9",
-   "justificacion": "Wolters Kluwer queda en el puesto 22 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: calidad, momentum. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "resumen": "Vigilar: nota 68/100, pasa 6 de 7 pruebas, F-Score 4/9 y está en zona de compra",
+   "justificacion": "Johnson & Johnson queda en el puesto 21 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -2822,8 +2699,8 @@
    "ticker": "PG",
    "nombre": "Procter & Gamble",
    "moneda_original": "USD",
-   "precio_eur": 160.81,
-   "fecha": "2026-12-11",
+   "precio_eur": 160.15,
+   "fecha": "2026-12-14",
    "puntuacion": 68,
    "bloques": {
     "calidad": 23,
@@ -2840,11 +2717,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 28.47 %; 22.82 % sobre media 200"
+     "motivo": "momentum 12-1 meses 29.55 %; 22.22 % sobre media 200"
     },
     "valoracion": {
      "puntos": 6.5,
-     "motivo": "PER 23.3; EBIT/valor empresa 5.0 %; potencial al objetivo medio 3.2 %"
+     "motivo": "PER 23.2; EBIT/valor empresa 5.0 %; potencial al objetivo medio 3.4 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -2859,19 +2736,19 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 37.62,
-   "sobre_media200_pct": 22.82,
-   "media50_eur": 148.19,
-   "fuerza_vs_allworld_12m": 20.7,
-   "per_futuro": 23.255594,
-   "potencial_analistas_pct": 3.2,
-   "objetivo_eur": 165.93,
+   "var_12m": 36.99,
+   "sobre_media200_pct": 22.22,
+   "media50_eur": 148.83,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 23.214586,
+   "potencial_analistas_pct": 3.4,
+   "objetivo_eur": 165.57,
    "proximos_resultados": "2027-01-22",
    "fscore": 6,
-   "altman_z": 5.96,
+   "altman_z": 5.95,
    "sector": "Consumer Defensive",
    "ya_seguida": false,
-   "puesto": 23,
+   "puesto": 22,
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
@@ -2881,7 +2758,7 @@
     {
      "prueba": "Riesgo de quiebra (Altman Z)",
      "ok": true,
-     "dato": "5.96 (sana)"
+     "dato": "5.95 (sana)"
     },
     {
      "prueba": "Beneficio positivo todos los años",
@@ -2901,42 +2778,42 @@
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": true,
-     "dato": "22.82 %"
+     "dato": "22.22 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 39 días"
+     "dato": "resultados en 38 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 160.81 € / Tradegate 160.98 €: 0.1 %"
+     "dato": "Yahoo 160.15 € / Tradegate 161.98 €: 1.1 %"
     }
    ],
    "decision": "vigilar",
    "umbrales": {
-    "entrada": "Zona de compra 140.78–155.6 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por encima (160.81 €)",
-    "entrada_min_eur": 140.78,
-    "entrada_max_eur": 155.6,
+    "entrada": "Zona de compra 141.39–156.27 € (±5 % de su media de 50 sesiones: no perseguir subidas) · hoy está por encima (160.15 €)",
+    "entrada_min_eur": 141.39,
+    "entrada_max_eur": 156.27,
     "en_zona": false,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 116.7 € si compras a 155.6 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "165.93 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 165.93,
-    "stop_eur": 116.7
+    "vender": "Vender si cae un 25 % desde la compra (≈ 117.2 € si compras a 156.27 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "165.57 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 165.57,
+    "stop_eur": 117.2
    },
    "por_que": [
-    "Momentum 10/10: momentum 12-1 meses 28.47 %; 22.82 % sobre media 200",
+    "Momentum 10/10: momentum 12-1 meses 29.55 %; 22.22 % sobre media 200",
     "Dinero inteligente 10/10: compras de directivos 6 meses: 44.0; neto 87704.0 (13F: lo añade el informe)",
     "Calidad 23/30: ROE 30 %, margen 25 %, deuda/capital 70, F-Score 6/9, rentab. bruta 34 %"
    ],
    "riesgos": [
     "Más débil en revisiones de beneficios: estimaciones 30 días: 0.0 suben / 18.0 bajan; última sorpresa 5.7 %",
-    "Más débil en valoración: PER 23.3; EBIT/valor empresa 5.0 %; potencial al objetivo medio 3.2 %"
+    "Más débil en valoración: PER 23.2; EBIT/valor empresa 5.0 %; potencial al objetivo medio 3.4 %"
    ],
    "resumen": "Vigilar: nota 68/100, pasa 8 de 8 pruebas, F-Score 6/9",
-   "justificacion": "Procter & Gamble queda en el puesto 23 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, dinero inteligente. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "justificacion": "Procter & Gamble queda en el puesto 22 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, dinero inteligente. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -2945,60 +2822,60 @@
    ]
   },
   {
-   "yahoo": "PEP",
-   "ticker": "PEP",
-   "nombre": "PepsiCo",
+   "yahoo": "TMO",
+   "ticker": "TMO",
+   "nombre": "Thermo Fisher",
    "moneda_original": "USD",
-   "precio_eur": 124.48,
-   "fecha": "2026-12-11",
+   "precio_eur": 623.45,
+   "fecha": "2026-12-14",
    "puntuacion": 68,
    "bloques": {
-    "calidad": 18,
-    "tendencia": 8,
-    "valoracion": 12.5,
-    "revisiones": 9,
-    "dinero_inteligente": 10,
-    "riesgo": 10
+    "calidad": 16,
+    "tendencia": 10,
+    "valoracion": 8,
+    "revisiones": 20,
+    "dinero_inteligente": 7,
+    "riesgo": 7
    },
    "puntuacion_bloques": {
     "calidad": {
-     "puntos": 18,
-     "motivo": "ROE 52 %, margen 16 %, deuda/capital 231, F-Score 5/9, rentab. bruta 47 %"
+     "puntos": 16,
+     "motivo": "ROE 13 %, margen 19 %, deuda/capital 75, F-Score 5/9, rentab. bruta 16 %"
     },
     "tendencia": {
-     "puntos": 8,
-     "motivo": "momentum 12-1 meses 3.15 %; 1.59 % sobre media 200"
+     "puntos": 10,
+     "motivo": "momentum 12-1 meses 27.87 %; 24.64 % sobre media 200"
     },
     "valoracion": {
-     "puntos": 12.5,
-     "motivo": "PER 15.6; EBIT/valor empresa 5.1 %; potencial al objetivo medio 5.5 %"
+     "puntos": 8,
+     "motivo": "PER 24.2; EBIT/valor empresa 3.1 %; potencial al objetivo medio 13.3 %"
     },
     "revisiones": {
-     "puntos": 9,
-     "motivo": "estimaciones 30 días: 0.0 suben / 17.0 bajan; última sorpresa 1.9 %"
+     "puntos": 20,
+     "motivo": "estimaciones 30 días: 1.0 suben / 0.0 bajan; última sorpresa 4.3 %"
     },
     "dinero_inteligente": {
-     "puntos": 10,
-     "motivo": "compras de directivos 6 meses: 14.0; neto 27413.0 (13F: lo añade el informe)"
+     "puntos": 7,
+     "motivo": "compras de directivos 6 meses: 14.0; neto -15808.0 (13F: lo añade el informe)"
     },
     "riesgo": {
-     "puntos": 10,
-     "motivo": "sin alertas"
+     "puntos": 7,
+     "motivo": "caída >30 % en el año"
     }
    },
-   "var_12m": 0.71,
-   "sobre_media200_pct": 1.59,
-   "media50_eur": 122.15,
-   "fuerza_vs_allworld_12m": -11.67,
-   "per_futuro": 15.59399,
-   "potencial_analistas_pct": 5.5,
-   "objetivo_eur": 131.35,
-   "proximos_resultados": "2027-02-10",
+   "var_12m": 26.46,
+   "sobre_media200_pct": 24.64,
+   "media50_eur": 621.06,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 24.19846,
+   "potencial_analistas_pct": 13.3,
+   "objetivo_eur": 706.51,
+   "proximos_resultados": "2027-01-28",
    "fscore": 5,
-   "altman_z": 3.38,
-   "sector": "Consumer Defensive",
+   "altman_z": 4.19,
+   "sector": "Healthcare",
    "ya_seguida": false,
-   "puesto": 24,
+   "puesto": 23,
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
@@ -3008,7 +2885,7 @@
     {
      "prueba": "Riesgo de quiebra (Altman Z)",
      "ok": true,
-     "dato": "3.38 (sana)"
+     "dato": "4.19 (sana)"
     },
     {
      "prueba": "Beneficio positivo todos los años",
@@ -3018,180 +2895,53 @@
     {
      "prueba": "Deuda razonable (deuda neta / EBITDA < 3)",
      "ok": true,
-     "dato": "2.28 veces"
+     "dato": "2.49 veces"
     },
     {
      "prueba": "Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
-     "ok": true,
-     "dato": "47 %"
+     "ok": false,
+     "dato": "16 %"
     },
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": true,
-     "dato": "1.59 %"
+     "dato": "24.64 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 58 días"
+     "dato": "resultados en 44 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 124.48 € / Tradegate 124.88 €: 0.3 %"
+     "dato": "Yahoo 623.45 € / Tradegate 628.2 €: 0.8 %"
     }
    ],
    "decision": "vigilar",
    "umbrales": {
-    "entrada": "Zona de compra 116.04–128.26 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
-    "entrada_min_eur": 116.04,
-    "entrada_max_eur": 128.26,
+    "entrada": "Zona de compra 590.01–652.11 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
+    "entrada_min_eur": 590.01,
+    "entrada_max_eur": 652.11,
     "en_zona": true,
     "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 93.36 € si compras a 124.48 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "131.35 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 131.35,
-    "stop_eur": 93.36
+    "vender": "Vender si cae un 25 % desde la compra (≈ 467.59 € si compras a 623.45 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "706.51 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 706.51,
+    "stop_eur": 467.59
    },
    "por_que": [
-    "Dinero inteligente 10/10: compras de directivos 6 meses: 14.0; neto 27413.0 (13F: lo añade el informe)",
-    "Momentum 8/10: momentum 12-1 meses 3.15 %; 1.59 % sobre media 200",
-    "Valoración 12.5/20: PER 15.6; EBIT/valor empresa 5.1 %; potencial al objetivo medio 5.5 %"
+    "Momentum 10/10: momentum 12-1 meses 27.87 %; 24.64 % sobre media 200",
+    "Revisiones de beneficios 20/20: estimaciones 30 días: 1.0 suben / 0.0 bajan; última sorpresa 4.3 %",
+    "Calidad 16/30: ROE 13 %, margen 19 %, deuda/capital 75, F-Score 5/9, rentab. bruta 16 %"
    ],
    "riesgos": [
     "Aviso: Salud contable (Piotroski F-Score)",
-    "Más débil en revisiones de beneficios: estimaciones 30 días: 0.0 suben / 17.0 bajan; última sorpresa 1.9 %"
+    "Aviso: Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
+    "Más débil en valoración: PER 24.2; EBIT/valor empresa 3.1 %; potencial al objetivo medio 13.3 %"
    ],
-   "resumen": "Vigilar: nota 68/100, pasa 7 de 8 pruebas, F-Score 5/9 y está en zona de compra",
-   "justificacion": "PepsiCo queda en el puesto 24 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: dinero inteligente, momentum. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
-   "fuentes": [
-    "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
-    "Tradegate: segunda fuente de precio, en €",
-    "Lector de noticias del robot (22 medios)",
-    "13F de grandes fondos revisado a mano (cuando lo hay)"
-   ]
-  },
-  {
-   "yahoo": "ABBV",
-   "ticker": "ABBV",
-   "nombre": "AbbVie",
-   "moneda_original": "USD",
-   "precio_eur": 270.19,
-   "fecha": "2026-12-11",
-   "puntuacion": 68,
-   "bloques": {
-    "calidad": 20,
-    "tendencia": 10,
-    "valoracion": 8.5,
-    "revisiones": 9,
-    "dinero_inteligente": 10,
-    "riesgo": 10
-   },
-   "puntuacion_bloques": {
-    "calidad": {
-     "puntos": 20,
-     "motivo": "ROE None %, margen 37 %, deuda/capital None, F-Score 8/9, rentab. bruta 32 %"
-    },
-    "tendencia": {
-     "puntos": 10,
-     "motivo": "momentum 12-1 meses 40.47 %; 26.01 % sobre media 200"
-    },
-    "valoracion": {
-     "puntos": 8.5,
-     "motivo": "PER 17.9; EBIT/valor empresa 1.6 %; potencial al objetivo medio 9.9 %"
-    },
-    "revisiones": {
-     "puntos": 9,
-     "motivo": "estimaciones 30 días: 7.0 suben / 9.0 bajan; última sorpresa 1.5 %"
-    },
-    "dinero_inteligente": {
-     "puntos": 10,
-     "motivo": "compras de directivos 6 meses: 4.0; neto 27385.0 (13F: lo añade el informe)"
-    },
-    "riesgo": {
-     "puntos": 10,
-     "motivo": "sin alertas"
-    }
-   },
-   "var_12m": 43.7,
-   "sobre_media200_pct": 26.01,
-   "media50_eur": 258.27,
-   "fuerza_vs_allworld_12m": 26.04,
-   "per_futuro": 17.929737,
-   "potencial_analistas_pct": 9.9,
-   "objetivo_eur": 296.93,
-   "proximos_resultados": "2027-02-03",
-   "fscore": 8,
-   "altman_z": 2.65,
-   "sector": "Healthcare",
-   "ya_seguida": false,
-   "puesto": 25,
-   "verificacion": [
-    {
-     "prueba": "Salud contable (Piotroski F-Score)",
-     "ok": true,
-     "dato": "8/9 (≥ 6 sana; ≤ 3 descartar)"
-    },
-    {
-     "prueba": "Riesgo de quiebra (Altman Z)",
-     "ok": true,
-     "dato": "2.65 (zona gris)"
-    },
-    {
-     "prueba": "Beneficio positivo todos los años",
-     "ok": true,
-     "dato": "4 años revisados"
-    },
-    {
-     "prueba": "Deuda razonable (deuda neta / EBITDA < 3)",
-     "ok": true,
-     "dato": "2.74 veces"
-    },
-    {
-     "prueba": "Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
-     "ok": true,
-     "dato": "32 %"
-    },
-    {
-     "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
-     "ok": true,
-     "dato": "26.01 %"
-    },
-    {
-     "prueba": "Sin resultados en los próximos 7 días",
-     "ok": true,
-     "dato": "resultados en 51 días"
-    },
-    {
-     "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
-     "ok": true,
-     "dato": "Yahoo 270.19 € / Tradegate 269.9 €: -0.1 %"
-    }
-   ],
-   "decision": "vigilar",
-   "umbrales": {
-    "entrada": "Zona de compra 245.36–271.18 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
-    "entrada_min_eur": 245.36,
-    "entrada_max_eur": 271.18,
-    "en_zona": true,
-    "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
-    "vender": "Vender si cae un 25 % desde la compra (≈ 202.64 € si compras a 270.19 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
-    "objetivo": "296.93 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
-    "objetivo_eur": 296.93,
-    "stop_eur": 202.64
-   },
-   "por_que": [
-    "Momentum 10/10: momentum 12-1 meses 40.47 %; 26.01 % sobre media 200",
-    "Dinero inteligente 10/10: compras de directivos 6 meses: 4.0; neto 27385.0 (13F: lo añade el informe)",
-    "Calidad 20/30: ROE None %, margen 37 %, deuda/capital None, F-Score 8/9, rentab. bruta 32 %"
-   ],
-   "riesgos": [
-    "Más débil en revisiones de beneficios: estimaciones 30 días: 7.0 suben / 9.0 bajan; última sorpresa 1.5 %",
-    "Más débil en valoración: PER 17.9; EBIT/valor empresa 1.6 %; potencial al objetivo medio 9.9 %",
-    "Ha subido mucho: 26.01 % sobre su media de 200 sesiones"
-   ],
-   "resumen": "Vigilar: nota 68/100, pasa 8 de 8 pruebas, F-Score 8/9 y está en zona de compra",
-   "justificacion": "AbbVie queda en el puesto 25 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, dinero inteligente. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "resumen": "Vigilar: nota 68/100, pasa 6 de 8 pruebas, F-Score 5/9 y está en zona de compra",
+   "justificacion": "Thermo Fisher queda en el puesto 23 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, revisiones de beneficios. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -3204,8 +2954,8 @@
    "ticker": "V",
    "nombre": "Visa",
    "moneda_original": "USD",
-   "precio_eur": 399.0,
-   "fecha": "2026-12-11",
+   "precio_eur": 397.49,
+   "fecha": "2026-12-14",
    "puntuacion": 67,
    "bloques": {
     "calidad": 27,
@@ -3222,11 +2972,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 37.09 %; 28.1 % sobre media 200"
+     "motivo": "momentum 12-1 meses 29.26 %; 27.35 % sobre media 200"
     },
     "valoracion": {
      "puntos": 7.5,
-     "motivo": "PER 25.1; EBIT/valor empresa s/d %; potencial al objetivo medio 6.7 %"
+     "motivo": "PER 25.0; EBIT/valor empresa s/d %; potencial al objetivo medio 6.9 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -3241,19 +2991,19 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 43.56,
-   "sobre_media200_pct": 28.1,
-   "media50_eur": 371.25,
-   "fuerza_vs_allworld_12m": 25.92,
-   "per_futuro": 25.051924,
-   "potencial_analistas_pct": 6.7,
-   "objetivo_eur": 425.84,
+   "var_12m": 35.63,
+   "sobre_media200_pct": 27.35,
+   "media50_eur": 372.8,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 25.010502,
+   "potencial_analistas_pct": 6.9,
+   "objetivo_eur": 424.93,
    "proximos_resultados": "2027-01-26",
    "fscore": 7,
    "altman_z": null,
    "sector": "Financial Services",
    "ya_seguida": true,
-   "puesto": 26,
+   "puesto": 24,
    "verificacion": [
     {
      "prueba": "Salud contable (Piotroski F-Score)",
@@ -3278,17 +3028,17 @@
     {
      "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
      "ok": true,
-     "dato": "28.1 %"
+     "dato": "27.35 %"
     },
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 43 días"
+     "dato": "resultados en 42 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 399.0 € / Tradegate 399.5 €: 0.1 %"
+     "dato": "Yahoo 397.49 € / Tradegate 402.0 €: 1.1 %"
     },
     {
      "prueba": "Sin noticias graves confirmadas por ≥ 2 medios",
@@ -3298,7 +3048,7 @@
    ],
    "decision": "vigilar",
    "umbrales": {
-    "entrada": "Zona de compra 364–384 € (fijada en su ficha) · hoy está por encima (399.0 €)",
+    "entrada": "Zona de compra 364–384 € (fijada en su ficha) · hoy está por encima (397.49 €)",
     "entrada_min_eur": 364,
     "entrada_max_eur": 384,
     "en_zona": false,
@@ -3309,17 +3059,144 @@
     "stop_eur": 288.0
    },
    "por_que": [
-    "Momentum 10/10: momentum 12-1 meses 37.09 %; 28.1 % sobre media 200",
+    "Momentum 10/10: momentum 12-1 meses 29.26 %; 27.35 % sobre media 200",
     "Calidad 27/30: ROE 64 %, margen 66 %, deuda/capital 64, F-Score 7/9, rentab. bruta 39 %",
     "Revisiones de beneficios 9/20: estimaciones 30 días: 0.0 suben / 1.0 bajan; última sorpresa 1.1 %"
    ],
    "riesgos": [
     "Más débil en revisiones de beneficios: estimaciones 30 días: 0.0 suben / 1.0 bajan; última sorpresa 1.1 %",
-    "Más débil en valoración: PER 25.1; EBIT/valor empresa s/d %; potencial al objetivo medio 6.7 %",
-    "Ha subido mucho: 28.1 % sobre su media de 200 sesiones"
+    "Más débil en valoración: PER 25.0; EBIT/valor empresa s/d %; potencial al objetivo medio 6.9 %",
+    "Ha subido mucho: 27.35 % sobre su media de 200 sesiones"
    ],
    "resumen": "Vigilar: nota 67/100, pasa 7 de 7 pruebas, F-Score 7/9",
-   "justificacion": "Visa queda en el puesto 26 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "justificacion": "Visa queda en el puesto 24 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: momentum, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
+   "fuentes": [
+    "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
+    "Tradegate: segunda fuente de precio, en €",
+    "Lector de noticias del robot (22 medios)",
+    "13F de grandes fondos revisado a mano (cuando lo hay)"
+   ]
+  },
+  {
+   "yahoo": "ISRG",
+   "ticker": "ISRG",
+   "nombre": "Intuitive Surgical",
+   "moneda_original": "USD",
+   "precio_eur": 380.48,
+   "fecha": "2026-12-14",
+   "puntuacion": 67,
+   "bloques": {
+    "calidad": 25,
+    "tendencia": 4,
+    "valoracion": 4,
+    "revisiones": 20,
+    "dinero_inteligente": 7,
+    "riesgo": 7
+   },
+   "puntuacion_bloques": {
+    "calidad": {
+     "puntos": 25,
+     "motivo": "ROE 18 %, margen 32 %, deuda/capital None, F-Score 8/9, rentab. bruta 32 %"
+    },
+    "tendencia": {
+     "puntos": 4,
+     "motivo": "momentum 12-1 meses -15.24 %; 3.17 % sobre media 200"
+    },
+    "valoracion": {
+     "puntos": 4,
+     "motivo": "PER 32.9; EBIT/valor empresa 2.1 %; potencial al objetivo medio 19.0 %"
+    },
+    "revisiones": {
+     "puntos": 20,
+     "motivo": "estimaciones 30 días: 22.0 suben / 2.0 bajan; última sorpresa 13.6 %"
+    },
+    "dinero_inteligente": {
+     "puntos": 7,
+     "motivo": "compras de directivos 6 meses: 8.0; neto -37002.0 (13F: lo añade el informe)"
+    },
+    "riesgo": {
+     "puntos": 7,
+     "motivo": "caída >30 % en el año"
+    }
+   },
+   "var_12m": -18.66,
+   "sobre_media200_pct": 3.17,
+   "media50_eur": 388.22,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 32.90822,
+   "potencial_analistas_pct": 19.0,
+   "objetivo_eur": 452.92,
+   "proximos_resultados": "2027-01-21",
+   "fscore": 8,
+   "altman_z": 35.81,
+   "sector": "Healthcare",
+   "ya_seguida": false,
+   "puesto": 25,
+   "verificacion": [
+    {
+     "prueba": "Salud contable (Piotroski F-Score)",
+     "ok": true,
+     "dato": "8/9 (≥ 6 sana; ≤ 3 descartar)"
+    },
+    {
+     "prueba": "Riesgo de quiebra (Altman Z)",
+     "ok": true,
+     "dato": "35.81 (sana)"
+    },
+    {
+     "prueba": "Beneficio positivo todos los años",
+     "ok": true,
+     "dato": "4 años revisados"
+    },
+    {
+     "prueba": "Deuda razonable (deuda neta / EBITDA < 3)",
+     "ok": null,
+     "dato": "sin dato"
+    },
+    {
+     "prueba": "Rentabilidad bruta sobre activos ≥ 20 % (Novy-Marx)",
+     "ok": true,
+     "dato": "32 %"
+    },
+    {
+     "prueba": "Precio por encima de su media de 200 sesiones (filtro de riesgo)",
+     "ok": true,
+     "dato": "3.17 %"
+    },
+    {
+     "prueba": "Sin resultados en los próximos 7 días",
+     "ok": true,
+     "dato": "resultados en 37 días"
+    },
+    {
+     "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
+     "ok": true,
+     "dato": "Yahoo 380.48 € / Tradegate 383.15 €: 0.7 %"
+    }
+   ],
+   "decision": "vigilar",
+   "umbrales": {
+    "entrada": "Zona de compra 368.81–407.63 € (±5 % de su media de 50 sesiones: no perseguir subidas) · HOY ESTÁ DENTRO",
+    "entrada_min_eur": 368.81,
+    "entrada_max_eur": 407.63,
+    "en_zona": true,
+    "mantener": "Mantener mientras la nota sea >= 55, el F-Score >= 4 y la tesis siga intacta (revisarla tras cada resultado).",
+    "vender": "Vender si cae un 25 % desde la compra (≈ 285.36 € si compras a 380.48 €) o si la tesis se rompe: F-Score <= 3, Altman Z < 1,81, nota < 50 dos semanas seguidas o 2 trimestres de previsiones a la baja.",
+    "objetivo": "452.92 € (media de los analistas; ojo: solo se cumple al año en un 38 % de los casos)",
+    "objetivo_eur": 452.92,
+    "stop_eur": 285.36
+   },
+   "por_que": [
+    "Revisiones de beneficios 20/20: estimaciones 30 días: 22.0 suben / 2.0 bajan; última sorpresa 13.6 %",
+    "Calidad 25/30: ROE 18 %, margen 32 %, deuda/capital None, F-Score 8/9, rentab. bruta 32 %",
+    "Momentum 4/10: momentum 12-1 meses -15.24 %; 3.17 % sobre media 200"
+   ],
+   "riesgos": [
+    "Más débil en momentum: momentum 12-1 meses -15.24 %; 3.17 % sobre media 200",
+    "Más débil en valoración: PER 32.9; EBIT/valor empresa 2.1 %; potencial al objetivo medio 19.0 %"
+   ],
+   "resumen": "Vigilar: nota 67/100, pasa 7 de 7 pruebas, F-Score 8/9 y está en zona de compra",
+   "justificacion": "Intuitive Surgical queda en el puesto 25 de 63 por la nota del robot (calidad, revisiones de beneficios, valoración, momentum, dinero inteligente y riesgo). Sus puntos fuertes: revisiones de beneficios, calidad. Pasa todas las pruebas críticas (cuentas sanas, sin riesgo de quiebra, tendencia de fondo positiva, sin resultados inminentes y precio confirmado). La nota usa los factores con más evidencia: calidad y rentabilidad (Novy-Marx, AQR), salud contable (Piotroski), revisiones de beneficios y valoración (Greenblatt).",
    "fuentes": [
     "Yahoo Finance: cotización, cuentas anuales, estimaciones y analistas",
     "Tradegate: segunda fuente de precio, en €",
@@ -3354,7 +3231,7 @@
     },
     "valoracion": {
      "puntos": 4.5,
-     "motivo": "PER 34.2; EBIT/valor empresa 3.1 %; potencial al objetivo medio 5.8 %"
+     "motivo": "PER 33.2; EBIT/valor empresa 3.2 %; potencial al objetivo medio 8.9 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -3373,13 +3250,69 @@
    "sobre_media200_pct": 15.11,
    "media50_eur": 363.26,
    "fuerza_vs_allworld_12m": 6.55,
-   "per_futuro": 34.20231,
-   "potencial_analistas_pct": 5.8,
+   "per_futuro": 33.217392,
+   "potencial_analistas_pct": 8.9,
    "objetivo_eur": 402.13,
    "proximos_resultados": "2027-02-09",
    "fscore": 9,
-   "altman_z": 9.28,
+   "altman_z": 9.08,
    "sector": "Consumer Cyclical",
+   "ya_seguida": false,
+   "puesto": 26
+  },
+  {
+   "yahoo": "WKL.AS",
+   "ticker": "WKL.AS",
+   "nombre": "Wolters Kluwer",
+   "moneda_original": "EUR",
+   "precio_eur": 93.88,
+   "fecha": "2026-12-11",
+   "puntuacion": 66,
+   "bloques": {
+    "calidad": 24,
+    "tendencia": 8,
+    "valoracion": 12.5,
+    "revisiones": 10.0,
+    "dinero_inteligente": 4,
+    "riesgo": 7
+   },
+   "puntuacion_bloques": {
+    "calidad": {
+     "puntos": 24,
+     "motivo": "ROE 146 %, margen 26 %, deuda/capital 590, F-Score 7/9, rentab. bruta 47 %"
+    },
+    "tendencia": {
+     "puntos": 8,
+     "motivo": "momentum 12-1 meses 2.94 %; 35.75 % sobre media 200"
+    },
+    "valoracion": {
+     "puntos": 12.5,
+     "motivo": "PER 15.1; EBIT/valor empresa 7.0 %; potencial al objetivo medio 8.0 %"
+    },
+    "revisiones": {
+     "puntos": 10.0,
+     "motivo": "estimaciones 30 días: None suben / None bajan; última sorpresa None %"
+    },
+    "dinero_inteligente": {
+     "puntos": 4,
+     "motivo": "compras de directivos 6 meses: 0.0; neto 0.0 (13F: lo añade el informe)"
+    },
+    "riesgo": {
+     "puntos": 7,
+     "motivo": "caída >30 % en el año"
+    }
+   },
+   "var_12m": 7.98,
+   "sobre_media200_pct": 35.75,
+   "media50_eur": 85.68,
+   "fuerza_vs_allworld_12m": -6.78,
+   "per_futuro": 15.144304,
+   "potencial_analistas_pct": 8.0,
+   "objetivo_eur": 102.38,
+   "proximos_resultados": "2027-02-24",
+   "fscore": 7,
+   "altman_z": 2.68,
+   "sector": "Industrials",
    "ya_seguida": false,
    "puesto": 27
   },
@@ -3388,8 +3321,8 @@
    "ticker": "ULVR.L",
    "nombre": "Unilever",
    "moneda_original": "GBp",
-   "precio_eur": 61.04,
-   "fecha": "2026-12-14",
+   "precio_eur": 61.15,
+   "fecha": "2026-12-11",
    "puntuacion": 66,
    "bloques": {
     "calidad": 23,
@@ -3406,11 +3339,11 @@
     },
     "tendencia": {
      "puntos": 8,
-     "motivo": "momentum 12-1 meses 8.28 %; 12.92 % sobre media 200"
+     "motivo": "momentum 12-1 meses 6.95 %; 13.13 % sobre media 200"
     },
     "valoracion": {
      "puntos": 11.5,
-     "motivo": "PER 17.4; EBIT/valor empresa s/d %; potencial al objetivo medio 4.9 %"
+     "motivo": "PER 17.5; EBIT/valor empresa s/d %; potencial al objetivo medio 4.5 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -3425,13 +3358,13 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 10.65,
-   "sobre_media200_pct": 12.92,
-   "media50_eur": 58.77,
-   "fuerza_vs_allworld_12m": -3.79,
-   "per_futuro": 17.408642,
-   "potencial_analistas_pct": 4.9,
-   "objetivo_eur": 64.03,
+   "var_12m": 10.89,
+   "sobre_media200_pct": 13.13,
+   "media50_eur": 58.61,
+   "fuerza_vs_allworld_12m": -3.78,
+   "per_futuro": 17.5085,
+   "potencial_analistas_pct": 4.5,
+   "objetivo_eur": 64.32,
    "proximos_resultados": "2027-02-11",
    "fscore": 7,
    "altman_z": null,
@@ -3444,8 +3377,8 @@
    "ticker": "REL.L",
    "nombre": "RELX",
    "moneda_original": "GBp",
-   "precio_eur": 38.97,
-   "fecha": "2026-12-14",
+   "precio_eur": 39.04,
+   "fecha": "2026-12-11",
    "puntuacion": 66,
    "bloques": {
     "calidad": 24,
@@ -3462,11 +3395,11 @@
     },
     "tendencia": {
      "puntos": 8,
-     "motivo": "momentum 12-1 meses 4.9 %; 25.75 % sobre media 200"
+     "motivo": "momentum 12-1 meses 5.03 %; 26.17 % sobre media 200"
     },
     "valoracion": {
      "puntos": 13,
-     "motivo": "PER 20.7; EBIT/valor empresa s/d %; potencial al objetivo medio 11.2 %"
+     "motivo": "PER 20.8; EBIT/valor empresa s/d %; potencial al objetivo medio 11.4 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -3481,13 +3414,13 @@
      "motivo": "caída >30 % en el año"
     }
    },
-   "var_12m": 11.24,
-   "sobre_media200_pct": 25.75,
-   "media50_eur": 35.78,
-   "fuerza_vs_allworld_12m": -3.28,
-   "per_futuro": 20.69689,
-   "potencial_analistas_pct": 11.2,
-   "objetivo_eur": 43.34,
+   "var_12m": 13.5,
+   "sobre_media200_pct": 26.17,
+   "media50_eur": 35.6,
+   "fuerza_vs_allworld_12m": -1.51,
+   "per_futuro": 20.766834,
+   "potencial_analistas_pct": 11.4,
+   "objetivo_eur": 43.63,
    "proximos_resultados": "2027-02-11",
    "fscore": 7,
    "altman_z": null,
@@ -3500,8 +3433,8 @@
    "ticker": "KO",
    "nombre": "Coca-Cola",
    "moneda_original": "USD",
-   "precio_eur": 87.51,
-   "fecha": "2026-12-11",
+   "precio_eur": 86.63,
+   "fecha": "2026-12-14",
    "puntuacion": 66,
    "bloques": {
     "calidad": 23,
@@ -3518,11 +3451,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 47.49 %; 18.95 % sobre media 200"
+     "motivo": "momentum 12-1 meses 51.58 %; 17.6 % sobre media 200"
     },
     "valoracion": {
      "puntos": 6.5,
-     "motivo": "PER 26.7; EBIT/valor empresa 4.1 %; potencial al objetivo medio 6.9 %"
+     "motivo": "PER 26.4; EBIT/valor empresa 4.1 %; potencial al objetivo medio 7.7 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -3537,73 +3470,73 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 48.58,
-   "sobre_media200_pct": 18.95,
-   "media50_eur": 84.52,
-   "fuerza_vs_allworld_12m": 30.31,
-   "per_futuro": 26.652405,
-   "potencial_analistas_pct": 6.9,
-   "objetivo_eur": 93.51,
+   "var_12m": 50.36,
+   "sobre_media200_pct": 17.6,
+   "media50_eur": 84.74,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 26.440159,
+   "potencial_analistas_pct": 7.7,
+   "objetivo_eur": 93.32,
    "proximos_resultados": "2027-02-09",
    "fscore": 7,
-   "altman_z": 5.64,
+   "altman_z": 5.62,
    "sector": "Consumer Defensive",
    "ya_seguida": false,
    "puesto": 30
   },
   {
-   "yahoo": "ATCO-A.ST",
-   "ticker": "ATCO-A.ST",
-   "nombre": "Atlas Copco",
-   "moneda_original": "SEK",
-   "precio_eur": 16.71,
-   "fecha": "2026-12-11",
-   "puntuacion": 65,
+   "yahoo": "PEP",
+   "ticker": "PEP",
+   "nombre": "PepsiCo",
+   "moneda_original": "USD",
+   "precio_eur": 128.71,
+   "fecha": "2026-12-14",
+   "puntuacion": 66,
    "bloques": {
-    "calidad": 24,
-    "tendencia": 6,
-    "valoracion": 10,
-    "revisiones": 11,
-    "dinero_inteligente": 4,
+    "calidad": 18,
+    "tendencia": 8,
+    "valoracion": 10.5,
+    "revisiones": 9,
+    "dinero_inteligente": 10,
     "riesgo": 10
    },
    "puntuacion_bloques": {
     "calidad": {
-     "puntos": 24,
-     "motivo": "ROE 25 %, margen 21 %, deuda/capital 32, F-Score 6/9, rentab. bruta 36 %"
+     "puntos": 18,
+     "motivo": "ROE 52 %, margen 16 %, deuda/capital 231, F-Score 5/9, rentab. bruta 47 %"
     },
     "tendencia": {
-     "puntos": 6,
-     "motivo": "momentum 12-1 meses 17.54 %; -2.17 % sobre media 200"
+     "puntos": 8,
+     "motivo": "momentum 12-1 meses 3.73 %; 5.07 % sobre media 200"
     },
     "valoracion": {
-     "puntos": 10,
-     "motivo": "PER 29.4; EBIT/valor empresa 3.7 %; potencial al objetivo medio 20.7 %"
+     "puntos": 10.5,
+     "motivo": "PER 16.2; EBIT/valor empresa 4.9 %; potencial al objetivo medio 1.8 %"
     },
     "revisiones": {
-     "puntos": 11,
-     "motivo": "estimaciones 30 días: 3.0 suben / 1.0 bajan; última sorpresa -2.9 %"
+     "puntos": 9,
+     "motivo": "estimaciones 30 días: 0.0 suben / 17.0 bajan; última sorpresa 1.9 %"
     },
     "dinero_inteligente": {
-     "puntos": 4,
-     "motivo": "compras de directivos 6 meses: 0.0; neto 0.0 (13F: lo añade el informe)"
+     "puntos": 10,
+     "motivo": "compras de directivos 6 meses: 14.0; neto 27413.0 (13F: lo añade el informe)"
     },
     "riesgo": {
      "puntos": 10,
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 11.89,
-   "sobre_media200_pct": -2.17,
-   "media50_eur": 17.24,
-   "fuerza_vs_allworld_12m": -1.68,
-   "per_futuro": 29.430576,
-   "potencial_analistas_pct": 20.7,
-   "objetivo_eur": 20.17,
-   "proximos_resultados": "2027-01-28",
-   "fscore": 6,
-   "altman_z": 8.26,
-   "sector": "Industrials",
+   "var_12m": 5.24,
+   "sobre_media200_pct": 5.07,
+   "media50_eur": 122.51,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 16.162838,
+   "potencial_analistas_pct": 1.8,
+   "objetivo_eur": 131.08,
+   "proximos_resultados": "2027-02-10",
+   "fscore": 5,
+   "altman_z": 3.43,
+   "sector": "Consumer Defensive",
    "ya_seguida": false,
    "puesto": 31
   },
@@ -3612,8 +3545,8 @@
    "ticker": "MRK",
    "nombre": "Merck & Co",
    "moneda_original": "USD",
-   "precio_eur": 129.32,
-   "fecha": "2026-12-11",
+   "precio_eur": 128.87,
+   "fecha": "2026-12-14",
    "puntuacion": 65,
    "bloques": {
     "calidad": 15,
@@ -3630,11 +3563,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 61.58 %; 13.85 % sobre media 200"
+     "motivo": "momentum 12-1 meses 61.12 %; 13.33 % sobre media 200"
     },
     "valoracion": {
      "puntos": 14,
-     "motivo": "PER 15.5; EBIT/valor empresa 5.8 %; potencial al objetivo medio 15.8 %"
+     "motivo": "PER 15.5; EBIT/valor empresa 5.8 %; potencial al objetivo medio 15.9 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -3649,13 +3582,13 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 58.56,
-   "sobre_media200_pct": 13.85,
-   "media50_eur": 129.58,
-   "fuerza_vs_allworld_12m": 39.07,
-   "per_futuro": 15.523756,
-   "potencial_analistas_pct": 15.8,
-   "objetivo_eur": 149.77,
+   "var_12m": 56.78,
+   "sobre_media200_pct": 13.33,
+   "media50_eur": 129.59,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 15.503678,
+   "potencial_analistas_pct": 15.9,
+   "objetivo_eur": 149.37,
    "proximos_resultados": "2027-02-02",
    "fscore": 4,
    "altman_z": 4.34,
@@ -3668,8 +3601,8 @@
    "ticker": "LIN",
    "nombre": "Linde",
    "moneda_original": "USD",
-   "precio_eur": 468.84,
-   "fecha": "2026-12-11",
+   "precio_eur": 464.25,
+   "fecha": "2026-12-14",
    "puntuacion": 65,
    "bloques": {
     "calidad": 18,
@@ -3686,11 +3619,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 40.98 %; 7.79 % sobre media 200"
+     "motivo": "momentum 12-1 meses 37.98 %; 6.69 % sobre media 200"
     },
     "valoracion": {
      "puntos": 8,
-     "motivo": "PER 25.8; EBIT/valor empresa 3.7 %; potencial al objetivo medio 10.4 %"
+     "motivo": "PER 25.6; EBIT/valor empresa 3.7 %; potencial al objetivo medio 11.3 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -3705,16 +3638,16 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 40.63,
-   "sobre_media200_pct": 7.79,
-   "media50_eur": 459.01,
-   "fuerza_vs_allworld_12m": 23.35,
-   "per_futuro": 25.783823,
-   "potencial_analistas_pct": 10.4,
-   "objetivo_eur": 517.75,
+   "var_12m": 36.44,
+   "sobre_media200_pct": 6.69,
+   "media50_eur": 459.79,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 25.58606,
+   "potencial_analistas_pct": 11.3,
+   "objetivo_eur": 516.65,
    "proximos_resultados": "2027-02-04",
    "fscore": 5,
-   "altman_z": 3.94,
+   "altman_z": 3.92,
    "sector": "Basic Materials",
    "ya_seguida": false,
    "puesto": 33
@@ -3765,7 +3698,7 @@
    "sobre_media200_pct": 8.68,
    "media50_eur": 183.09,
    "fuerza_vs_allworld_12m": 12.48,
-   "per_futuro": 25.814163,
+   "per_futuro": 25.811373,
    "potencial_analistas_pct": 10.8,
    "objetivo_eur": 204.78,
    "proximos_resultados": "2027-02-19",
@@ -3808,12 +3741,12 @@
     {
      "prueba": "Sin resultados en los próximos 7 días",
      "ok": true,
-     "dato": "resultados en 67 días"
+     "dato": "resultados en 66 días"
     },
     {
      "prueba": "Precio confirmado con 2.ª fuente (Tradegate, en €, ±3 %)",
      "ok": true,
-     "dato": "Yahoo 184.84 € / Tradegate 185.0 €: 0.1 %"
+     "dato": "Yahoo 184.84 € / Tradegate 185.52 €: 0.4 %"
     },
     {
      "prueba": "Sin noticias graves confirmadas por ≥ 2 medios",
@@ -3851,12 +3784,68 @@
    ]
   },
   {
+   "yahoo": "SAF.PA",
+   "ticker": "SAF.PA",
+   "nombre": "Safran",
+   "moneda_original": "EUR",
+   "precio_eur": 325.4,
+   "fecha": "2026-12-11",
+   "puntuacion": 64,
+   "bloques": {
+    "calidad": 22,
+    "tendencia": 8,
+    "valoracion": 10,
+    "revisiones": 10.0,
+    "dinero_inteligente": 4,
+    "riesgo": 10
+   },
+   "puntuacion_bloques": {
+    "calidad": {
+     "puntos": 22,
+     "motivo": "ROE 27 %, margen 14 %, deuda/capital 34, F-Score 7/9, rentab. bruta 24 %"
+    },
+    "tendencia": {
+     "puntos": 8,
+     "motivo": "momentum 12-1 meses 7.53 %; 3.97 % sobre media 200"
+    },
+    "valoracion": {
+     "puntos": 10,
+     "motivo": "PER 25.3; EBIT/valor empresa 8.0 %; potencial al objetivo medio 12.5 %"
+    },
+    "revisiones": {
+     "puntos": 10.0,
+     "motivo": "estimaciones 30 días: None suben / None bajan; última sorpresa None %"
+    },
+    "dinero_inteligente": {
+     "puntos": 4,
+     "motivo": "compras de directivos 6 meses: 0.0; neto 0.0 (13F: lo añade el informe)"
+    },
+    "riesgo": {
+     "puntos": 10,
+     "motivo": "sin alertas"
+    }
+   },
+   "var_12m": 12.04,
+   "sobre_media200_pct": 3.97,
+   "media50_eur": 304.22,
+   "fuerza_vs_allworld_12m": -3.28,
+   "per_futuro": 25.316193,
+   "potencial_analistas_pct": 12.5,
+   "objetivo_eur": 356.96,
+   "proximos_resultados": "2027-02-09",
+   "fscore": 7,
+   "altman_z": 2.86,
+   "sector": "Industrials",
+   "ya_seguida": false,
+   "puesto": 35
+  },
+  {
    "yahoo": "NESN.SW",
    "ticker": "NESN.SW",
    "nombre": "Nestlé",
    "moneda_original": "CHF",
-   "precio_eur": 93.79,
-   "fecha": "2026-12-11",
+   "precio_eur": 93.92,
+   "fecha": "2026-12-14",
    "puntuacion": 64,
    "bloques": {
     "calidad": 20,
@@ -3873,11 +3862,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 17.55 %; 8.13 % sobre media 200"
+     "motivo": "momentum 12-1 meses 19.05 %; 8.25 % sobre media 200"
     },
     "valoracion": {
      "puntos": 10.5,
-     "motivo": "PER 18.3; EBIT/valor empresa 4.5 %; potencial al objetivo medio 2.5 %"
+     "motivo": "PER 18.3; EBIT/valor empresa 4.5 %; potencial al objetivo medio 3.2 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -3892,27 +3881,27 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 17.59,
-   "sobre_media200_pct": 8.13,
-   "media50_eur": 91.07,
-   "fuerza_vs_allworld_12m": 3.32,
-   "per_futuro": 18.268326,
-   "potencial_analistas_pct": 2.5,
-   "objetivo_eur": 96.13,
+   "var_12m": 17.74,
+   "sobre_media200_pct": 8.25,
+   "media50_eur": 91.35,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 18.280882,
+   "potencial_analistas_pct": 3.2,
+   "objetivo_eur": 96.93,
    "proximos_resultados": "2027-02-18",
    "fscore": 6,
    "altman_z": 3.08,
    "sector": "Consumer Defensive",
    "ya_seguida": false,
-   "puesto": 35
+   "puesto": 36
   },
   {
    "yahoo": "DGE.L",
    "ticker": "DGE.L",
    "nombre": "Diageo",
    "moneda_original": "GBp",
-   "precio_eur": 23.81,
-   "fecha": "2026-12-14",
+   "precio_eur": 23.86,
+   "fecha": "2026-12-11",
    "puntuacion": 64,
    "bloques": {
     "calidad": 18,
@@ -3929,11 +3918,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 21.56 %; 24.96 % sobre media 200"
+     "motivo": "momentum 12-1 meses 19.78 %; 25.36 % sobre media 200"
     },
     "valoracion": {
      "puntos": 11.5,
-     "motivo": "PER 15.2; EBIT/valor empresa s/d %; potencial al objetivo medio 8.1 %"
+     "motivo": "PER 15.2; EBIT/valor empresa s/d %; potencial al objetivo medio 8.6 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -3948,19 +3937,19 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 25.81,
-   "sobre_media200_pct": 24.96,
-   "media50_eur": 22.04,
-   "fuerza_vs_allworld_12m": 9.38,
-   "per_futuro": 15.159102,
-   "potencial_analistas_pct": 8.1,
-   "objetivo_eur": 25.74,
+   "var_12m": 25.71,
+   "sobre_media200_pct": 25.36,
+   "media50_eur": 21.93,
+   "fuerza_vs_allworld_12m": 9.09,
+   "per_futuro": 15.162914,
+   "potencial_analistas_pct": 8.6,
+   "objetivo_eur": 25.91,
    "proximos_resultados": "2027-02-04",
    "fscore": 6,
    "altman_z": null,
    "sector": "Consumer Defensive",
    "ya_seguida": false,
-   "puesto": 36
+   "puesto": 37
   },
   {
    "yahoo": "LSEG.L",
@@ -3989,7 +3978,7 @@
     },
     "valoracion": {
      "puntos": 13,
-     "motivo": "PER 19.0; EBIT/valor empresa s/d %; potencial al objetivo medio 14.8 %"
+     "motivo": "PER 19.2; EBIT/valor empresa s/d %; potencial al objetivo medio 13.4 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -4008,15 +3997,71 @@
    "sobre_media200_pct": 19.03,
    "media50_eur": 113.9,
    "fuerza_vs_allworld_12m": 12.56,
-   "per_futuro": 18.991209,
-   "potencial_analistas_pct": 14.8,
+   "per_futuro": 19.218596,
+   "potencial_analistas_pct": 13.4,
    "objetivo_eur": 143.74,
    "proximos_resultados": "2027-02-25",
    "fscore": 7,
    "altman_z": null,
    "sector": "Financial Services",
    "ya_seguida": false,
-   "puesto": 37
+   "puesto": 38
+  },
+  {
+   "yahoo": "HD",
+   "ticker": "HD",
+   "nombre": "Home Depot",
+   "moneda_original": "USD",
+   "precio_eur": 314.91,
+   "fecha": "2026-12-14",
+   "puntuacion": 64,
+   "bloques": {
+    "calidad": 16,
+    "tendencia": 8,
+    "valoracion": 14,
+    "revisiones": 9,
+    "dinero_inteligente": 7,
+    "riesgo": 10
+   },
+   "puntuacion_bloques": {
+    "calidad": {
+     "puntos": 16,
+     "motivo": "ROE 95 %, margen 12 %, deuda/capital 342, F-Score 5/9, rentab. bruta 52 %"
+    },
+    "tendencia": {
+     "puntos": 8,
+     "motivo": "momentum 12-1 meses 4.98 %; 10.84 % sobre media 200"
+    },
+    "valoracion": {
+     "puntos": 14,
+     "motivo": "PER 21.7; EBIT/valor empresa 5.3 %; potencial al objetivo medio 10.5 %"
+    },
+    "revisiones": {
+     "puntos": 9,
+     "motivo": "estimaciones 30 días: 2.0 suben / 22.0 bajan; última sorpresa 0.6 %"
+    },
+    "dinero_inteligente": {
+     "puntos": 7,
+     "motivo": "compras de directivos 6 meses: 6.0; neto -2456.0 (13F: lo añade el informe)"
+    },
+    "riesgo": {
+     "puntos": 10,
+     "motivo": "sin alertas"
+    }
+   },
+   "var_12m": 6.02,
+   "sobre_media200_pct": 10.84,
+   "media50_eur": 298.28,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 21.654015,
+   "potencial_analistas_pct": 10.5,
+   "objetivo_eur": 347.88,
+   "proximos_resultados": "2027-02-23",
+   "fscore": 5,
+   "altman_z": 5.71,
+   "sector": "Consumer Cyclical",
+   "ya_seguida": false,
+   "puesto": 39
   },
   {
    "yahoo": "SIE.DE",
@@ -4045,7 +4090,7 @@
     },
     "valoracion": {
      "puntos": 14,
-     "motivo": "PER 19.5; EBIT/valor empresa 5.9 %; potencial al objetivo medio 19.3 %"
+     "motivo": "PER 19.5; EBIT/valor empresa 5.9 %; potencial al objetivo medio 19.4 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -4064,48 +4109,48 @@
    "sobre_media200_pct": -0.7,
    "media50_eur": 266.69,
    "fuerza_vs_allworld_12m": -2.76,
-   "per_futuro": 19.491543,
-   "potencial_analistas_pct": 19.3,
+   "per_futuro": 19.4803,
+   "potencial_analistas_pct": 19.4,
    "objetivo_eur": 310.41,
    "proximos_resultados": "2027-02-11",
    "fscore": 8,
    "altman_z": 2.65,
    "sector": "Industrials",
    "ya_seguida": false,
-   "puesto": 38
+   "puesto": 40
   },
   {
-   "yahoo": "SAF.PA",
-   "ticker": "SAF.PA",
-   "nombre": "Safran",
-   "moneda_original": "EUR",
-   "precio_eur": 325.4,
+   "yahoo": "ATCO-A.ST",
+   "ticker": "ATCO-A.ST",
+   "nombre": "Atlas Copco",
+   "moneda_original": "SEK",
+   "precio_eur": 16.71,
    "fecha": "2026-12-11",
-   "puntuacion": 62,
+   "puntuacion": 63,
    "bloques": {
-    "calidad": 22,
-    "tendencia": 8,
-    "valoracion": 8.5,
-    "revisiones": 10.0,
+    "calidad": 24,
+    "tendencia": 6,
+    "valoracion": 8,
+    "revisiones": 11,
     "dinero_inteligente": 4,
     "riesgo": 10
    },
    "puntuacion_bloques": {
     "calidad": {
-     "puntos": 22,
-     "motivo": "ROE 27 %, margen 14 %, deuda/capital 34, F-Score 7/9, rentab. bruta 24 %"
+     "puntos": 24,
+     "motivo": "ROE 25 %, margen 21 %, deuda/capital 32, F-Score 6/9, rentab. bruta 36 %"
     },
     "tendencia": {
-     "puntos": 8,
-     "motivo": "momentum 12-1 meses 7.53 %; 3.97 % sobre media 200"
+     "puntos": 6,
+     "motivo": "momentum 12-1 meses 17.54 %; -2.17 % sobre media 200"
     },
     "valoracion": {
-     "puntos": 8.5,
-     "motivo": "PER 26.0; EBIT/valor empresa 7.8 %; potencial al objetivo medio 9.7 %"
+     "puntos": 8,
+     "motivo": "PER 29.4; EBIT/valor empresa 3.7 %; potencial al objetivo medio 19.7 %"
     },
     "revisiones": {
-     "puntos": 10.0,
-     "motivo": "estimaciones 30 días: None suben / None bajan; última sorpresa None %"
+     "puntos": 11,
+     "motivo": "estimaciones 30 días: 3.0 suben / 1.0 bajan; última sorpresa -2.9 %"
     },
     "dinero_inteligente": {
      "puntos": 4,
@@ -4116,27 +4161,83 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 12.04,
-   "sobre_media200_pct": 3.97,
-   "media50_eur": 304.22,
-   "fuerza_vs_allworld_12m": -3.28,
-   "per_futuro": 25.954283,
-   "potencial_analistas_pct": 9.7,
-   "objetivo_eur": 356.96,
-   "proximos_resultados": "2027-02-09",
-   "fscore": 7,
-   "altman_z": 2.91,
+   "var_12m": 11.89,
+   "sobre_media200_pct": -2.17,
+   "media50_eur": 17.24,
+   "fuerza_vs_allworld_12m": -1.68,
+   "per_futuro": 29.414978,
+   "potencial_analistas_pct": 19.7,
+   "objetivo_eur": 19.99,
+   "proximos_resultados": "2027-01-28",
+   "fscore": 6,
+   "altman_z": 8.26,
    "sector": "Industrials",
    "ya_seguida": false,
-   "puesto": 39
+   "puesto": 41
+  },
+  {
+   "yahoo": "WMT",
+   "ticker": "WMT",
+   "nombre": "Walmart",
+   "moneda_original": "USD",
+   "precio_eur": 113.68,
+   "fecha": "2026-12-14",
+   "puntuacion": 63,
+   "bloques": {
+    "calidad": 21,
+    "tendencia": 10,
+    "valoracion": 6,
+    "revisiones": 9,
+    "dinero_inteligente": 7,
+    "riesgo": 10
+   },
+   "puntuacion_bloques": {
+    "calidad": {
+     "puntos": 21,
+     "motivo": "ROE 21 %, margen 4 %, deuda/capital 77, F-Score 7/9, rentab. bruta 62 %"
+    },
+    "tendencia": {
+     "puntos": 10,
+     "motivo": "momentum 12-1 meses 16.17 %; 9.71 % sobre media 200"
+    },
+    "valoracion": {
+     "puntos": 6,
+     "motivo": "PER 38.0; EBIT/valor empresa 3.1 %; potencial al objetivo medio 11.6 %"
+    },
+    "revisiones": {
+     "puntos": 9,
+     "motivo": "estimaciones 30 días: 8.0 suben / 16.0 bajan; última sorpresa 2.2 %"
+    },
+    "dinero_inteligente": {
+     "puntos": 7,
+     "motivo": "compras de directivos 6 meses: 10.0; neto -4741932.0 (13F: lo añade el informe)"
+    },
+    "riesgo": {
+     "puntos": 10,
+     "motivo": "sin alertas"
+    }
+   },
+   "var_12m": 16.35,
+   "sobre_media200_pct": 9.71,
+   "media50_eur": 110.63,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 37.976643,
+   "potencial_analistas_pct": 11.6,
+   "objetivo_eur": 126.85,
+   "proximos_resultados": "2027-02-18",
+   "fscore": 7,
+   "altman_z": 6.56,
+   "sector": "Consumer Defensive",
+   "ya_seguida": false,
+   "puesto": 42
   },
   {
    "yahoo": "NKE",
    "ticker": "NKE",
    "nombre": "Nike",
    "moneda_original": "USD",
-   "precio_eur": 31.74,
-   "fecha": "2026-12-11",
+   "precio_eur": 32.01,
+   "fecha": "2026-12-14",
    "puntuacion": 62,
    "bloques": {
     "calidad": 19,
@@ -4153,11 +4254,11 @@
     },
     "tendencia": {
      "puntos": 0,
-     "motivo": "momentum 12-1 meses -37.76 %; -11.76 % sobre media 200"
+     "motivo": "momentum 12-1 meses -39.66 %; -10.79 % sobre media 200"
     },
     "valoracion": {
      "puntos": 8.5,
-     "motivo": "PER 24.9; EBIT/valor empresa 7.1 %; potencial al objetivo medio 6.6 %"
+     "motivo": "PER 25.2; EBIT/valor empresa 7.0 %; potencial al objetivo medio 5.3 %"
     },
     "revisiones": {
      "puntos": 20,
@@ -4169,22 +4270,22 @@
     },
     "riesgo": {
      "puntos": 4,
-     "motivo": "caída >30 % en el año, resultados en 3 días"
+     "motivo": "caída >30 % en el año, resultados en 2 días"
     }
    },
-   "var_12m": -41.76,
-   "sobre_media200_pct": -11.76,
-   "media50_eur": 32.6,
-   "fuerza_vs_allworld_12m": -48.92,
-   "per_futuro": 24.932304,
-   "potencial_analistas_pct": 6.6,
-   "objetivo_eur": 33.84,
+   "var_12m": -42.6,
+   "sobre_media200_pct": -10.79,
+   "media50_eur": 32.64,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 25.195057,
+   "potencial_analistas_pct": 5.3,
+   "objetivo_eur": 33.7,
    "proximos_resultados": "2026-12-17",
    "fscore": 4,
-   "altman_z": 3.2,
+   "altman_z": 3.21,
    "sector": "Consumer Cyclical",
    "ya_seguida": false,
-   "puesto": 40
+   "puesto": 43
   },
   {
    "yahoo": "RMS.PA",
@@ -4213,7 +4314,7 @@
     },
     "valoracion": {
      "puntos": 10,
-     "motivo": "PER 25.7; EBIT/valor empresa 5.7 %; potencial al objetivo medio 19.8 %"
+     "motivo": "PER 25.5; EBIT/valor empresa 5.8 %; potencial al objetivo medio 18.5 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -4232,15 +4333,15 @@
    "sobre_media200_pct": -19.75,
    "media50_eur": 1295.52,
    "fuerza_vs_allworld_12m": -50.32,
-   "per_futuro": 25.665964,
-   "potencial_analistas_pct": 19.8,
-   "objetivo_eur": 1473.8,
+   "per_futuro": 25.540764,
+   "potencial_analistas_pct": 18.5,
+   "objetivo_eur": 1450.97,
    "proximos_resultados": "2027-02-12",
    "fscore": 8,
-   "altman_z": 16.58,
+   "altman_z": 16.51,
    "sector": "Consumer Cyclical",
    "ya_seguida": false,
-   "puesto": 41
+   "puesto": 44
   },
   {
    "yahoo": "MUV2.DE",
@@ -4269,7 +4370,7 @@
     },
     "valoracion": {
      "puntos": 12,
-     "motivo": "PER 11.1; EBIT/valor empresa s/d %; potencial al objetivo medio -2.3 %"
+     "motivo": "PER 11.0; EBIT/valor empresa s/d %; potencial al objetivo medio -1.4 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -4288,71 +4389,15 @@
    "sobre_media200_pct": 11.61,
    "media50_eur": 564.77,
    "fuerza_vs_allworld_12m": -5.85,
-   "per_futuro": 11.14349,
-   "potencial_analistas_pct": -2.3,
+   "per_futuro": 11.04706,
+   "potencial_analistas_pct": -1.4,
    "objetivo_eur": 564.56,
    "proximos_resultados": "2027-02-25",
    "fscore": 5,
    "altman_z": null,
    "sector": "Financial Services",
    "ya_seguida": false,
-   "puesto": 42
-  },
-  {
-   "yahoo": "WMT",
-   "ticker": "WMT",
-   "nombre": "Walmart",
-   "moneda_original": "USD",
-   "precio_eur": 115.38,
-   "fecha": "2026-12-11",
-   "puntuacion": 61,
-   "bloques": {
-    "calidad": 21,
-    "tendencia": 10,
-    "valoracion": 4,
-    "revisiones": 9,
-    "dinero_inteligente": 7,
-    "riesgo": 10
-   },
-   "puntuacion_bloques": {
-    "calidad": {
-     "puntos": 21,
-     "motivo": "ROE 21 %, margen 4 %, deuda/capital 77, F-Score 7/9, rentab. bruta 62 %"
-    },
-    "tendencia": {
-     "puntos": 10,
-     "motivo": "momentum 12-1 meses 16.58 %; 11.38 % sobre media 200"
-    },
-    "valoracion": {
-     "puntos": 4,
-     "motivo": "PER 38.5; EBIT/valor empresa 3.0 %; potencial al objetivo medio 10.2 %"
-    },
-    "revisiones": {
-     "puntos": 9,
-     "motivo": "estimaciones 30 días: 8.0 suben / 16.0 bajan; última sorpresa 2.2 %"
-    },
-    "dinero_inteligente": {
-     "puntos": 7,
-     "motivo": "compras de directivos 6 meses: 10.0; neto -4741932.0 (13F: lo añade el informe)"
-    },
-    "riesgo": {
-     "puntos": 10,
-     "motivo": "sin alertas"
-    }
-   },
-   "var_12m": 19.78,
-   "sobre_media200_pct": 11.38,
-   "media50_eur": 110.21,
-   "fuerza_vs_allworld_12m": 5.06,
-   "per_futuro": 38.462967,
-   "potencial_analistas_pct": 10.2,
-   "objetivo_eur": 127.12,
-   "proximos_resultados": "2027-02-18",
-   "fscore": 7,
-   "altman_z": 6.6,
-   "sector": "Consumer Defensive",
-   "ya_seguida": false,
-   "puesto": 43
+   "puesto": 45
   },
   {
    "yahoo": "DG.PA",
@@ -4381,7 +4426,7 @@
     },
     "valoracion": {
      "puntos": 18,
-     "motivo": "PER 12.3; EBIT/valor empresa 9.9 %; potencial al objetivo medio 16.6 %"
+     "motivo": "PER 12.4; EBIT/valor empresa 9.9 %; potencial al objetivo medio 15.9 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -4400,23 +4445,23 @@
    "sobre_media200_pct": -0.23,
    "media50_eur": 111.69,
    "fuerza_vs_allworld_12m": -11.49,
-   "per_futuro": 12.286436,
-   "potencial_analistas_pct": 16.6,
+   "per_futuro": 12.358892,
+   "potencial_analistas_pct": 15.9,
    "objetivo_eur": 138.43,
    "proximos_resultados": "2027-02-05",
    "fscore": 7,
-   "altman_z": 1.17,
+   "altman_z": 1.18,
    "sector": "Industrials",
    "ya_seguida": false,
-   "puesto": 44
+   "puesto": 46
   },
   {
    "yahoo": "ZURN.SW",
    "ticker": "ZURN.SW",
    "nombre": "Zurich Insurance",
    "moneda_original": "CHF",
-   "precio_eur": 700.79,
-   "fecha": "2026-12-11",
+   "precio_eur": 708.17,
+   "fecha": "2026-12-14",
    "puntuacion": 60,
    "bloques": {
     "calidad": 20,
@@ -4433,11 +4478,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 19.53 %; 10.68 % sobre media 200"
+     "motivo": "momentum 12-1 meses 21.06 %; 11.75 % sobre media 200"
     },
     "valoracion": {
      "puntos": 12,
-     "motivo": "PER 14.8; EBIT/valor empresa s/d %; potencial al objetivo medio -1.1 %"
+     "motivo": "PER 14.9; EBIT/valor empresa s/d %; potencial al objetivo medio -0.8 %"
     },
     "revisiones": {
      "puntos": 4.5,
@@ -4452,19 +4497,19 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 18.85,
-   "sobre_media200_pct": 10.68,
-   "media50_eur": 681.27,
-   "fuerza_vs_allworld_12m": 4.43,
-   "per_futuro": 14.761851,
-   "potencial_analistas_pct": -1.1,
-   "objetivo_eur": 692.99,
+   "var_12m": 20.83,
+   "sobre_media200_pct": 11.75,
+   "media50_eur": 683.11,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 14.906664,
+   "potencial_analistas_pct": -0.8,
+   "objetivo_eur": 702.21,
    "proximos_resultados": "2027-02-17",
    "fscore": 6,
    "altman_z": null,
    "sector": "Financial Services",
    "ya_seguida": false,
-   "puesto": 45
+   "puesto": 47
   },
   {
    "yahoo": "MC.PA",
@@ -4493,7 +4538,7 @@
     },
     "valoracion": {
      "puntos": 18,
-     "motivo": "PER 16.6; EBIT/valor empresa 8.2 %; potencial al objetivo medio 23.1 %"
+     "motivo": "PER 16.3; EBIT/valor empresa 8.3 %; potencial al objetivo medio 24.9 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -4512,23 +4557,23 @@
    "sobre_media200_pct": -11.87,
    "media50_eur": 388.98,
    "fuerza_vs_allworld_12m": -45.76,
-   "per_futuro": 16.641418,
-   "potencial_analistas_pct": 23.1,
-   "objetivo_eur": 477.54,
+   "per_futuro": 16.321886,
+   "potencial_analistas_pct": 24.9,
+   "objetivo_eur": 475.32,
    "proximos_resultados": "2027-01-26",
    "fscore": 6,
-   "altman_z": 2.8,
+   "altman_z": 2.77,
    "sector": "Consumer Cyclical",
    "ya_seguida": false,
-   "puesto": 46
+   "puesto": 48
   },
   {
    "yahoo": "SPGI",
    "ticker": "SPGI",
    "nombre": "S&P Global",
    "moneda_original": "USD",
-   "precio_eur": 427.33,
-   "fecha": "2026-12-11",
+   "precio_eur": 414.15,
+   "fecha": "2026-12-14",
    "puntuacion": 59,
    "bloques": {
     "calidad": 22,
@@ -4545,11 +4590,11 @@
     },
     "tendencia": {
      "puntos": 8,
-     "motivo": "momentum 12-1 meses 7.15 %; 16.77 % sobre media 200"
+     "motivo": "momentum 12-1 meses 5.69 %; 13.08 % sobre media 200"
     },
     "valoracion": {
      "puntos": 9,
-     "motivo": "PER 22.8; EBIT/valor empresa s/d %; potencial al objetivo medio 15.9 %"
+     "motivo": "PER 22.1; EBIT/valor empresa s/d %; potencial al objetivo medio 19.4 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -4564,19 +4609,19 @@
      "motivo": "caída >30 % en el año"
     }
    },
-   "var_12m": 7.87,
-   "sobre_media200_pct": 16.77,
-   "media50_eur": 404.17,
-   "fuerza_vs_allworld_12m": -5.39,
-   "per_futuro": 22.795248,
-   "potencial_analistas_pct": 15.9,
-   "objetivo_eur": 495.4,
+   "var_12m": 3.88,
+   "sobre_media200_pct": 13.08,
+   "media50_eur": 405.6,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 22.139479,
+   "potencial_analistas_pct": 19.4,
+   "objetivo_eur": 494.34,
    "proximos_resultados": "2027-02-09",
    "fscore": 7,
    "altman_z": null,
    "sector": "Financial Services",
    "ya_seguida": false,
-   "puesto": 47
+   "puesto": 49
   },
   {
    "yahoo": "OR.PA",
@@ -4605,7 +4650,7 @@
     },
     "valoracion": {
      "puntos": 3,
-     "motivo": "PER 30.1; EBIT/valor empresa 3.4 %; potencial al objetivo medio -1.0 %"
+     "motivo": "PER 30.2; EBIT/valor empresa 3.4 %; potencial al objetivo medio -0.9 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -4624,23 +4669,23 @@
    "sobre_media200_pct": 19.35,
    "media50_eur": 430.63,
    "fuerza_vs_allworld_12m": 8.65,
-   "per_futuro": 30.084118,
-   "potencial_analistas_pct": -1.0,
-   "objetivo_eur": 456.58,
+   "per_futuro": 30.243916,
+   "potencial_analistas_pct": -0.9,
+   "objetivo_eur": 459.42,
    "proximos_resultados": "2027-02-11",
    "fscore": 6,
-   "altman_z": 6.96,
+   "altman_z": 6.99,
    "sector": "Consumer Defensive",
    "ya_seguida": false,
-   "puesto": 48
+   "puesto": 50
   },
   {
    "yahoo": "BRK-B",
    "ticker": "BRK-B",
    "nombre": "Berkshire Hathaway",
    "moneda_original": "USD",
-   "precio_eur": 521.02,
-   "fecha": "2026-12-11",
+   "precio_eur": 520.52,
+   "fecha": "2026-12-14",
    "puntuacion": 58,
    "bloques": {
     "calidad": 16,
@@ -4657,11 +4702,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 24.88 %; 17.26 % sobre media 200"
+     "motivo": "momentum 12-1 meses 25.45 %; 17.02 % sobre media 200"
     },
     "valoracion": {
      "puntos": 7.5,
-     "motivo": "PER 24.6; EBIT/valor empresa s/d %; potencial al objetivo medio 0.7 %"
+     "motivo": "PER 24.6; EBIT/valor empresa s/d %; potencial al objetivo medio 0.6 %"
     },
     "revisiones": {
      "puntos": 11,
@@ -4676,83 +4721,27 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 23.54,
-   "sobre_media200_pct": 17.26,
-   "media50_eur": 501.49,
-   "fuerza_vs_allworld_12m": 8.35,
-   "per_futuro": 24.575068,
-   "potencial_analistas_pct": 0.7,
-   "objetivo_eur": 524.69,
+   "var_12m": 22.83,
+   "sobre_media200_pct": 17.02,
+   "media50_eur": 502.96,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 24.603994,
+   "potencial_analistas_pct": 0.6,
+   "objetivo_eur": 523.57,
    "proximos_resultados": "2027-03-01",
    "fscore": 5,
    "altman_z": null,
    "sector": "Financial Services",
    "ya_seguida": false,
-   "puesto": 49
-  },
-  {
-   "yahoo": "HD",
-   "ticker": "HD",
-   "nombre": "Home Depot",
-   "moneda_original": "USD",
-   "precio_eur": 321.52,
-   "fecha": "2026-12-11",
-   "puntuacion": 58,
-   "bloques": {
-    "calidad": 16,
-    "tendencia": 8,
-    "valoracion": 8.5,
-    "revisiones": 9,
-    "dinero_inteligente": 7,
-    "riesgo": 10
-   },
-   "puntuacion_bloques": {
-    "calidad": {
-     "puntos": 16,
-     "motivo": "ROE 95 %, margen 12 %, deuda/capital 342, F-Score 5/9, rentab. bruta 52 %"
-    },
-    "tendencia": {
-     "puntos": 8,
-     "motivo": "momentum 12-1 meses 6.43 %; 13.17 % sobre media 200"
-    },
-    "valoracion": {
-     "puntos": 8.5,
-     "motivo": "PER 22.1; EBIT/valor empresa 5.2 %; potencial al objetivo medio 8.4 %"
-    },
-    "revisiones": {
-     "puntos": 9,
-     "motivo": "estimaciones 30 días: 2.0 suben / 22.0 bajan; última sorpresa 0.6 %"
-    },
-    "dinero_inteligente": {
-     "puntos": 7,
-     "motivo": "compras de directivos 6 meses: 6.0; neto -2456.0 (13F: lo añade el informe)"
-    },
-    "riesgo": {
-     "puntos": 10,
-     "motivo": "sin alertas"
-    }
-   },
-   "var_12m": 9.51,
-   "sobre_media200_pct": 13.17,
-   "media50_eur": 296.97,
-   "fuerza_vs_allworld_12m": -3.95,
-   "per_futuro": 22.061424,
-   "potencial_analistas_pct": 8.4,
-   "objetivo_eur": 348.62,
-   "proximos_resultados": "2027-02-23",
-   "fscore": 5,
-   "altman_z": 5.75,
-   "sector": "Consumer Cyclical",
-   "ya_seguida": false,
-   "puesto": 50
+   "puesto": 51
   },
   {
    "yahoo": "CAT",
    "ticker": "CAT",
    "nombre": "Caterpillar",
    "moneda_original": "USD",
-   "precio_eur": 492.48,
-   "fecha": "2026-12-11",
+   "precio_eur": 493.47,
+   "fecha": "2026-12-14",
    "puntuacion": 58,
    "bloques": {
     "calidad": 18,
@@ -4769,11 +4758,11 @@
     },
     "tendencia": {
      "puntos": 4,
-     "motivo": "momentum 12-1 meses 2.65 %; -28.33 % sobre media 200"
+     "motivo": "momentum 12-1 meses 2.9 %; -28.11 % sobre media 200"
     },
     "valoracion": {
      "puntos": 14,
-     "motivo": "PER 16.5; EBIT/valor empresa 4.3 %; potencial al objetivo medio 50.6 %"
+     "motivo": "PER 16.6; EBIT/valor empresa 4.3 %; potencial al objetivo medio 48.2 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -4788,19 +4777,19 @@
      "motivo": "muy volátil, caída >30 % en el año"
     }
    },
-   "var_12m": -6.15,
-   "sobre_media200_pct": -28.33,
-   "media50_eur": 581.25,
-   "fuerza_vs_allworld_12m": -17.68,
-   "per_futuro": 16.487349,
-   "potencial_analistas_pct": 50.6,
-   "objetivo_eur": 741.71,
+   "var_12m": -6.92,
+   "sobre_media200_pct": -28.11,
+   "media50_eur": 576.12,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 16.576801,
+   "potencial_analistas_pct": 48.2,
+   "objetivo_eur": 731.36,
    "proximos_resultados": "2027-02-02",
    "fscore": 6,
    "altman_z": 4.1,
    "sector": "Industrials",
    "ya_seguida": false,
-   "puesto": 51
+   "puesto": 52
   },
   {
    "yahoo": "SU.PA",
@@ -4829,7 +4818,7 @@
     },
     "valoracion": {
      "puntos": 14,
-     "motivo": "PER 18.0; EBIT/valor empresa 4.7 %; potencial al objetivo medio 40.8 %"
+     "motivo": "PER 18.0; EBIT/valor empresa 4.7 %; potencial al objetivo medio 38.7 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -4848,23 +4837,23 @@
    "sobre_media200_pct": -14.66,
    "media50_eur": 240.11,
    "fuerza_vs_allworld_12m": -17.18,
-   "per_futuro": 17.99224,
-   "potencial_analistas_pct": 40.8,
-   "objetivo_eur": 318.22,
+   "per_futuro": 18.030907,
+   "potencial_analistas_pct": 38.7,
+   "objetivo_eur": 315.18,
    "proximos_resultados": "2027-02-18",
    "fscore": 6,
-   "altman_z": 3.64,
+   "altman_z": 3.65,
    "sector": "Industrials",
    "ya_seguida": false,
-   "puesto": 52
+   "puesto": 53
   },
   {
    "yahoo": "JPM",
    "ticker": "JPM",
    "nombre": "JPMorgan",
    "moneda_original": "USD",
-   "precio_eur": 281.45,
-   "fecha": "2026-12-11",
+   "precio_eur": 272.69,
+   "fecha": "2026-12-14",
    "puntuacion": 57,
    "bloques": {
     "calidad": 17,
@@ -4881,11 +4870,11 @@
     },
     "tendencia": {
      "puntos": 6,
-     "motivo": "momentum 12-1 meses 17.51 %; -0.55 % sobre media 200"
+     "motivo": "momentum 12-1 meses 16.11 %; -3.69 % sobre media 200"
     },
     "valoracion": {
      "puntos": 17,
-     "motivo": "PER 11.8; EBIT/valor empresa s/d %; potencial al objetivo medio 23.1 %"
+     "motivo": "PER 11.5; EBIT/valor empresa s/d %; potencial al objetivo medio 26.8 %"
     },
     "revisiones": {
      "puntos": 0,
@@ -4900,73 +4889,17 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 7.57,
-   "sobre_media200_pct": -0.55,
-   "media50_eur": 297.51,
-   "fuerza_vs_allworld_12m": -5.65,
-   "per_futuro": 11.7985115,
-   "potencial_analistas_pct": 23.1,
-   "objetivo_eur": 346.51,
+   "var_12m": 2.47,
+   "sobre_media200_pct": -3.69,
+   "media50_eur": 297.08,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 11.455346,
+   "potencial_analistas_pct": 26.8,
+   "objetivo_eur": 345.78,
    "proximos_resultados": "2027-01-14",
    "fscore": 4,
    "altman_z": null,
    "sector": "Financial Services",
-   "ya_seguida": false,
-   "puesto": 53
-  },
-  {
-   "yahoo": "TMO",
-   "ticker": "TMO",
-   "nombre": "Thermo Fisher",
-   "moneda_original": "USD",
-   "precio_eur": 623.81,
-   "fecha": "2026-12-11",
-   "puntuacion": 57,
-   "bloques": {
-    "calidad": 16,
-    "tendencia": 10,
-    "valoracion": 8,
-    "revisiones": 9,
-    "dinero_inteligente": 7,
-    "riesgo": 7
-   },
-   "puntuacion_bloques": {
-    "calidad": {
-     "puntos": 16,
-     "motivo": "ROE 13 %, margen 19 %, deuda/capital 75, F-Score 5/9, rentab. bruta 16 %"
-    },
-    "tendencia": {
-     "puntos": 10,
-     "motivo": "momentum 12-1 meses 30.68 %; 24.94 % sobre media 200"
-    },
-    "valoracion": {
-     "puntos": 8,
-     "motivo": "PER 24.2; EBIT/valor empresa 3.1 %; potencial al objetivo medio 13.5 %"
-    },
-    "revisiones": {
-     "puntos": 9,
-     "motivo": "estimaciones 30 días: 2.0 suben / 16.0 bajan; última sorpresa 4.3 %"
-    },
-    "dinero_inteligente": {
-     "puntos": 7,
-     "motivo": "compras de directivos 6 meses: 14.0; neto -15808.0 (13F: lo añade el informe)"
-    },
-    "riesgo": {
-     "puntos": 7,
-     "motivo": "caída >30 % en el año"
-    }
-   },
-   "var_12m": 26.86,
-   "sobre_media200_pct": 24.94,
-   "media50_eur": 620.23,
-   "fuerza_vs_allworld_12m": 11.27,
-   "per_futuro": 24.160671,
-   "potencial_analistas_pct": 13.5,
-   "objetivo_eur": 708.02,
-   "proximos_resultados": "2027-01-28",
-   "fscore": 5,
-   "altman_z": 4.19,
-   "sector": "Healthcare",
    "ya_seguida": false,
    "puesto": 54
   },
@@ -4975,8 +4908,8 @@
    "ticker": "SIKA.SW",
    "nombre": "Sika",
    "moneda_original": "CHF",
-   "precio_eur": 206.19,
-   "fecha": "2026-12-11",
+   "precio_eur": 212.73,
+   "fecha": "2026-12-14",
    "puntuacion": 56,
    "bloques": {
     "calidad": 15,
@@ -4993,11 +4926,11 @@
     },
     "tendencia": {
      "puntos": 10,
-     "motivo": "momentum 12-1 meses 28.97 %; 14.24 % sobre media 200"
+     "motivo": "momentum 12-1 meses 27.02 %; 17.73 % sobre media 200"
     },
     "valoracion": {
      "puntos": 6.5,
-     "motivo": "PER 23.2; EBIT/valor empresa 4.2 %; potencial al objetivo medio 9.3 %"
+     "motivo": "PER 23.9; EBIT/valor empresa 4.1 %; potencial al objetivo medio 7.4 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -5012,16 +4945,16 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 26.63,
-   "sobre_media200_pct": 14.24,
-   "media50_eur": 200.72,
-   "fuerza_vs_allworld_12m": 11.27,
-   "per_futuro": 23.170977,
-   "potencial_analistas_pct": 9.3,
-   "objetivo_eur": 225.47,
+   "var_12m": 30.03,
+   "sobre_media200_pct": 17.73,
+   "media50_eur": 201.22,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 23.889223,
+   "potencial_analistas_pct": 7.4,
+   "objetivo_eur": 228.57,
    "proximos_resultados": "2027-02-18",
    "fscore": 7,
-   "altman_z": 3.94,
+   "altman_z": 4.01,
    "sector": "Basic Materials",
    "ya_seguida": false,
    "puesto": 55
@@ -5053,7 +4986,7 @@
     },
     "valoracion": {
      "puntos": 16,
-     "motivo": "PER 12.1; EBIT/valor empresa 7.5 %; potencial al objetivo medio 12.6 %"
+     "motivo": "PER 12.1; EBIT/valor empresa 7.5 %; potencial al objetivo medio 12.4 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -5072,8 +5005,8 @@
    "sobre_media200_pct": 13.85,
    "media50_eur": 66.96,
    "fuerza_vs_allworld_12m": -14.37,
-   "per_futuro": 12.05626,
-   "potencial_analistas_pct": 12.6,
+   "per_futuro": 12.076602,
+   "potencial_analistas_pct": 12.4,
    "objetivo_eur": 80.08,
    "proximos_resultados": "2027-02-18",
    "fscore": 5,
@@ -5087,8 +5020,8 @@
    "ticker": "MCD",
    "nombre": "McDonald's",
    "moneda_original": "USD",
-   "precio_eur": 263.69,
-   "fecha": "2026-12-11",
+   "precio_eur": 266.59,
+   "fecha": "2026-12-14",
    "puntuacion": 54,
    "bloques": {
     "calidad": 14,
@@ -5105,11 +5038,11 @@
     },
     "tendencia": {
      "puntos": 4,
-     "motivo": "momentum 12-1 meses -6.06 %; 10.53 % sobre media 200"
+     "motivo": "momentum 12-1 meses -5.0 %; 11.78 % sobre media 200"
     },
     "valoracion": {
      "puntos": 10.5,
-     "motivo": "PER 20.8; EBIT/valor empresa 4.9 %; potencial al objetivo medio 5.0 %"
+     "motivo": "PER 21.1; EBIT/valor empresa 4.9 %; potencial al objetivo medio 3.6 %"
     },
     "revisiones": {
      "puntos": 9,
@@ -5124,16 +5057,16 @@
      "motivo": "sin alertas"
     }
    },
-   "var_12m": 1.38,
-   "sobre_media200_pct": 10.53,
-   "media50_eur": 236.1,
-   "fuerza_vs_allworld_12m": -11.08,
-   "per_futuro": 20.798489,
-   "potencial_analistas_pct": 5.0,
-   "objetivo_eur": 276.87,
+   "var_12m": 3.41,
+   "sobre_media200_pct": 11.78,
+   "media50_eur": 237.34,
+   "fuerza_vs_allworld_12m": null,
+   "per_futuro": 21.068459,
+   "potencial_analistas_pct": 3.6,
+   "objetivo_eur": 276.28,
    "proximos_resultados": "2027-02-11",
    "fscore": 6,
-   "altman_z": 4.74,
+   "altman_z": 4.77,
    "sector": "Consumer Cyclical",
    "ya_seguida": false,
    "puesto": 57
@@ -5165,7 +5098,7 @@
     },
     "valoracion": {
      "puntos": 15,
-     "motivo": "PER 9.0; EBIT/valor empresa s/d %; potencial al objetivo medio 16.5 %"
+     "motivo": "PER 9.0; EBIT/valor empresa s/d %; potencial al objetivo medio 17.3 %"
     },
     "revisiones": {
      "puntos": 0,
@@ -5184,8 +5117,8 @@
    "sobre_media200_pct": -0.95,
    "media50_eur": 22.55,
    "fuerza_vs_allworld_12m": -0.29,
-   "per_futuro": 9.023125,
-   "potencial_analistas_pct": 16.5,
+   "per_futuro": 8.963678,
+   "potencial_analistas_pct": 17.3,
    "objetivo_eur": 24.76,
    "proximos_resultados": "2027-02-04",
    "fscore": 5,
@@ -5193,62 +5126,6 @@
    "sector": "Financial Services",
    "ya_seguida": false,
    "puesto": 58
-  },
-  {
-   "yahoo": "BEI.DE",
-   "ticker": "BEI.DE",
-   "nombre": "Beiersdorf",
-   "moneda_original": "EUR",
-   "precio_eur": 79.92,
-   "fecha": "2026-12-11",
-   "puntuacion": 52,
-   "bloques": {
-    "calidad": 18,
-    "tendencia": 4,
-    "valoracion": 14.5,
-    "revisiones": 4.5,
-    "dinero_inteligente": 4,
-    "riesgo": 7
-   },
-   "puntuacion_bloques": {
-    "calidad": {
-     "puntos": 18,
-     "motivo": "ROE 11 %, margen 14 %, deuda/capital 1, F-Score 7/9, rentab. bruta 45 %"
-    },
-    "tendencia": {
-     "puntos": 4,
-     "motivo": "momentum 12-1 meses -8.79 %; 4.03 % sobre media 200"
-    },
-    "valoracion": {
-     "puntos": 14.5,
-     "motivo": "PER 20.1; EBIT/valor empresa 9.4 %; potencial al objetivo medio 1.2 %"
-    },
-    "revisiones": {
-     "puntos": 4.5,
-     "motivo": "estimaciones 30 días: 0.0 suben / 1.0 bajan; última sorpresa None %"
-    },
-    "dinero_inteligente": {
-     "puntos": 4,
-     "motivo": "compras de directivos 6 meses: 0.0; neto 0.0 (13F: lo añade el informe)"
-    },
-    "riesgo": {
-     "puntos": 7,
-     "motivo": "caída >30 % en el año"
-    }
-   },
-   "var_12m": -13.3,
-   "sobre_media200_pct": 4.03,
-   "media50_eur": 81.54,
-   "fuerza_vs_allworld_12m": -24.76,
-   "per_futuro": 20.11882,
-   "potencial_analistas_pct": 1.2,
-   "objetivo_eur": 80.86,
-   "proximos_resultados": "2027-03-01",
-   "fscore": 7,
-   "altman_z": 4.92,
-   "sector": "Consumer Defensive",
-   "ya_seguida": false,
-   "puesto": 59
   },
   {
    "yahoo": "LONN.SW",
@@ -5277,7 +5154,7 @@
     },
     "valoracion": {
      "puntos": 2.5,
-     "motivo": "PER 30.4; EBIT/valor empresa 2.4 %; potencial al objetivo medio 7.0 %"
+     "motivo": "PER 30.7; EBIT/valor empresa 2.4 %; potencial al objetivo medio 6.2 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -5296,13 +5173,69 @@
    "sobre_media200_pct": 23.48,
    "media50_eur": 699.17,
    "fuerza_vs_allworld_12m": 14.59,
-   "per_futuro": 30.433365,
-   "potencial_analistas_pct": 7.0,
+   "per_futuro": 30.65294,
+   "potencial_analistas_pct": 6.2,
    "objetivo_eur": 796.57,
    "proximos_resultados": "2027-01-27",
    "fscore": 6,
-   "altman_z": 4.27,
+   "altman_z": 4.29,
    "sector": "Healthcare",
+   "ya_seguida": false,
+   "puesto": 59
+  },
+  {
+   "yahoo": "BEI.DE",
+   "ticker": "BEI.DE",
+   "nombre": "Beiersdorf",
+   "moneda_original": "EUR",
+   "precio_eur": 79.92,
+   "fecha": "2026-12-11",
+   "puntuacion": 50,
+   "bloques": {
+    "calidad": 18,
+    "tendencia": 4,
+    "valoracion": 13,
+    "revisiones": 4.5,
+    "dinero_inteligente": 4,
+    "riesgo": 7
+   },
+   "puntuacion_bloques": {
+    "calidad": {
+     "puntos": 18,
+     "motivo": "ROE 11 %, margen 14 %, deuda/capital 1, F-Score 7/9, rentab. bruta 45 %"
+    },
+    "tendencia": {
+     "puntos": 4,
+     "motivo": "momentum 12-1 meses -8.79 %; 4.03 % sobre media 200"
+    },
+    "valoracion": {
+     "puntos": 13,
+     "motivo": "PER 20.4; EBIT/valor empresa 9.3 %; potencial al objetivo medio -0.2 %"
+    },
+    "revisiones": {
+     "puntos": 4.5,
+     "motivo": "estimaciones 30 días: 0.0 suben / 1.0 bajan; última sorpresa None %"
+    },
+    "dinero_inteligente": {
+     "puntos": 4,
+     "motivo": "compras de directivos 6 meses: 0.0; neto 0.0 (13F: lo añade el informe)"
+    },
+    "riesgo": {
+     "puntos": 7,
+     "motivo": "caída >30 % en el año"
+    }
+   },
+   "var_12m": -13.3,
+   "sobre_media200_pct": 4.03,
+   "media50_eur": 81.54,
+   "fuerza_vs_allworld_12m": -24.76,
+   "per_futuro": 20.385662,
+   "potencial_analistas_pct": -0.2,
+   "objetivo_eur": 80.86,
+   "proximos_resultados": "2027-03-01",
+   "fscore": 7,
+   "altman_z": 4.96,
+   "sector": "Consumer Defensive",
    "ya_seguida": false,
    "puesto": 60
   },
@@ -5333,7 +5266,7 @@
     },
     "valoracion": {
      "puntos": 10,
-     "motivo": "PER 20.7; EBIT/valor empresa s/d %; potencial al objetivo medio -4.8 %"
+     "motivo": "PER 20.9; EBIT/valor empresa s/d %; potencial al objetivo medio -5.4 %"
     },
     "revisiones": {
      "puntos": 0,
@@ -5352,9 +5285,9 @@
    "sobre_media200_pct": 11.76,
    "media50_eur": 22.47,
    "fuerza_vs_allworld_12m": 14.33,
-   "per_futuro": 20.67021,
-   "potencial_analistas_pct": -4.8,
-   "objetivo_eur": 21.91,
+   "per_futuro": 20.912651,
+   "potencial_analistas_pct": -5.4,
+   "objetivo_eur": 22.03,
    "proximos_resultados": "2027-02-24",
    "fscore": 7,
    "altman_z": null,
@@ -5389,7 +5322,7 @@
     },
     "valoracion": {
      "puntos": 14,
-     "motivo": "PER 21.6; EBIT/valor empresa 3.8 %; potencial al objetivo medio 26.6 %"
+     "motivo": "PER 21.6; EBIT/valor empresa 3.8 %; potencial al objetivo medio 26.5 %"
     },
     "revisiones": {
      "puntos": 10.0,
@@ -5408,12 +5341,12 @@
    "sobre_media200_pct": -1.42,
    "media50_eur": 170.77,
    "fuerza_vs_allworld_12m": -46.02,
-   "per_futuro": 21.567066,
-   "potencial_analistas_pct": 26.6,
+   "per_futuro": 21.592447,
+   "potencial_analistas_pct": 26.5,
    "objetivo_eur": 215.22,
    "proximos_resultados": "2027-02-11",
    "fscore": 4,
-   "altman_z": 2.61,
+   "altman_z": 2.62,
    "sector": "Healthcare",
    "ya_seguida": false,
    "puesto": 62
@@ -5425,11 +5358,11 @@
    "moneda_original": "EUR",
    "precio_eur": 56.72,
    "fecha": "2026-12-11",
-   "puntuacion": 37,
+   "puntuacion": 35,
    "bloques": {
     "calidad": 13,
     "tendencia": 4,
-    "valoracion": 4.5,
+    "valoracion": 2.5,
     "revisiones": 4.5,
     "dinero_inteligente": 4,
     "riesgo": 7
@@ -5444,8 +5377,8 @@
      "motivo": "momentum 12-1 meses -0.42 %; 5.33 % sobre media 200"
     },
     "valoracion": {
-     "puntos": 4.5,
-     "motivo": "PER 48.5; EBIT/valor empresa 3.1 %; potencial al objetivo medio 7.2 %"
+     "puntos": 2.5,
+     "motivo": "PER 48.9; EBIT/valor empresa 3.0 %; potencial al objetivo medio 6.4 %"
     },
     "revisiones": {
      "puntos": 4.5,
@@ -5464,12 +5397,12 @@
    "sobre_media200_pct": 5.33,
    "media50_eur": 50.76,
    "fuerza_vs_allworld_12m": -11.99,
-   "per_futuro": 48.548347,
-   "potencial_analistas_pct": 7.2,
+   "per_futuro": 48.907837,
+   "potencial_analistas_pct": 6.4,
    "objetivo_eur": 60.79,
    "proximos_resultados": "2027-02-24",
    "fscore": 6,
-   "altman_z": 1.94,
+   "altman_z": 1.95,
    "sector": "Industrials",
    "ya_seguida": false,
    "puesto": 63
