@@ -54,7 +54,8 @@ def yahoo(tick):
 def main():
     cfg = json.load(open("config.json"))
     eurusd, _ = yahoo("EURUSD=X")
-    fx = {"EUR": 1.0, "USD": eurusd}
+    eurdkk, _ = yahoo("EURDKK=X")
+    fx = {"EUR": 1.0, "USD": eurusd, "DKK": eurdkk}
     out = {}
     for v in cfg["valores"]:
         r = tradegate(v["isin"]) if v.get("isin") else None
@@ -67,8 +68,8 @@ def main():
             # segunda fuente (12-dic): si Tradegate y Yahoo no cuadran, se avisa para comprobar (no se cambia el precio)
             p2, hora2 = yahoo(v["yahoo"])
             moneda = "EUR" if v["yahoo"].endswith((".DE", ".AS", ".PA", ".MC", ".MI", ".CO")) else ("USD" if "." not in v["yahoo"] else None)
-            if moneda == "EUR" and v["yahoo"].endswith(".CO"):
-                moneda = None  # coronas danesas: sin cambio fiable aquí
+            if v["yahoo"].endswith(".CO"):
+                moneda = "DKK"  # 15-dic: coronas danesas con el cambio EUR/DKK de Yahoo
             if p2 and moneda and fx.get(moneda):
                 p2 = p2 / fx[moneda]
                 dif = (r["precio_eur"] / p2 - 1) * 100

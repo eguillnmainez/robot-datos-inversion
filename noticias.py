@@ -58,7 +58,10 @@ SUFIJOS = ("", "s", "es", "ed", "ing", "n", "en", "ped", "ping", "ting", "ning",
 FRASES = {"weight loss": 0, "weight-loss": 0, "perdida de peso": 0, "rate hike": -1, "rate hikes": -1, "subida de tipos": -1,
           "subiendo tipos": -1, "sube los tipos": -1, "suben los tipos": -1, "higher interest rates": -1, "higher rates": -1,
           "dividend hike": 1, "sube su dividendo": 1, "eleva su dividendo": 1, "sube el dividendo": 1, "al alza": 1,
-          "a la baja": -1, "pone en alerta": -1, "en alerta": -1}
+          "a la baja": -1, "pone en alerta": -1, "en alerta": -1,
+          # 15-dic: "gestión de riesgos" es un producto, no un riesgo; las alianzas son buena noticia
+          "gestion de riesgos": 0, "gestion del riesgo": 0, "risk management": 0, "risk-management": 0,
+          "alianza con": 1, "se alia con": 1, "partnership with": 1, "partners with": 1}
 HISTORICO = "noticias_historico_v2.csv"
 NEGACION = {"no", "sin", "not", "no.", "never", "nunca"}
 
