@@ -118,6 +118,13 @@ def analizar(tk, nombre):
     fcf_base = sum(fcf[:3]) / len(fcf[:3]) if fcf else None   # media de 3 años para no fiarse de uno raro
     ebit, ventas = fila(inc, ["EBIT", "Operating Income"]), fila(inc, ["Total Revenue"])
     benef = fila(inc, ["Net Income"])
+    # 16-dic: si la empresa invierte mucho para crecer (flujo de caja muy por debajo del beneficio), los analistas
+    # "normalizan": flujo = 80 % del beneficio (como si la inversión extra fuera solo la de mantener el negocio)
+    normalizado = False
+    if fcf:
+        fcf_base = max(fcf_base, fcf[0])
+    if benef and benef[0] > 0 and (not fcf_base or fcf_base < 0.5 * benef[0]):
+        fcf_base, normalizado = 0.8 * benef[0], True
     eq, deuda, caja = fila(bs, ["Stockholders Equity", "Common Stock Equity"]), fila(bs, ["Total Debt"]), fila(bs, ["Cash And Cash Equivalents", "Cash Cash Equivalents And Short Term Investments"])
     deuda_neta = (deuda[0] if deuda else 0) - (caja[0] if caja else 0)
     impuesto = 0.22
@@ -152,19 +159,24 @@ def analizar(tk, nombre):
     pes = conv(dcf(fcf_base, g - 0.04, wacc + 0.01, max(1, ANOS_FOSO[fos] // 2), acciones, deuda_neta))
     opt = conv(dcf(fcf_base, g + 0.03, max(0.06, wacc - 0.005), ANOS_FOSO[fos] + 3, acciones, deuda_neta))
     precio_eur = precio * fx_px if precio and fx_px else None
-    est = estrellas(precio_eur, base, inc_)
+    fiable = bool(base and precio_eur and 0.33 < precio_eur / base < 3)
+    est = estrellas(precio_eur, base, inc_) if fiable else None
     # consenso de analistas (en la moneda de cotización)
     cons = {k: (round(_f(info.get(c)) * fx_px, 2) if _f(info.get(c)) and fx_px else None)
             for k, c in [("objetivo_medio_eur", "targetMeanPrice"), ("objetivo_alto_eur", "targetHighPrice"), ("objetivo_bajo_eur", "targetLowPrice")]}
     cons["analistas"] = info.get("numberOfAnalystOpinions")
     cons["recomendacion"] = {"strong_buy": "compra fuerte", "buy": "comprar", "hold": "mantener", "underperform": "peor que el mercado", "sell": "vender"}.get(info.get("recommendationKey"), info.get("recommendationKey"))
     cons["potencial_pct"] = round((cons["objetivo_medio_eur"] / precio_eur - 1) * 100, 1) if cons["objetivo_medio_eur"] and precio_eur else None
+    if cons["potencial_pct"] is not None and abs(cons["potencial_pct"]) > 60:   # suele ser un objetivo en otra moneda (p. ej. el ADR en dólares)
+        cons = {"analistas": cons["analistas"], "recomendacion": cons["recomendacion"], "aviso": "precio objetivo descartado: no cuadra con el precio (probablemente en otra moneda)"}
     mult = {"per_futuro": _f(info.get("forwardPE")), "ve_ebitda": _f(info.get("enterpriseToEbitda")), "sector": info.get("sector")}
     return {"nombre": nombre, "ticker": tk, "precio_eur": round(precio_eur, 2) if precio_eur else None,
             "valor_razonable_eur": round(base, 2) if base else None,
             "escenarios_eur": {"pesimista": round(pes, 2) if pes else None, "base": round(base, 2) if base else None, "optimista": round(opt, 2) if opt else None},
             "precio_entre_valor": round(precio_eur / base, 2) if precio_eur and base else None,
-            "estrellas": est, "foso": fos, "foso_por_que": fos_txt, "incertidumbre": inc_,
+            "estrellas": est, "fiable": fiable, "flujo_normalizado": normalizado,
+            "aviso": None if fiable else "el valor razonable sale muy lejos del precio: el modelo sencillo no sirve para esta empresa, no se puntúa",
+            "foso": fos, "foso_por_que": fos_txt, "incertidumbre": inc_,
             "margen_pedido_pct": int(MARGEN[inc_] * 100),
             "comprar_por_debajo_de_eur": round(base * (1 - MARGEN[inc_]), 2) if base else None,
             "supuestos": {"crecimiento_5a_pct": round(g * 100, 1), "coste_capital_pct": round(wacc * 100, 2), "beta": beta,
@@ -200,6 +212,8 @@ def main():
         if not m:
             continue
         mismos = [p for p in pares if p["sector"] == m.get("sector") and p["tk"] != f["ticker"]]
+        if m.get("sector") == "Financial Services" and f["ticker"] in ("V", "MA"):
+            mismos = [p for p in pares if p["tk"] in ("MA", "V", "AXP", "PYPL", "ADYEN.AS", "FI", "FIS") and p["tk"] != f["ticker"]]  # pagos, no bancos
         m["empresas_parecidas"] = len(mismos)
         m["per_sector"] = med([p["per"] for p in mismos if p["per"] and 0 < p["per"] < 80])
         m["ve_ebitda_sector"] = med([p["ev"] for p in mismos if p["ev"] and 0 < p["ev"] < 60])
