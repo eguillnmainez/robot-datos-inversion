@@ -32,10 +32,17 @@ def _f(x):
 def fila(df, nombres):
     if df is None or getattr(df, "empty", True):
         return []
+    # 16-dic noche: Yahoo a veces da los nombres sin espacios ("TotalRevenue"); se comparan sin espacios ni mayúsculas.
+    # Se elige la fila con más años de datos.
+    clave = lambda x: str(x).replace(" ", "").lower()
+    idx = {clave(i): i for i in df.index}
+    mejor = []
     for n in nombres:
-        if n in df.index:
-            return [_f(v) for v in df.loc[n].values if _f(v) is not None]
-    return []
+        if clave(n) in idx:
+            vals = [_f(v) for v in df.loc[idx[clave(n)]].values if _f(v) is not None]
+            if len(vals) > len(mejor):
+                mejor = vals
+    return mejor
 
 
 _FX = {}
@@ -118,7 +125,7 @@ def analizar(tk, nombre):
         ocf, capex = fila(cf, ["Operating Cash Flow"]), fila(cf, ["Capital Expenditure"])
         fcf = [a + b for a, b in zip(ocf, capex)]
     fcf_base = sum(fcf[:3]) / len(fcf[:3]) if fcf else None   # media de 3 años para no fiarse de uno raro
-    ebit, ventas = fila(inc, ["EBIT", "Operating Income"]), fila(inc, ["Total Revenue"])
+    ebit, ventas = fila(inc, ["EBIT", "Operating Income"]), fila(inc, ["Total Revenue", "Operating Revenue", "Revenue"])
     benef = fila(inc, ["Net Income"])
     # 16-dic: si la empresa invierte mucho para crecer (flujo de caja muy por debajo del beneficio), los analistas
     # "normalizan": flujo = 80 % del beneficio (como si la inversión extra fuera solo la de mantener el negocio)
