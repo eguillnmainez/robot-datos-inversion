@@ -71,10 +71,12 @@ def dcf(fcf0, g1, wacc, anos_foso, acciones, deuda_neta):
 def foso(roic_anos, wacc, margenes):
     if not roic_anos:
         return "ninguno", "sin datos de rentabilidad sobre el capital"
-    sobre = [r for r in roic_anos if r > wacc + 0.03]
+    # 16-dic noche: como Morningstar, el foso es rentabilidad POR ENCIMA de su coste (antes se pedían 3 puntos de más y
+    # empresas como Air Liquide, con foso ancho según Morningstar, salían sin foso)
+    sobre = [r for r in roic_anos if r > wacc + 0.01]
     estable = len(margenes) >= 3 and (max(margenes) - min(margenes)) < 0.08
     media = sum(roic_anos) / len(roic_anos)
-    if len(sobre) == len(roic_anos) and media > wacc + 0.08 and estable:
+    if len(sobre) == len(roic_anos) and media > wacc + 0.05 and estable:
         return "ancho", f"rentabilidad sobre el capital del {media*100:.0f} % todos los años ({len(roic_anos)}), muy por encima de su coste ({str(round(wacc*100, 1)).replace(".", ",")} %), y márgenes estables"
     if len(sobre) >= max(1, len(roic_anos) - 1):
         return "estrecho", f"rentabilidad sobre el capital del {media*100:.0f} % frente a un coste del {str(round(wacc*100, 1)).replace(".", ",")} % en {len(sobre)} de {len(roic_anos)} años"
@@ -167,6 +169,7 @@ def analizar(tk, nombre):
     cons["analistas"] = info.get("numberOfAnalystOpinions")
     cons["recomendacion"] = {"strong_buy": "compra fuerte", "buy": "comprar", "hold": "mantener", "underperform": "peor que el mercado", "sell": "vender"}.get(info.get("recommendationKey"), info.get("recommendationKey"))
     cons["potencial_pct"] = round((cons["objetivo_medio_eur"] / precio_eur - 1) * 100, 1) if cons["objetivo_medio_eur"] and precio_eur else None
+    cons["valor_frente_a_objetivo_pct"] = round((base / cons["objetivo_medio_eur"] - 1) * 100) if base and cons["objetivo_medio_eur"] else None
     if cons["potencial_pct"] is not None and abs(cons["potencial_pct"]) > 60:   # suele ser un objetivo en otra moneda (p. ej. el ADR en dólares)
         cons = {"analistas": cons["analistas"], "recomendacion": cons["recomendacion"], "aviso": "precio objetivo descartado: no cuadra con el precio (probablemente en otra moneda)"}
     mult = {"per_futuro": _f(info.get("forwardPE")), "ve_ebitda": _f(info.get("enterpriseToEbitda")), "sector": info.get("sector")}
