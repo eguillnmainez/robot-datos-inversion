@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-16T22:15+00:00",
+ "generado_utc": "2026-12-16T22:20+00:00",
  "metodo": "Ficha de analista para cada acción que se sigue (16-dic-2026), con los métodos de los grandes analistas:\n1) Valor razonable por flujos de caja descontados en 3 etapas, como Morningstar: 5 años de previsión con el crecimiento\n   que esperan los analistas, una etapa en la que la ventaja competitiva se va gastando (1 año sin foso, 7 con foso\n   estrecho, 12 con foso ancho) y un valor final que crece como la economía. Coste del capital por bloques\n   (rentabilidad real 6,5-7 % + inflación 2-2,5 % + riesgo propio por beta).\n2) Foso (ventaja competitiva): rentabilidad sobre el capital (ROIC) frente a su coste, años seguidos, y márgenes estables.\n3) Incertidumbre (baja / media / alta / muy alta) según volatilidad y lo que varían sus beneficios; fija el margen de\n   seguridad que se pide para comprar (Morningstar: 20 / 30 / 40 / 50 %).\n4) Múltiplos frente a su sector (PER futuro y valor empresa/EBITDA frente a la mediana de empresas parecidas): es lo que\n   usan el 94 % de los informes de bancos (Ben-David y Chinco, 2024).\n5) Consenso de analistas: precio objetivo medio, alto y bajo, número de analistas y recomendación.\n6) Escenarios pesimista / base / optimista.\nTodo en euros. Escribe analista.json. Es información para decidir, no una orden de compra.",
  "estrellas_que_son": "5 = precio muy por debajo del valor razonable (margen de seguridad completo); 3 = precio justo; 1 = muy por encima. Como Morningstar.",
  "fichas": {
@@ -30,7 +30,20 @@
     "flujo_caja_libre_medio": 6643666667,
     "moneda_cuentas": "EUR",
     "volatilidad_pct": 23,
-    "anos_ventaja": 7
+    "anos_ventaja": 7,
+    "roic_pct": [
+     24.7,
+     24.2,
+     22.8,
+     19.0
+    ],
+    "margen_pct": [],
+    "filas": {
+     "ebit": 4,
+     "ventas": 0,
+     "capital": 4,
+     "deuda": 4
+    }
    },
    "consenso": {
     "objetivo_medio_eur": 63.37,
@@ -56,12 +69,12 @@
   "v": {
    "nombre": "Visa",
    "ticker": "V",
-   "precio_eur": 392.44,
-   "valor_razonable_eur": 480.53,
+   "precio_eur": 392.31,
+   "valor_razonable_eur": 480.37,
    "escenarios_eur": {
-    "pesimista": 276.55,
-    "base": 480.53,
-    "optimista": 759.98
+    "pesimista": 276.46,
+    "base": 480.37,
+    "optimista": 759.74
    },
    "precio_entre_valor": 0.82,
    "estrellas": 4,
@@ -72,7 +85,7 @@
    "foso_por_que": "rentabilidad sobre el capital del 39 % frente a un coste del 8,0 % en 1 de 1 años",
    "incertidumbre": "media",
    "margen_pedido_pct": 30,
-   "comprar_por_debajo_de_eur": 336.37,
+   "comprar_por_debajo_de_eur": 336.26,
    "supuestos": {
     "crecimiento_5a_pct": 14.1,
     "coste_capital_pct": 8.02,
@@ -80,12 +93,22 @@
     "flujo_caja_libre_medio": 22057000000,
     "moneda_cuentas": "USD",
     "volatilidad_pct": 23,
-    "anos_ventaja": 7
+    "anos_ventaja": 7,
+    "roic_pct": [
+     38.7
+    ],
+    "margen_pct": [],
+    "filas": {
+     "ebit": 1,
+     "ventas": 0,
+     "capital": 4,
+     "deuda": 4
+    }
    },
    "consenso": {
-    "objetivo_medio_eur": 429.28,
-    "objetivo_alto_eur": 468.35,
-    "objetivo_bajo_eur": 335.34,
+    "objetivo_medio_eur": 429.14,
+    "objetivo_alto_eur": 468.2,
+    "objetivo_bajo_eur": 335.23,
     "analistas": 38,
     "recomendacion": "compra fuerte",
     "potencial_pct": 9.4,
@@ -130,7 +153,20 @@
     "flujo_caja_libre_medio": 2780566667,
     "moneda_cuentas": "EUR",
     "volatilidad_pct": 18,
-    "anos_ventaja": 7
+    "anos_ventaja": 7,
+    "roic_pct": [
+     9.7,
+     9.2,
+     9.1,
+     8.3
+    ],
+    "margen_pct": [],
+    "filas": {
+     "ebit": 4,
+     "ventas": 0,
+     "capital": 4,
+     "deuda": 4
+    }
    },
    "consenso": {
     "objetivo_medio_eur": 204.78,
@@ -180,7 +216,20 @@
     "flujo_caja_libre_medio": 11027300000,
     "moneda_cuentas": "EUR",
     "volatilidad_pct": 47,
-    "anos_ventaja": 7
+    "anos_ventaja": 7,
+    "roic_pct": [
+     37.4,
+     31.0,
+     39.8,
+     38.9
+    ],
+    "margen_pct": [],
+    "filas": {
+     "ebit": 4,
+     "ventas": 0,
+     "capital": 4,
+     "deuda": 4
+    }
    },
    "consenso": {
     "analistas": 33,
@@ -202,12 +251,12 @@
   "unp": {
    "nombre": "Union Pacific",
    "ticker": "UNP",
-   "precio_eur": 258.3,
-   "valor_razonable_eur": 233.9,
+   "precio_eur": 258.21,
+   "valor_razonable_eur": 233.82,
    "escenarios_eur": {
-    "pesimista": 122.58,
-    "base": 233.9,
-    "optimista": 381.69
+    "pesimista": 122.54,
+    "base": 233.82,
+    "optimista": 381.57
    },
    "precio_entre_valor": 1.1,
    "estrellas": 3,
@@ -218,7 +267,7 @@
    "foso_por_que": "rentabilidad sobre el capital del 16 % frente a un coste del 7,6 % en 4 de 4 años",
    "incertidumbre": "media",
    "margen_pedido_pct": 30,
-   "comprar_por_debajo_de_eur": 163.73,
+   "comprar_por_debajo_de_eur": 163.68,
    "supuestos": {
     "crecimiento_5a_pct": 9.8,
     "coste_capital_pct": 7.65,
@@ -226,12 +275,25 @@
     "flujo_caja_libre_medio": 5499000000,
     "moneda_cuentas": "USD",
     "volatilidad_pct": 24,
-    "anos_ventaja": 7
+    "anos_ventaja": 7,
+    "roic_pct": [
+     15.9,
+     15.9,
+     15.2,
+     17.1
+    ],
+    "margen_pct": [],
+    "filas": {
+     "ebit": 4,
+     "ventas": 0,
+     "capital": 4,
+     "deuda": 4
+    }
    },
    "consenso": {
-    "objetivo_medio_eur": 311.73,
-    "objetivo_alto_eur": 351.26,
-    "objetivo_bajo_eur": 239.8,
+    "objetivo_medio_eur": 311.63,
+    "objetivo_alto_eur": 351.15,
+    "objetivo_bajo_eur": 239.72,
     "analistas": 24,
     "recomendacion": "comprar",
     "potencial_pct": 20.7,
@@ -276,7 +338,20 @@
     "flujo_caja_libre_medio": 56220000000,
     "moneda_cuentas": "DKK",
     "volatilidad_pct": 44,
-    "anos_ventaja": 7
+    "anos_ventaja": 7,
+    "roic_pct": [
+     32.3,
+     40.8,
+     61.4,
+     49.6
+    ],
+    "margen_pct": [],
+    "filas": {
+     "ebit": 4,
+     "ventas": 0,
+     "capital": 4,
+     "deuda": 4
+    }
    },
    "consenso": {
     "objetivo_medio_eur": 39.83,
@@ -303,11 +378,11 @@
    "nombre": "TotalEnergies",
    "ticker": "TTE.PA",
    "precio_eur": 73.8,
-   "valor_razonable_eur": 105.72,
+   "valor_razonable_eur": 105.68,
    "escenarios_eur": {
-    "pesimista": 68.61,
-    "base": 105.72,
-    "optimista": 151.09
+    "pesimista": 68.59,
+    "base": 105.68,
+    "optimista": 151.04
    },
    "precio_entre_valor": 0.7,
    "estrellas": 4,
@@ -318,7 +393,7 @@
    "foso_por_que": "rentabilidad sobre el capital del 16 % frente a un coste del 6,8 % en 4 de 4 años",
    "incertidumbre": "alta",
    "margen_pedido_pct": 40,
-   "comprar_por_debajo_de_eur": 63.43,
+   "comprar_por_debajo_de_eur": 63.41,
    "supuestos": {
     "crecimiento_5a_pct": -2.0,
     "coste_capital_pct": 6.84,
@@ -326,15 +401,28 @@
     "flujo_caja_libre_medio": 16430666667,
     "moneda_cuentas": "USD",
     "volatilidad_pct": 24,
-    "anos_ventaja": 7
+    "anos_ventaja": 7,
+    "roic_pct": [
+     11.1,
+     13.5,
+     17.5,
+     21.0
+    ],
+    "margen_pct": [],
+    "filas": {
+     "ebit": 4,
+     "ventas": 0,
+     "capital": 4,
+     "deuda": 4
+    }
    },
    "consenso": {
-    "objetivo_medio_eur": 94.14,
-    "objetivo_alto_eur": 101.77,
-    "objetivo_bajo_eur": 82.46,
+    "objetivo_medio_eur": 94.11,
+    "objetivo_alto_eur": 101.74,
+    "objetivo_bajo_eur": 82.44,
     "analistas": 22,
     "recomendacion": "comprar",
-    "potencial_pct": 27.6,
+    "potencial_pct": 27.5,
     "valor_frente_a_objetivo_pct": 12
    },
    "multiplos": {
@@ -347,17 +435,17 @@
     "per_vs_sector_pct": null,
     "ve_ebitda_vs_sector_pct": null
    },
-   "resumen": "barata frente a su valor (0,70 veces su valor razonable, foso estrecho, incertidumbre alta); los analistas le ven 27,6 % de recorrido"
+   "resumen": "barata frente a su valor (0,70 veces su valor razonable, foso estrecho, incertidumbre alta); los analistas le ven 27,5 % de recorrido"
   },
   "lly": {
    "nombre": "Eli Lilly",
    "ticker": "LLY",
-   "precio_eur": 1246.85,
-   "valor_razonable_eur": 1154.89,
+   "precio_eur": 1246.45,
+   "valor_razonable_eur": 1154.52,
    "escenarios_eur": {
-    "pesimista": 578.96,
-    "base": 1154.89,
-    "optimista": 2014.03
+    "pesimista": 578.77,
+    "base": 1154.52,
+    "optimista": 2013.38
    },
    "precio_entre_valor": 1.08,
    "estrellas": 3,
@@ -368,7 +456,7 @@
    "foso_por_que": "rentabilidad sobre el capital del 26 % frente a un coste del 7,4 % en 4 de 4 años",
    "incertidumbre": "muy alta",
    "margen_pedido_pct": 50,
-   "comprar_por_debajo_de_eur": 577.44,
+   "comprar_por_debajo_de_eur": 577.26,
    "supuestos": {
     "crecimiento_5a_pct": 20.0,
     "coste_capital_pct": 7.4,
@@ -376,12 +464,25 @@
     "flujo_caja_libre_medio": 16512000000,
     "moneda_cuentas": "USD",
     "volatilidad_pct": 35,
-    "anos_ventaja": 7
+    "anos_ventaja": 7,
+    "roic_pct": [
+     33.6,
+     27.7,
+     22.4,
+     20.7
+    ],
+    "margen_pct": [],
+    "filas": {
+     "ebit": 4,
+     "ventas": 0,
+     "capital": 4,
+     "deuda": 4
+    }
    },
    "consenso": {
-    "objetivo_medio_eur": 1431.49,
-    "objetivo_alto_eur": 1681.38,
-    "objetivo_bajo_eur": 899.23,
+    "objetivo_medio_eur": 1431.03,
+    "objetivo_alto_eur": 1680.84,
+    "objetivo_bajo_eur": 898.94,
     "analistas": 30,
     "recomendacion": "comprar",
     "potencial_pct": 14.8,
