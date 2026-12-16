@@ -184,7 +184,9 @@ def analizar(tk, nombre):
             "comprar_por_debajo_de_eur": round(base * (1 - MARGEN[inc_]), 2) if base else None,
             "supuestos": {"crecimiento_5a_pct": round(g * 100, 1), "coste_capital_pct": round(wacc * 100, 2), "beta": beta,
                           "flujo_caja_libre_medio": round(fcf_base) if fcf_base else None, "moneda_cuentas": mon_fin,
-                          "volatilidad_pct": round(vol * 100), "anos_ventaja": ANOS_FOSO[fos]},
+                          "volatilidad_pct": round(vol * 100), "anos_ventaja": ANOS_FOSO[fos],
+                          "roic_pct": [round(r * 100, 1) for r in roic[:4]], "margen_pct": [round(m * 100, 1) for m in margenes[:4]],
+                          "filas": {"ebit": len(ebit), "ventas": len(ventas), "capital": len(eq), "deuda": len(deuda)}},
             "consenso": cons, "multiplos": mult}
 
 
