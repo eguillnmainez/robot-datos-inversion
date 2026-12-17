@@ -1,42 +1,42 @@
 {
- "generado_utc": "2026-12-17T09:09+00:00",
+ "generado_utc": "2026-12-17T09:59+00:00",
  "ventana_horas": 24,
  "fuentes_ok": 39,
- "medios_distintos": 264,
- "titulares": 1306,
- "tono_mercado": 0.092,
+ "medios_distintos": 262,
+ "titulares": 1316,
+ "tono_mercado": 0.084,
  "tono_mercado_lectura": "positivo",
- "acuerdo_entre_medios": 0.32,
+ "acuerdo_entre_medios": 0.18,
  "tono_por_medio": {
   "Expansión": 0.09,
-  "Cinco Días": 0.05,
-  "elEconomista (vía Google)": 0.28,
+  "Cinco Días": 0.04,
+  "elEconomista (vía Google)": 0.27,
   "El Confidencial": -0.27,
-  "Investing España": 0.57,
+  "Investing España": -0.2,
   "Europa Press Economía": 0.56,
   "CNBC": -0.2,
-  "MarketWatch": -0.2,
-  "WSJ Mercados": 0.09,
+  "MarketWatch": -0.3,
+  "WSJ Mercados": 0.07,
   "Reuters (vía Google)": 0.14,
-  "Bloomberg (vía Google)": 0.06,
+  "Bloomberg (vía Google)": 0.13,
   "Financial Times": 0.0,
   "New York Times Economía": 0.05,
   "BBC Economía": 0.04,
   "The Guardian Economía": -0.2,
-  "Investing.com": 0.44,
-  "Seeking Alpha": 0.14,
+  "Investing.com": 0.0,
+  "Seeking Alpha": 0.29,
   "Les Echos (vía Google)": 0.01,
   "BCE (comunicados)": -0.07,
   "Reserva Federal (comunicados)": 0.15,
-  "Google Noticias: bolsa": 0.15,
-  "Google News: stock market": 0.22
+  "Google Noticias: bolsa": 0.14,
+  "Google News: stock market": 0.23
  },
  "temas": [
   {
    "tema": "Inteligencia artificial y chips",
-   "titulares": 95,
-   "medios": 27,
-   "tono": 0.18,
+   "titulares": 99,
+   "medios": 31,
+   "tono": 0.2,
    "ejemplos": [
     {
      "titulo": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
@@ -57,9 +57,9 @@
   },
   {
    "tema": "Bancos centrales y tipos",
-   "titulares": 85,
+   "titulares": 84,
    "medios": 24,
-   "tono": 0.09,
+   "tono": 0.13,
    "ejemplos": [
     {
      "titulo": "Los líderes de la UE ratifican a De Cos como futuro presidente del BCE",
@@ -79,10 +79,33 @@
    ]
   },
   {
-   "tema": "Divisas (euro/dólar)",
+   "tema": "Geopolítica y guerras",
    "titulares": 44,
    "medios": 15,
-   "tono": 0.21,
+   "tono": -0.02,
+   "ejemplos": [
+    {
+     "titulo": "El Banco de España exige seis medidas al sector ante el ciberataque a las tarjetas",
+     "medio": "Cinco Días",
+     "tono": -1.0
+    },
+    {
+     "titulo": "Aena sufrió un ataque informático el lunes 14 sin impacto en la operación de los aeropuertos",
+     "medio": "Cinco Días",
+     "tono": 0.0
+    },
+    {
+     "titulo": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+     "medio": "Cinco Días",
+     "tono": 0.0
+    }
+   ]
+  },
+  {
+   "tema": "Divisas (euro/dólar)",
+   "titulares": 45,
+   "medios": 12,
+   "tono": 0.19,
    "ejemplos": [
     {
      "titulo": "El precio del Bitcoin hoy: el Bitcoin no consigue remontar y cae de los 45.000 dólares",
@@ -102,33 +125,10 @@
    ]
   },
   {
-   "tema": "Geopolítica y guerras",
-   "titulares": 44,
-   "medios": 14,
-   "tono": -0.11,
-   "ejemplos": [
-    {
-     "titulo": "Aena sufrió un ataque informático el lunes 14 sin impacto en la operación de los aeropuertos",
-     "medio": "Cinco Días",
-     "tono": 0.0
-    },
-    {
-     "titulo": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
-     "medio": "Cinco Días",
-     "tono": 0.0
-    },
-    {
-     "titulo": "Andy Burnham advierte de que un ciberataque asistido por IA podría bloquear las retiradas de efectivo de los cajeros",
-     "medio": "Cinco Días",
-     "tono": -1.0
-    }
-   ]
-  },
-  {
    "tema": "Petróleo y energía",
-   "titulares": 25,
-   "medios": 13,
-   "tono": 0.24,
+   "titulares": 26,
+   "medios": 12,
+   "tono": 0.35,
    "ejemplos": [
     {
      "titulo": "El petróleo del mar del Norte está ahora en manos del segundo equipo",
@@ -149,9 +149,9 @@
   },
   {
    "tema": "Inflación",
-   "titulares": 14,
+   "titulares": 13,
    "medios": 9,
-   "tono": -0.71,
+   "tono": -0.69,
    "ejemplos": [
     {
      "titulo": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
@@ -172,9 +172,9 @@
   },
   {
    "tema": "Resultados empresariales",
-   "titulares": 10,
+   "titulares": 9,
    "medios": 8,
-   "tono": 0.6,
+   "tono": 0.56,
    "ejemplos": [
     {
      "titulo": "CAF gana en Arabia Saudí un contrato equivalente a más del 13% de su facturación anual",
@@ -194,33 +194,10 @@
    ]
   },
   {
-   "tema": "Pánico y volatilidad",
-   "titulares": 8,
-   "medios": 6,
-   "tono": -0.62,
-   "ejemplos": [
-    {
-     "titulo": "Wallbox ficha a un ex CaixaBank como director financiero tras su nuevo desplome bursátil",
-     "medio": "Cinco Días",
-     "tono": -1.0
-    },
-    {
-     "titulo": "Android 17 QPR3 Beta 6 ya está aquí, ¡novedades para Gemini y varias correcciones de errores",
-     "medio": "Cinco Días",
-     "tono": -1.0
-    },
-    {
-     "titulo": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-     "medio": "CNBC",
-     "tono": -1.0
-    }
-   ]
-  },
-  {
    "tema": "Empleo y crecimiento",
-   "titulares": 9,
-   "medios": 5,
-   "tono": -0.07,
+   "titulares": 11,
+   "medios": 6,
+   "tono": -0.15,
    "ejemplos": [
     {
      "titulo": "¿Empieza el mercado a descontar una recesión en Estados Unidos?",
@@ -240,10 +217,33 @@
    ]
   },
   {
+   "tema": "Pánico y volatilidad",
+   "titulares": 7,
+   "medios": 5,
+   "tono": -0.57,
+   "ejemplos": [
+    {
+     "titulo": "Wallbox ficha a un ex CaixaBank como director financiero tras su nuevo desplome bursátil",
+     "medio": "Cinco Días",
+     "tono": -1.0
+    },
+    {
+     "titulo": "Android 17 QPR3 Beta 6 ya está aquí, ¡novedades para Gemini y varias correcciones de errores",
+     "medio": "Cinco Días",
+     "tono": -1.0
+    },
+    {
+     "titulo": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+     "medio": "CNBC",
+     "tono": -1.0
+    }
+   ]
+  },
+  {
    "tema": "Aranceles y comercio",
-   "titulares": 6,
+   "titulares": 5,
    "medios": 4,
-   "tono": -0.45,
+   "tono": -0.33,
    "ejemplos": [
     {
      "titulo": "US, Colombia tie up trade deal easing tariffs on key exports",
@@ -256,9 +256,9 @@
      "tono": 0.33
     },
     {
-     "titulo": "US Expects China Tariff Truce Extension as G20 Trade Talks Continue",
-     "medio": "Bloomberg (vía Google)",
-     "tono": -1.0
+     "titulo": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
+     "medio": "Financial Times",
+     "tono": 0.0
     }
    ]
   }
@@ -267,9 +267,9 @@
   "itx": {
    "nombre": "Inditex",
    "grupo": "seguimiento",
-   "titulares": 85,
+   "titulares": 84,
    "medios": 70,
-   "tono": 0.42,
+   "tono": 0.43,
    "lectura": "muy positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -303,10 +303,10 @@
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 5,
-   "medios": 5,
-   "tono": -0.2,
-   "lectura": "negativo",
+   "titulares": 4,
+   "medios": 4,
+   "tono": -0.25,
+   "lectura": "muy negativo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -329,10 +329,10 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMWczMlVwYlprSHNraVR6T2ZPZjNRUzRxRWR2czhUOEd0RHNERTItckpQMjlpM0xpVHlJQ3J1SnJvRGgzV3lteXJwTE56WU9tazhEa1JrSWVfWmY3OFhjWTJERlZZYTVuZjFWNkl3ZVR3SlZ2ckRXZGFRMElVaEJZX2FMeWxqNHFNSUVkRjdyVVk4MGxHMnRiMENlMFd5U09iQ2lkZS1NeHJOeFkzOVg4eHc4bGtSTXZmN3ZqV0QySlZ2bGU1Vl8wTw?oc=5"
     },
     {
-     "titulo": "Visa Inc. A: Buy by Wedbush (Nov 25, 2026)",
-     "medio": "www.sharewise.com",
+     "titulo": "Visa stock: Tap to Phone surpasses 1 billion transactions",
+     "medio": "AD HOC NEWS",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NWG5Vemw2WmllR2g2Z0c0QWFlc2FKN2huMzk5NzR5ZVJFcUtRZ1hUaTV4ZEkwU3o0Yy1tQmg3Wl9aSU10T3hSUmFENDdhYTZzVS1kTTg2S21lTjRRTjBQako3NWQ4SXlLMER2WEVCUi1iUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2J4MHF5R0Y1ejRCMUNOSnNDcVZqM091c05pRFdTWTRnSW1ueUtidGpvV1BaRTh5WDZnOFo2MzhETGMwWjVPS3ktTHdEZDhpb19HT2ZEUGFqTk5aMnN6dUd4X2FabWZ4bmtfbHM5WjJHd2xfQVl5UmRCeUd3dDRkbGF2RzhzcGc0NF85eTNhajI5aUxQdDByZDF0eGhneGtwVTR0eEV0UThLTUR6RWI4UWdVRGhTcUFIOTJR?oc=5"
     }
    ]
   },
@@ -340,17 +340,17 @@
    "nombre": "Air Liquide",
    "grupo": "vigilancia",
    "titulares": 17,
-   "medios": 12,
+   "medios": 11,
    "tono": 0.18,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
     {
-     "titulo": "El Gobierno canario y Air Liquide impulsan la donación de 50 equipos de terapias respiratorias a Venezuela",
-     "medio": "ConSalud",
+     "titulo": "El Gobierno de Canarias impulsa el envío de 50 equipos de terapias respiratorias a Venezuela",
+     "medio": "España Exterior",
      "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOWdwd2ktZUVWeDh5OVR4M2RJX01wMTQ3d3otb0NsSWh6V1ZMVVZDU2Y1dHM5WWlac0pRdkk3eWtReEwxQWV5MHprWENib3daaXliMlNzdjUwNDhENkZNdGFmU1RlcENoU1ZkMjVKNWJ2cXphaWI5SkVZaFJYWFIzSTZmRm1LZlpqeFh4QUpDb2IxS240Vkh5eHJnOENyWTdyYVMzY2NOTzAtZVFISUV4ZEhfaDQ5bm9keWRlYWVfRWVyc0tlc2d0WkgxVWhDM0hxbnJWTHRvQlRfT3JDazI1VEZiMA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR1hTbTBCUzdZSkpacXRpVl9BWGdhQ2JVbjEzenR4SWkxRVlXa1FKY05IaHZueXIxSW9VWFJ6cFh2bTdpQUtpdkhRZEV1bWp6YmpHcGlCMElDdmVZUGRoblJCaG4ya29qODlLT3ZqOF9LQXB2dEZDNFBjV0xHREZyLW5vX2d2aGZkQ29wa1BJRzlJT2ZRSS1IaFcxNFk4VGpwRUFqNmZDcUpOV3RkNnlHZjA2TGRuQ2ZpcWF2cXhjZ1RZdw?oc=5"
     },
     {
      "titulo": "High-Purity Specialty Gases Market Expands as Semiconductor Fabrication Demand Rises Through 2035",
@@ -375,9 +375,9 @@
   "asml": {
    "nombre": "ASML",
    "grupo": "vigilancia",
-   "titulares": 36,
-   "medios": 28,
-   "tono": 0.19,
+   "titulares": 44,
+   "medios": 30,
+   "tono": 0.13,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -387,12 +387,6 @@
      "medio": "Investing.com España",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUFpVYWFfV25HV1paZjRxXy1rUzRwc0tBZEtfNkwwRnVYWWFBRXc3TEhkUThLSnlBYUhiSlg3T20yZTB0LVEwQWJzcDFpVVNIZXlCelpQYUxBN1dwejBxZGFEMlBpak9Ia1Fid2VITDVQNEZRVUZxcHhwS3FrTmZheDhGdEdLQnFhZ0k3Zk8taXlVOVllQVZka1ZuUnd5LW1sb3FhXw?oc=5"
-    },
-    {
-     "titulo": "Las acciones de ASML suben un 1,5% tras abrirse una vía diplomática con EE. UU. por la MATCH Act",
-     "medio": "XTB.com",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM09wdnZnQmdEQWRzOW90TnFCaXZrMWNnd0xMb2xlNl9KQ0pGN1JReEc0MUhIUVJqRnBzODRlc3Z6MW10N1k2RjNvdHBEeHV6cWpBd2swVWpyQTlMSFhWU1BUOFYtaEs3LWJ5clJWTnR0ZV93QjlNMlpGWUozTVNScHVPbDlFN2tIYkZ2cmQ1WF9DNWVrVEgzbloyZUlhelNjUE93OTR0LXRVWjRTZGxZcTZ0SC1PajRKaEVsYngyTUQzekVZeW5yMDVSZFJTX3dLR0E?oc=5"
     },
     {
      "titulo": "¿Por qué sube hoy la acción del ADR de ASML NV?",
@@ -405,6 +399,12 @@
      "medio": "Investing.com",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVBnY05qaElPOUR1TVhOc3c2M2JkRmxlYkk2Wmh1RDE5UG9TaDJSc252MkhDWUlfZnlGb0RNZ3hsM2tQTFJYXy1FbUJPemk3R19sUEpSdXJ3eTlFRU9GcmlnQS0yZ1hldmVLVzZmTGRCbGdJWFBseXlDWFdPa1JxTzAzVHFzbGVuZm9vUzN1QTZZV2M4TDhEdU9PcV9RekVWZ01N?oc=5"
+    },
+    {
+     "titulo": "ASML HOLD DRN (ASML34Q.SA) Q2 FY2026 Pre Recorded earnings call transcript",
+     "medio": "Yahoo Finance",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU0R6RkV6QlpOTmJVYlYwT0dBczhZMTZJNFV1Ym5sRVNRWGxOdWNNMnNJZE1XUS1zaHE1Qk1tNjN0ajhDTmllWnJEbnoxX1o1MDlya3pyTEU1a1puWFRFbHFBTzNNT1lkV09yQ1Rrek9oTEdPcnpNMWxRRVhGcUllNGE4VUp2Zk9MOGR5WWIwbHFYZ1pNQ3RxVmp6RGU?oc=5"
     }
    ]
   },
@@ -412,7 +412,7 @@
    "nombre": "Union Pacific",
    "grupo": "vigilancia",
    "titulares": 38,
-   "medios": 31,
+   "medios": 30,
    "tono": 0.08,
    "lectura": "positivo",
    "alarma_confirmada": false,
@@ -437,19 +437,19 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42V3duUFlFNFFRcW9oSVZ5c1pDRXZVeGhfZnRJSHBoWV8ySW5SYVd1RjFhQjV6R0dXcHFZRTZTMXJlYlIwYzRjdEFvYzdIaXBXdEMwdnZvSUJtN2FzMEo5bGZWSGY5QkNBa2dJV0VwQlFSUDQzSlE?oc=5"
     },
     {
-     "titulo": "City Administrator Says Union Pacific Merger ‘Not Consistent With Public Interest’",
-     "medio": "Willamette Week",
+     "titulo": "Union Pacific to provide St. Louis’ TRRA with options for land, track construction (updated)",
+     "medio": "Trains Magazine",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWThwY2pMUm9fNU9SVjg3VktRTWVGVXNpSzNQRUlrRy0tV0RBeGlKMkg3S3V6SnNHZVNxTXNfQXlMLTVROVNDRFVOZnZGWERVd1FIT1hqejB1UUVJb2t1bDVQNEZvdko2cDl1Y3FCQndZY1BHcmRaY0JKNHVGUEp5QU1UVmp1Y0U0OFloaDN3ZGdQaU1PNHV0bDVtMzZmbk1NR3lFWEtzdmJ6eVVkU0QyQXJqRWhNckw5S3RmQWEwZmFMZw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYTNuY1I5NXdGSWNEVXpXa3pOVUd5Rld2ZXRTWm5ZYXB5cXZHdWs2V2g4RTJRQjhPUHFwamJwcmJYVm1wYmU4WDBTTjdVZWVBdGd4Wl82NTVkb1d2MGVPVWZ2dVdvYmJCU3RTUFpBajN2Q0FRamU5bDQxbFRleHdwTFF2bnlvYmRDbEFHUHdUTGlHekw2a0xTang3S0hoMzdZQ1QxOFc1VHFuZnM3azBadnMySjI0VDhHdXc?oc=5"
     }
    ]
   },
   "novo": {
    "nombre": "Novo Nordisk",
    "grupo": "vigilancia",
-   "titulares": 42,
-   "medios": 29,
-   "tono": 0.05,
+   "titulares": 40,
+   "medios": 28,
+   "tono": 0.1,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
    "alarmas": [
@@ -484,7 +484,7 @@
     },
     {
      "titulo": "After billion-euro Novo deal, Swedish biotech gives board seat to former Novo executive",
-     "medio": "medwatch.com",
+     "medio": "MedWatch",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qSXNISHdudjAwU3FicF9TYzNUTFd5NWZzWVRhNlBkNXRkZWxQTVpteDlhNENQQXYxWkhFVjNsaVA0bFN2eDRyZUZQLWNpUDQtdXg2UFZlMi1QTkJBZWJxcnZhY2EtRGZ3aEJXY0FjQQ?oc=5"
     }
@@ -494,7 +494,7 @@
    "nombre": "TotalEnergies",
    "grupo": "vigilancia",
    "titulares": 67,
-   "medios": 48,
+   "medios": 46,
    "tono": 0.01,
    "lectura": "neutro",
    "alarma_confirmada": false,
@@ -507,35 +507,41 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1VialpVcHFPSVY4RmN1S2dTd2VVZ1dvNGZPYWxISi1ESlVaV0s3Qks4anNtVXFXOWtfSGt0YTRlMmdhSkYwdXdXTE05WWVsUEtSS1NhRVFhbnNkYS1ReVlVaEtaQm5USGp3cXItempIRUVBVS02a0JQd1MtcWRSbm9KaU1VZktGbi1TZjI3NXA5OG9ZTUFOTHF2UUhES1dkQmFYdmpPZEUxUdIBrgFBVV95cUxOc0JKTDlrQ25KTmpKNXpCbm4xX1YzYnNVWVpPZUlLWWVhT1hLeWJiWURhZmhjY2FIeHMwU1NlU3M2Z2lpblN3d2FOZW1EM0dSWGtEanpDVk1zd3k3dzVGTi1nNHlncUk2Nm1leGlyS3p4ZEZNbkxhaHY3T2VxREFDTGdnbE1mM3FPWnZjRkxDdUVHa2VGS1JqUEdZM2d3eU8yTFlHaDBUUUJvOF9maVE?oc=5"
     },
     {
-     "titulo": "Santos, TotalEnergies y sus socios dan luz verde al proyecto gasista Papua LNG",
+     "titulo": "TotalEnergies (TTE) aprueba el proyecto Papua LNG, con la primera producción de gas prevista para 2031",
+     "medio": "TradingView",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iT0JTMHJVbUpIVmhaMFd6UG8td05EX1hqNHhuZnhLcnBrbXA3bVRVQ2owQzM1eHZhaVdXNWVXbmk4bl9WRWJCMk9zSDJMZXlNR1Y2SmVnREhwREUtbzdWa2hSOUdwVk9wV0ZlOA?oc=5"
+    },
+    {
+     "titulo": "Shearwater amplía en dos meses el contrato de prospección sísmica con TotalEnergies en Angola",
      "medio": "MarketScreener España",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc1poTVBOQXF4TGFhTUE1OTB6RUVCS0pQNXhkWl9MQjJXSWQ0SGFwNFZEVlotVi1RRDEzVm1oOXh2X0JKdGV5OVY0eFlNYl9pMnNJbTh3czhaTC12Rl9CYzh2dGFqVEJGU1FjVzlSQi1kRUNyVG8tamc0S0FsY3hfWVRQRWFxdXN4SGFTNEdSV2R1OW45b0s4UWtJX09xanQ4TkstX1pIZlZYanViWFJQeWNJOEI1NWFod2xRemhvN1BnaEh6NFA4SU9pYktzUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUkNVR1FXcDVrcy10TmN6aUhQOVVfTFlxOG1tLU1nMzV6LUlONk9OZzhxNFlQaGFzNHotUTJKSGNWNjloOUtnZG1ZVExqd2loZ3NZZEV6UnZKYVNUVW93aF9xeWpNSm1KVjdubXctTURqZzBUYkFRUkk3VUwyUWk1LTVOdUVhc2pKZDFNQ3RVOW1yN3hJSzZvWThLQXNlVTJnTlJ6TVN5a2NQM0tzcHhSWW5Sbk10cHMtbGVpc2daRmxjTklQLWgxZ3VydjRLUlNXTTdGZVhKOTFnR2Qyc3NYdkNyYw?oc=5"
     },
     {
      "titulo": "TotalEnergies y Sembcorp se asocian para desarrollar el suministro de GNL en Singapur",
      "medio": "PortalPortuario",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeU9BMVJzcnhSZmwyc1V1eVpRX0xKRTJZZnNZSHI3V1djczBudlpWY243bExoazFSV09EUWxfNnZ5TWtkTGs4THVsZjRrVDJuNk1LUWpKblpSdXE3OUo0c3RZYkZpSVFndEU4ZThhRUJ3azRpRzF4anFJbWJlV293M3JWcW02SjlpZ3BCSVRsV0xLMDFaUElsQTBud2Fwd3F5WVRUaU5HNlF6R1dHbzZhSTBhcw?oc=5"
-    },
-    {
-     "titulo": "Suministro de GNL en Singapur con TotalEnergies y Sembcorp",
-     "medio": "Inspenet",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZTHlmY3dBMXRCOEFScjVEU3FtZVlBLXBKclp6QURRUGRKOE5XaHR5bjlISWtxT1Fvc2pTMU1aZ0RyeVFCd3VMbllpR3U5VlJ4MlN2bGtyZUotbFJzQ2c4aEFoLUd4VkdCWXZtOVlfcG8yb3lyT19F?oc=5"
     }
    ]
   },
   "lly": {
    "nombre": "Eli Lilly",
    "grupo": "vigilancia",
-   "titulares": 59,
-   "medios": 41,
-   "tono": 0.25,
-   "lectura": "muy positivo",
+   "titulares": 62,
+   "medios": 43,
+   "tono": 0.24,
+   "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
+    {
+     "titulo": "Lilly Retracts Errant Release Announcing Foundayo’s EU Approval",
+     "medio": "Bloomberg (vía Google)",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN3pGbHFBa0JJWTZ2Ni1BeEpqRFU3RExrQTkzOXk0Yk4yNkN1dG4yZk44aXo2MWNURS1pYlFjVDk1enVqeldBMnNDQkZpRlltaDFzVUM2T25FcENlVjdGY1Y2TDNySGFpVVZvYVFjbTBSd1pFNmRVVzd6MUxyWHpKVXJKMWVHXy1OZDJ6WWc5b3FDU0Zrd1BDam1Id3Zra2FDWkIxN3QwSXJjWVdNaWtTcklpOGc?oc=5"
+    },
     {
      "titulo": "Morgan Stanley Raises Its Eli Lilly Target to $1,795. Is It Still Too Low?",
      "medio": "TIKR.com",
@@ -553,34 +559,28 @@
      "medio": "BigGo Finance",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BVTNLMEpfWmhRVnVHNnRqS1o1MmlJYlhTRjBERjRaYTM5WldJRTdYOEU0aHdqa29KNlBSQjZ6Z3J2bndlZE1uSHFWaGJFWG8zUjJ4b3M4eFFLRDhzcUxFYkpiUDVLcEVJR1Y1MlVwVWx4bTg2RFE?oc=5"
-    },
-    {
-     "titulo": "Lilly Retracts Errant Release Announcing Foundayo’s EU Approval",
-     "medio": "Bloomberg",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN3pGbHFBa0JJWTZ2Ni1BeEpqRFU3RExrQTkzOXk0Yk4yNkN1dG4yZk44aXo2MWNURS1pYlFjVDk1enVqeldBMnNDQkZpRlltaDFzVUM2T25FcENlVjdGY1Y2TDNySGFpVVZvYVFjbTBSd1pFNmRVVzd6MUxyWHpKVXJKMWVHXy1OZDJ6WWc5b3FDU0Zrd1BDam1Id3Zra2FDWkIxN3QwSXJjWVdNaWtTcklpOGc?oc=5"
     }
    ]
   }
  },
  "importantes": [
   {
-   "titulo": "Inditex supera a LVMH y se convierte en la moda más valiosa de Europa",
+   "titulo": "Inditex supera a LVMH en capitalización bursátil",
    "medios": [
     "Benzinga España",
+    "Cadena SER",
+    "Diario de Santiago",
     "Economía Digital",
     "El Constitucional",
-    "El Correo",
-    "El Debate",
     "El Mundo",
     "El Nacional.cat",
-    "La Opinión A Coruña"
+    "El Progreso de Lugo"
    ],
-   "n_medios": 11,
-   "tono": 0.64,
+   "n_medios": 12,
+   "tono": 0.75,
    "alarma": false,
-   "importancia": 35,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN0F1VGxYdlZnUnh2TThmckp4aDBNblpsZHN6b1J6Ri1HbTMwQ3RvUXBvM0d5TDhub2kwNHVHT2x3SF8tNk9YSTRleFlxMGxHY2JiaU9uZGc4aEd4OGQ1eHNvNkFGbTdCMTBVWmVpdkRqdXREMTRWU3dscWd1WHE2SjhtVC1sQ0tUTUpSWVBFMjAweHU0UzRn?oc=5"
+   "importancia": 38,
+   "url": "https://www.expansion.com/mercados/2026/12/16/inditex-supera-lvmh-capitalizacion-bursatil.html"
   },
   {
    "titulo": "TotalEnergies y Sembcorp crean joint venture de bunkering de GNL en Singapur",
@@ -594,46 +594,11 @@
     "Splash247",
     "energynews.pro"
    ],
-   "n_medios": 10,
+   "n_medios": 11,
    "tono": 0.0,
    "alarma": false,
-   "importancia": 34,
+   "importancia": 37,
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYVdOaDNoLWJ3VkRQYTJmRUJfMzl3Uk80TzNrZFJPSXlpd2xzajljcDIyOXVBeTFOa2twMnVSVGlTQTdqc3FoYzVEcFNWUjZKWWxDWG8tb3BqVXllT3l6ZExONDJuUVQ2VktOdUhhZ1M3N0tQbWVUdWdKVlFhbW9Bcjd5VWFRQUxmNXFsNTkyMVVldFFjYm9VUFFJS1EzMkdwWU8xUHMtb1ZHLWozazNta1VlT0VYdXlFM2JVVUNDOEw?oc=5"
-  },
-  {
-   "titulo": "TotalEnergies, Sembcorp Partner to Offer LNG Bunkering in Singapore",
-   "medios": [
-    "Egypt Oil & Gas",
-    "Financial-News.co.uk",
-    "Inspenet",
-    "LNG Prime",
-    "Marine Link",
-    "Rigzone",
-    "Ship & Bunker",
-    "https://www.engine.online/"
-   ],
-   "n_medios": 9,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 29,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWDg3ZC1LMXRQQlU5YTBPY1JNVVJ4R09pbUNzRlFLMlp6LXNZNHpvZi1ocmxzc1hvWVhTelU1RUtrRWhsdFBQOGdaLVl2UHk4bldVVHVFeEpFN2RYUTZDUFFBRWNwU1VNd2pLS2xrdWY3bGNLR3JwS3JXNkRIUTAxLWpKU2xXSVFtajVXUGIxdW04U09RWlRWSzgxRHFwR05zSEhFR1ozS1NFcWgzRDBUMWROajc1TGpGdjVBSE1xYUI?oc=5"
-  },
-  {
-   "titulo": "Inditex destrona a LVMH y recupera el liderazgo de la moda europea en Bolsa",
-   "medios": [
-    "Cinco Días",
-    "El Español",
-    "La Bandera",
-    "La Vanguardia",
-    "TradingView",
-    "Vozpopuli",
-    "elEconomista (vía Google)"
-   ],
-   "n_medios": 7,
-   "tono": 0.57,
-   "alarma": false,
-   "importancia": 23,
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/inditex-destrona-a-lvmh-y-recupera-el-liderazgo-de-la-moda-europea-en-bolsa.html"
   },
   {
    "titulo": "Inditex, Mercadona y Repsol lideran el ranking de atracción y fidelización del talento en España",
@@ -674,29 +639,90 @@
     "GuruFocus",
     "MedWatch",
     "Mugglehead Investment Magazine",
-    "Quartz",
-    "TradingView",
-    "WSJ"
+    "PR Newswire",
+    "WSJ",
+    "marketscreener.com"
    ],
    "n_medios": 6,
-   "tono": 0.83,
+   "tono": 0.67,
    "alarma": false,
    "importancia": 20,
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSVVuWVp4UU4xdFdoUWh5cE9IclFkNGFSbUJFRlVGbnNfZU9vam52cTRTYm83YU1Ia3dIZFZYUF9fcVJYNEZsZDNsTnQtQXc1eHVwUDFOSy1tb2JEcWFoX3VqemhlYzVqRmtMRWpVWFZ1eWhla2p1M3ViUjIxenY2ZXZxdnYyNVJDOTJSUVBYLUF0TFk0Ulpvb0hqWjJ4QlZITmszSHBsVzRJS3V4OTFVSFZickY0c1FQ?oc=5"
   },
   {
-   "titulo": "Inditex supera a LVMH en capitalización bursátil",
+   "titulo": "Inditex destrona a LVMH y recupera el liderazgo de la moda europea en Bolsa",
    "medios": [
-    "COPE",
-    "Cadena SER",
-    "El Progreso de Lugo",
-    "Expansión"
+    "Cinco Días",
+    "La Bandera",
+    "La Vanguardia",
+    "Vozpopuli",
+    "elEconomista (vía Google)"
    ],
-   "n_medios": 4,
-   "tono": 1.0,
+   "n_medios": 5,
+   "tono": 0.4,
    "alarma": false,
-   "importancia": 14,
-   "url": "https://www.expansion.com/mercados/2026/12/16/inditex-supera-lvmh-capitalizacion-bursatil.html"
+   "importancia": 17,
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/inditex-destrona-a-lvmh-y-recupera-el-liderazgo-de-la-moda-europea-en-bolsa.html"
+  },
+  {
+   "titulo": "Inditex supera a Louis Vuitton y se consolida como la mayor empresa textil del mundo",
+   "medios": [
+    "El Correo",
+    "El Debate",
+    "El Observador",
+    "Infobae",
+    "TradingView"
+   ],
+   "n_medios": 5,
+   "tono": 0.8,
+   "alarma": false,
+   "importancia": 17,
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcnBzTlVzc3JiZGxoVHJZSU9CWG9BYnhQWXBnSTFrcTAtbHdkUVZhdW10OWdNTUItWEJtcUUwdjBBOVp5UTRzc3lzVGhCWFNBaGIzdGZubWFSb2RBaHppdF8tNlRNeWFpbk9OeEtKa2NWU29DeDRnRm82c3FOYXdFOXhBOTZRRG1RN2VRSUFhZzd3R1VDci1GTDhBdUNFVldPeFVrNkc1S0RKRFZ5Y0pyQnFHeEl4UFNxYW5Uai13QVFCaFFBRzhOaGxrWDB1QWJXOTJ1aDNUYV9CRjRyeHpGRDk2RkhHY3hTb0xSd21rLV9UcFBR0gH6AUFVX3lxTE9CVlFVZG1maVVwM3lzSENBSGhaejdqRlNDdHJEN0tHUHhueHh6SlBsM0lrUEJDMUo5cnhEb2VuS3d3ajRSa1BOTGI3a3MxUk9TeFlqOFctcUNTajlrdUhjMjJsbEZ6WGF1OVhobUppcE5OZDBOWFIxeVQ1NEItOThYN0V0eXQtRElya2FzbkhaMGxMc3k1Z0lmcjN3dDM4SnpqT2xZQ21ZOE9EdzRRZWlKZVVxU2FYLUcxQkUwWDJFRGV1cFhLRFRGeEJXbzd1dzdVaUtyYXBTTWd4WU1keHBOMHRqQi0wM1hZTGQwb0RLUi10YkExbDFHcEE?oc=5"
+  },
+  {
+   "titulo": "Inditex supera a LVMH: el gigante español se corona como la moda más valiosa de Europa",
+   "medios": [
+    "Business People España",
+    "La Opinión A Coruña",
+    "La Provincia",
+    "LaRepublica.co",
+    "MONCLOA.COM"
+   ],
+   "n_medios": 5,
+   "tono": 0.6,
+   "alarma": false,
+   "importancia": 17,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMGhzZ3dqWjY5UFJSMnFOSGwtb2ZEQlpEblp0TWc3WUVXc3lLeG9iZTFlekN3NVZFQUsxZTBER0VmT0NPZ0hLa2M5b1lXSFNxclZzTk1BdEU4RVNqNHk3NHlMRThWeU5pTmdQcjl3bDI0Yl9TbUhoT19fSlh6YXhQTg?oc=5"
+  },
+  {
+   "titulo": "TotalEnergies, Sembcorp Partner to Offer LNG Bunkering in Singapore",
+   "medios": [
+    "Egypt Oil & Gas",
+    "IndexBox",
+    "Inspenet",
+    "Rigzone",
+    "TipRanks"
+   ],
+   "n_medios": 5,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 17,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWDg3ZC1LMXRQQlU5YTBPY1JNVVJ4R09pbUNzRlFLMlp6LXNZNHpvZi1ocmxzc1hvWVhTelU1RUtrRWhsdFBQOGdaLVl2UHk4bldVVHVFeEpFN2RYUTZDUFFBRWNwU1VNd2pLS2xrdWY3bGNLR3JwS3JXNkRIUTAxLWpKU2xXSVFtajVXUGIxdW04U09RWlRWSzgxRHFwR05zSEhFR1ozS1NFcWgzRDBUMWROajc1TGpGdjVBSE1xYUI?oc=5"
+  },
+  {
+   "titulo": "La bolsa española despide el año con 21 nuevas cotizadas y un incremento del 51% en la retribución al accionista",
+   "medios": [
+    "20 Minutos",
+    "La Razón",
+    "Radio Intereconomía",
+    "Revista Capital",
+    "TradingView"
+   ],
+   "n_medios": 5,
+   "tono": -0.6,
+   "alarma": false,
+   "importancia": 15,
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMmhpWkhHemthNEMyY3Qzamdkb1RtTFNyVEFONlo0cWJwRjdkdldIQTVqbGV3ZVd5c0lkODFyNHNRaWZPYi1VSlcwVTB2R1hyUmtGaGFFZEhMZUNzdGJVcVdwMXZvNkVJLVpyYmVjcDhsd0pwMm1yaVZlZ2owUjIxR29RaTUzZzVxYWtsYW1UNTljeUNrUVM4QWM3VDdhRHBfME5iNm5YLUxfVWFhZEY3dmFZMTZ1bEUwdWw4UmQtUnl6UHhsenZDWTdEVV9DWFVpQm5yWllrYW0xeUtUMGdLd1JjWjJfSjgxaXlKYnBXd3ZIWFIwR0d6UjE2SmRSQmtDS1ZmUl81U2tSVFExSFHSAaICQVVfeXFMT1ZLWV94WjhvMWZMQjVQVDdzanl1VjJCR0RVWENaZHYtVlhmTks2UDhZdnFWbFRfdDV1WXFSQUZhN2NGVU9lWkcwZWZlVG15T0hLTEp2aHkwTDdfSGhGVmNnc18xVElCVGpmVlhKZ0ZfOG9NZ3BELWplM2RDdmE1T3JELUtsYTNXaUs5bkFlYWFqZ3E3cHhaa1kyOVB0cG93Zm5yaW1qZTBkWVJQeWV5NERCeDFOTVZpY0ZVS284ODE1RUNkdzJBblU5TVVvMDZUZGc1LVRkY29yRGxaSTd1enBYWWdCeC1mNjhZRGJKNm1vTUpUYkVVX3pPZ3YyRWotcDg2NUw5YXBwNHJZa2JaSFVuajRWNlJvRWdCV2lJZEJKeGc?oc=5"
   },
   {
    "titulo": "Inditex overtakes Louis Vuitton in market value to become world's largest fashion company",
@@ -713,28 +739,44 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUlRJRUIyU2FLRjl3TWp3eHh2QVNKZmdra0ZkMk9jcDY0dWVIZmt3QnFfRDlwLXRBOS02ZEJWRUl5M0ZUT0V1UVhXVkJQQ3Z2c2RaWTU5Ulg1czkyZ1c3TDZaMF9yakYyZWdEc3A3QmpCSDdNSFBQNDFCY2RyOFlsOW80NWdqY2drMmxSc2dOWHVDTGpH0gGaAUFVX3lxTFBjU1g0VndiYmNCRHVTUXhocngwTGQyYUtUZzV1N2JpYTNVODV1RW03bTRnRzBZeE1lTFpiTlVNMDl1UEJaOEFaUlVJTzRTNFFtZ2ZZZW45SkE1dGJTWTRkOFZlLXpWbm5WQ2pMbEI1YUl1MXlMRU9DQUVCUExHMkNRbThfbDlhR0R3b0w1YUVnY2E2OXpYQkxiYkE?oc=5"
   },
   {
+   "titulo": "TotalEnergies, Sembcorp Fuels agree on Singapore LNG venture",
+   "medios": [
+    "Financial-News.co.uk",
+    "LNG Prime",
+    "Ship & Bunker",
+    "Yahoo Finance"
+   ],
+   "n_medios": 4,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 14,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeW5VcC1TUTFjLWJ2VEcwbXlsNEtwNF9kc25MbTNhVWxPbEZDei1fTW5KeE9raUJucWtTRkl2ZzNqUV9FN1ZadWVoQTlZeVcyVndnWl9Fckw2U1FLcmFNUXQ2SDRENHkwVXVYdkdjUHlNd2dkVjdDT0lNLXdBR2xHWVgxcEJ5UEVXeEQ1cHhhMWhib0ZD?oc=5"
+  },
+  {
    "titulo": "Santos, JV Partners Take Final Investment Decision on $13.85 Billion Papua LNG Project",
    "medios": [
     "MLQ.ai",
-    "Reuters (vía Google)",
-    "WSJ Mercados"
+    "WSJ Mercados",
+    "www.marketscreener.com"
    ],
    "n_medios": 3,
    "tono": 0.0,
    "alarma": false,
-   "importancia": 11,
+   "importancia": 12,
    "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main"
   },
   {
-   "titulo": "BlackRock (BLK) Outpaces Stock Market Gains: What You Should Know",
+   "titulo": "Lilly Retracts Errant Release Announcing Foundayo’s EU Approval",
    "medios": [
-    "Yahoo Finance"
+    "Bloomberg (vía Google)",
+    "Seeking Alpha",
+    "TradingView"
    ],
-   "n_medios": 1,
+   "n_medios": 3,
    "tono": 1.0,
    "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNEwzNVVrYmh1RXJHS0tVUWZxRmM0SGFuUl9Jai10ZF9yaWh0QmZGV0gya1JTTE9sUXBEZGxkR2tKUVNsTjU1Mzk5U0JPMVJGcHRPaTNCNGhIazRxUi1LTWtsV0gtYlYxdXVLMDdtVXJSUU5iWFpaRnFQSnZKYndpYzFVeG1fN1k1WXhRdW5rbGx1ZE5VUE55ZmZCcWJ1VTVMTmc?oc=5"
+   "importancia": 12,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN3pGbHFBa0JJWTZ2Ni1BeEpqRFU3RExrQTkzOXk0Yk4yNkN1dG4yZk44aXo2MWNURS1pYlFjVDk1enVqeldBMnNDQkZpRlltaDFzVUM2T25FcENlVjdGY1Y2TDNySGFpVVZvYVFjbTBSd1pFNmRVVzd6MUxyWHpKVXJKMWVHXy1OZDJ6WWc5b3FDU0Zrd1BDam1Id3Zra2FDWkIxN3QwSXJjWVdNaWtTcklpOGc?oc=5"
   },
   {
    "titulo": "Inditex abre en 2027 su primera tienda Bershka en Uruguay para crecer en Sudamérica",
@@ -748,45 +790,6 @@
    "alarma": false,
    "importancia": 11,
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR2I0RUsyMmdIdG8tSEdyQ3JGOXljSFN4SzNBNnhEaWUzdllGdGlMTXRzbnFEQ292cFUyMGh0SHJjN0RvY3YwS01rTWJEWGtld28yci12TW92TWFacFZuclltYkd1WVJBMFN1S2Z1NGJzaENqLVNWUnlDeWx1bFEzbEZDMA?oc=5"
-  },
-  {
-   "titulo": "Inditex supera a LVMH en bolsa y se convierte en la mayor compañía de moda del mundo por capitalización",
-   "medios": [
-    "Diario de Santiago",
-    "La Razón",
-    "Revista Centros Comerciales"
-   ],
-   "n_medios": 3,
-   "tono": 0.67,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZEJITHRhRVVoUS15U05WVmlZZlhVdjdoZFJZSExHZWt3anZVdVVHdWY5T3o3UzRFRXVtLWlOejh3Y29FV1VjYmV2RmVFVkF6N2dKc0lLUW5SYlFpLTVVM19BeXE2cHVnMEsyUUoybEtOb2lfZkptUGR1RnJkUmNWTjdKZS1UYU0tb0N2MlFHY3NsMDBEOHYtSzF2U2NKdnVlU21tUE9jTV83LUllS0M3c1BtOVFCWlNjZTlBemRmZzR0cEthaGF5czZzVUduWDJxWHl0bU16ZmZjejBIVkE?oc=5"
-  },
-  {
-   "titulo": "Inditex adelanta a LVMH: 180.700 millones y récord de capitalización en la moda mundial",
-   "medios": [
-    "Business People España",
-    "Economía Digital",
-    "Merca2.es"
-   ],
-   "n_medios": 3,
-   "tono": 0.67,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWthRENfR29FWWtHQ1VlRzlWSDVHYnhUWHUzSWtlN3Y0OFRiUy1hU1J1djJuNTZTT0tnOFZsU21veUUzNUg0UkhNbDBBN0dHdWVuam94ZmF6X055WWVxNXU0VHlGcFlOZHR5ZUNnc1NNdWNSckV3TGlTcmgyZE9YY0Z0MmZyV0dCaVM4UjdiQQ?oc=5"
-  },
-  {
-   "titulo": "Inditex desbanca a LVMH como la compañía de moda más valiosa en Bolsa de Europa",
-   "medios": [
-    "EDATV News",
-    "La Provincia",
-    "LaRepublica.co"
-   ],
-   "n_medios": 3,
-   "tono": 0.67,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUlHLVk0UGFZeWxOdHM3S213a1pWVjFoTDlZUjhBWnFPTWtZaGM1OGhDUG1MOGxyOHIxTVNZZ2MwaERRTnZDWHJjUGhRX0swWUlNMkdoM2drUEpVZkpfWW85Z2tZZXBEN0lvVXV3cWtYR1o4LWNHMXFHNHZTdlVRaWZWUmlqLUJBOWpES1JORkt2QkdWZThrWGx1ak54UdIBowFBVV95cUxOdGhjNjVia2dUOE54UldQajNvX2pCYVhSc0UxZ056THpmTm52RkhaZzQwamNucngxRmFZbnZpSXBGWGQ0bERSM3B0RlVDcndYUzlkQ0FCS0hsN2l0NXBCR1Z2QzJBNHNnMGQtQ1o4a2tzeHRWSUtFSGlRTHVSZUdCWjNUZjViRjJsM3JuSFVvenIydjQ2TFJ2N213a1FfRGhsb3Fv?oc=5"
   }
  ],
  "fuentes": [
@@ -798,12 +801,12 @@
   {
    "nombre": "Cinco Días",
    "ok": true,
-   "titulares_24h": 83
+   "titulares_24h": 84
   },
   {
    "nombre": "elEconomista (vía Google)",
    "ok": true,
-   "titulares_24h": 47
+   "titulares_24h": 45
   },
   {
    "nombre": "El Confidencial",
@@ -908,7 +911,7 @@
   {
    "nombre": "Google Noticias: Inditex",
    "ok": true,
-   "titulares_24h": 68
+   "titulares_24h": 65
   },
   {
    "nombre": "Google News: Inditex",
@@ -918,7 +921,7 @@
   {
    "nombre": "Google Noticias: Visa Inc",
    "ok": true,
-   "titulares_24h": 2
+   "titulares_24h": 3
   },
   {
    "nombre": "Google News: Visa Inc",
@@ -938,12 +941,12 @@
   {
    "nombre": "Google Noticias: ASML",
    "ok": true,
-   "titulares_24h": 10
+   "titulares_24h": 9
   },
   {
    "nombre": "Google News: ASML",
    "ok": true,
-   "titulares_24h": 29
+   "titulares_24h": 38
   },
   {
    "nombre": "Google Noticias: Union Pacific",
@@ -963,12 +966,12 @@
   {
    "nombre": "Google News: Novo Nordisk",
    "ok": true,
-   "titulares_24h": 35
+   "titulares_24h": 33
   },
   {
    "nombre": "Google Noticias: TotalEnergies",
    "ok": true,
-   "titulares_24h": 9
+   "titulares_24h": 10
   },
   {
    "nombre": "Google News: TotalEnergies",
@@ -978,12 +981,12 @@
   {
    "nombre": "Google Noticias: Eli Lilly",
    "ok": true,
-   "titulares_24h": 8
+   "titulares_24h": 9
   },
   {
    "nombre": "Google News: Eli Lilly",
    "ok": true,
-   "titulares_24h": 57
+   "titulares_24h": 60
   }
  ],
  "aviso": "Tono automático de titulares (-1 muy negativo, +1 muy positivo) con diccionario financiero. Es un termómetro, no una orden: la interpretación la hace el informe."
