@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-18T07:15+00:00",
+ "generado_utc": "2026-12-18T07:17+00:00",
  "metodo": "Ficha de analista para cada acción que se sigue (16-dic-2026), con los métodos de los grandes analistas:\n1) Valor razonable por flujos de caja descontados en 3 etapas, como Morningstar: 5 años de previsión con el crecimiento\n   que esperan los analistas, una etapa en la que la ventaja competitiva se va gastando (1 año sin foso, 7 con foso\n   estrecho, 12 con foso ancho) y un valor final que crece como la economía. Coste del capital por bloques\n   (rentabilidad real 6,5-7 % + inflación 2-2,5 % + riesgo propio por beta).\n2) Foso (ventaja competitiva): rentabilidad sobre el capital (ROIC) frente a su coste, años seguidos, y márgenes estables.\n3) Incertidumbre (baja / media / alta / muy alta) según volatilidad y lo que varían sus beneficios; fija el margen de\n   seguridad que se pide para comprar (Morningstar: 20 / 30 / 40 / 50 %).\n4) Múltiplos frente a su sector (PER futuro y valor empresa/EBITDA frente a la mediana de empresas parecidas): es lo que\n   usan el 94 % de los informes de bancos (Ben-David y Chinco, 2024).\n5) Consenso de analistas: precio objetivo medio, alto y bajo, número de analistas y recomendación.\n6) Escenarios pesimista / base / optimista.\nTodo en euros. Escribe analista.json. Es información para decidir, no una orden de compra.",
  "estrellas_que_son": "5 = precio muy por debajo del valor razonable (margen de seguridad completo); 3 = precio justo; 1 = muy por encima. Como Morningstar.",
  "fichas": {
@@ -60,11 +60,11 @@
     "valor_frente_a_objetivo_pct": 1
    },
    "multiplos": {
-    "per_futuro": 24.608624,
+    "per_futuro": 24.575085,
     "ve_ebitda": 17.763,
     "sector": "Consumer Cyclical",
     "empresas_parecidas": 7,
-    "per_sector": 21.073118,
+    "per_sector": 21.04704,
     "ve_ebitda_sector": 15.721,
     "per_vs_sector_pct": 17,
     "ve_ebitda_vs_sector_pct": 13
@@ -128,11 +128,11 @@
     "valor_frente_a_objetivo_pct": 35
    },
    "multiplos": {
-    "per_futuro": 24.727158,
+    "per_futuro": 24.715878,
     "ve_ebitda": 24.663,
     "sector": "Financial Services",
     "empresas_parecidas": 1,
-    "per_sector": 27.849657,
+    "per_sector": 27.881845,
     "ve_ebitda_sector": 25.014,
     "per_vs_sector_pct": -11,
     "ve_ebitda_vs_sector_pct": -1
@@ -336,7 +336,7 @@
     "ve_ebitda": 14.584,
     "sector": "Industrials",
     "empresas_parecidas": 10,
-    "per_sector": 20.448557,
+    "per_sector": 20.429834,
     "ve_ebitda_sector": 17.626,
     "per_vs_sector_pct": -6,
     "ve_ebitda_vs_sector_pct": -17
@@ -400,7 +400,7 @@
     "valor_frente_a_objetivo_pct": -17
    },
    "multiplos": {
-    "per_futuro": 12.273796,
+    "per_futuro": 12.357312,
     "ve_ebitda": 7.266,
     "sector": "Healthcare",
     "empresas_parecidas": 11,
@@ -540,7 +540,7 @@
     "ve_ebitda": 26.347,
     "sector": "Healthcare",
     "empresas_parecidas": 11,
-    "per_sector": 17.559584,
+    "per_sector": 17.565939,
     "ve_ebitda_sector": 14.921,
     "per_vs_sector_pct": 48,
     "ve_ebitda_vs_sector_pct": 77
