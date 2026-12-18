@@ -1,43 +1,42 @@
 {
- "generado_utc": "2026-12-18T11:52+00:00",
+ "generado_utc": "2026-12-18T13:09+00:00",
  "ventana_horas": 24,
  "fuentes_ok": 39,
- "medios_distintos": 264,
+ "medios_distintos": 267,
  "titulares": 1410,
- "tono_mercado": 0.051,
+ "tono_mercado": 0.057,
  "tono_mercado_lectura": "neutro",
- "acuerdo_entre_medios": 0.13,
+ "acuerdo_entre_medios": 0.14,
  "tono_por_medio": {
   "Expansión": 0.02,
   "Cinco Días": 0.04,
-  "elEconomista (vía Google)": 0.06,
+  "elEconomista (vía Google)": 0.08,
   "El Confidencial": -0.1,
-  "Bolsamanía (vía Google)": 0.21,
-  "Investing España": 0.6,
-  "Europa Press Economía": 0.3,
+  "Bolsamanía (vía Google)": 0.22,
+  "Investing España": 0.2,
+  "Europa Press Economía": 0.2,
   "CNBC": -0.23,
-  "MarketWatch": -0.07,
-  "WSJ Mercados": -0.05,
-  "Reuters (vía Google)": 0.03,
-  "Bloomberg (vía Google)": 0.08,
-  "Financial Times": -0.08,
-  "New York Times Economía": 0.03,
+  "MarketWatch": 0.13,
+  "WSJ Mercados": 0.02,
+  "Reuters (vía Google)": 0.0,
+  "Bloomberg (vía Google)": 0.13,
+  "Financial Times": -0.04,
+  "New York Times Economía": 0.01,
   "BBC Economía": 0.04,
-  "The Guardian Economía": 0.33,
-  "Investing.com": -0.5,
-  "Seeking Alpha": 0.0,
-  "Les Echos (vía Google)": 0.07,
+  "Investing.com": -0.1,
+  "Seeking Alpha": -0.14,
+  "Les Echos (vía Google)": 0.05,
   "BCE (comunicados)": -0.07,
   "Reserva Federal (comunicados)": 0.05,
-  "Google Noticias: bolsa": 0.06,
-  "Google News: stock market": 0.11
+  "Google Noticias: bolsa": 0.12,
+  "Google News: stock market": 0.06
  },
  "temas": [
   {
    "tema": "Inteligencia artificial y chips",
-   "titulares": 98,
+   "titulares": 96,
    "medios": 29,
-   "tono": 0.23,
+   "tono": 0.24,
    "ejemplos": [
     {
      "titulo": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
@@ -58,10 +57,15 @@
   },
   {
    "tema": "Bancos centrales y tipos",
-   "titulares": 83,
-   "medios": 20,
-   "tono": -0.06,
+   "titulares": 84,
+   "medios": 19,
+   "tono": -0.04,
    "ejemplos": [
+    {
+     "titulo": "Euríbor hoy, 18 de diciembre: cuarta subida seguida hasta el 3,348%",
+     "medio": "Expansión",
+     "tono": 1.0
+    },
     {
      "titulo": "Lagarde aconseja a De Cos “dormir” antes de la tormenta",
      "medio": "Expansión",
@@ -71,19 +75,14 @@
      "titulo": "Euríbor hoy, 17 de diciembre: El euríbor diario incrementa de nuevo y supera el 3,33%",
      "medio": "Expansión",
      "tono": 1.0
-    },
-    {
-     "titulo": "Los líderes de la UE ratifican a De Cos como futuro presidente del BCE",
-     "medio": "Expansión",
-     "tono": 0.0
     }
    ]
   },
   {
    "tema": "Geopolítica y guerras",
-   "titulares": 67,
-   "medios": 17,
-   "tono": -0.11,
+   "titulares": 66,
+   "medios": 13,
+   "tono": -0.13,
    "ejemplos": [
     {
      "titulo": "Cómo actuar en Bolsa frente a la ola de ciberataques",
@@ -104,9 +103,9 @@
   },
   {
    "tema": "Divisas (euro/dólar)",
-   "titulares": 50,
-   "medios": 16,
-   "tono": 0.15,
+   "titulares": 48,
+   "medios": 15,
+   "tono": 0.1,
    "ejemplos": [
     {
      "titulo": "El precio del Bitcoin hoy, 18 de diciembre: el Bitcoin no logra mantener los 45.000 dólares",
@@ -127,9 +126,9 @@
   },
   {
    "tema": "Petróleo y energía",
-   "titulares": 34,
-   "medios": 16,
-   "tono": 0.11,
+   "titulares": 32,
+   "medios": 15,
+   "tono": 0.21,
    "ejemplos": [
     {
      "titulo": "El traspaso de poderes de Lagarde a Cos: energía cara, efectos de segunda ronda y nubarrones de incertidumbre",
@@ -149,10 +148,33 @@
    ]
   },
   {
+   "tema": "Inflación",
+   "titulares": 27,
+   "medios": 12,
+   "tono": -0.53,
+   "ejemplos": [
+    {
+     "titulo": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
+     "medio": "Cinco Días",
+     "tono": 0.0
+    },
+    {
+     "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+     "medio": "Cinco Días",
+     "tono": -1.0
+    },
+    {
+     "titulo": "El BCE dispara la previsión de inflación para el año que viene en la zona euro y retrasa llegar al 2% hasta 2029",
+     "medio": "elEconomista (vía Google)",
+     "tono": 0.0
+    }
+   ]
+  },
+  {
    "tema": "Resultados empresariales",
-   "titulares": 23,
-   "medios": 14,
-   "tono": 0.04,
+   "titulares": 22,
+   "medios": 13,
+   "tono": 0.0,
    "ejemplos": [
     {
      "titulo": "El nuevo CEO no logra salvar a Nike, que decepciona con sus beneficios por la caída récord de ventas en China",
@@ -172,33 +194,10 @@
    ]
   },
   {
-   "tema": "Inflación",
-   "titulares": 26,
-   "medios": 12,
-   "tono": -0.55,
-   "ejemplos": [
-    {
-     "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
-     "medio": "Cinco Días",
-     "tono": -1.0
-    },
-    {
-     "titulo": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
-     "medio": "Cinco Días",
-     "tono": 0.0
-    },
-    {
-     "titulo": "El BCE dispara la previsión de inflación para el año que viene en la zona euro y retrasa llegar al 2% hasta 2029",
-     "medio": "elEconomista (vía Google)",
-     "tono": 0.0
-    }
-   ]
-  },
-  {
    "tema": "Pánico y volatilidad",
-   "titulares": 17,
-   "medios": 14,
-   "tono": -0.51,
+   "titulares": 14,
+   "medios": 11,
+   "tono": -0.48,
    "ejemplos": [
     {
      "titulo": "¿Invertir por inercia o poner el foco en la volatilidad y los fundamentos?",
@@ -211,17 +210,17 @@
      "tono": 0.0
     },
     {
-     "titulo": "UBS presenta cuatro estrategias para navegar la volatilidad del mercado",
-     "medio": "Investing España",
+     "titulo": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+     "medio": "CNBC",
      "tono": -1.0
     }
    ]
   },
   {
    "tema": "Empleo y crecimiento",
-   "titulares": 9,
+   "titulares": 8,
    "medios": 6,
-   "tono": -0.22,
+   "tono": -0.12,
    "ejemplos": [
     {
      "titulo": "¿Empieza el mercado a descontar una recesión en Estados Unidos?",
@@ -268,8 +267,8 @@
   "itx": {
    "nombre": "Inditex",
    "grupo": "seguimiento",
-   "titulares": 31,
-   "medios": 28,
+   "titulares": 30,
+   "medios": 27,
    "tono": 0.37,
    "lectura": "muy positivo",
    "alarma_confirmada": false,
@@ -282,16 +281,16 @@
      "url": "https://www.expansion.com/mercados/2026/12/16/inditex-supera-lvmh-capitalizacion-bursatil.html"
     },
     {
+     "titulo": "Inditex supera a LVMH en Bolsa",
+     "medio": "ecommerce-news.es",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yMnZXM0hyWGNpX1VfZkJRX1VTNDFxUkNqZGt2SjJTejQzSVZydjlQT1FfSmxKYVlCaDRzUHktNElHRmRNME1DWjMtRDExNmtydUtDNE0zOG1lN1dTaXNlTlBvZFBlaDU3?oc=5"
+    },
+    {
      "titulo": "Inditex, Mercadona y Repsol son las empresas con mayor capacidad para atraer y fidelizar el Talento en España en 2026; Bayer, la mejor farmacéutica",
      "medio": "PMFarma",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOM253MmhDcmZNYy1mRUM1OG5uanljODdHYkJNUmVtcGhnci1QQnNlR0R3V09teGRwbUxTcTJKSmdfS2d0TlBHZXhVZEoxclRFcGJ0TUdSUHY0Y0p6ZUpYOEk4NlNoU3AwYndWWnJveU81M2FNNUYwbkFveEpGd0J4c2dQem1YOVdiV2FyNXk3djE2UDk4bGZNalA5dFpvNVlVZHlOdnd1MnZnRDF0SEg5UGFJc215ak5TTW9RTGcydjU1QjcxLVg2MFZOemZTWXBsYV83bl9Db2kweEQ5WlJuVlY1YWNxT3h5ZC05RFpJTnZnQlphRVRIVGgzSDJrVVJkYThGUE93TDNHYUps?oc=5"
-    },
-    {
-     "titulo": "Zara adelanta a Louis Vuitton en Bolsa: cómo Inditex ha recuperado el trono de la moda nueve años después",
-     "medio": "Negocios.com",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeFhnakhyelpURmY0YUJQaGQwR1M0RUt1RnU2T0NSRVJfdTdxNDVCQ1B4bV9yYmdWT3ZZX29ZZWdmd1VxYUFOWmIwTHVfb3l4SXhvYzNCRzByUG02cURDVnpDQjMyaTJzbzBQS0tnaVd4NFpwRDk2UnkzenhpQ2dwRkQwemdoOC16TThVSWdzRmZlS0VTVzAzMjc5NXNmMmJiR2Z0S3ZJT2p2d05FVk9VQkZlN2tXb3RBTWx5bG9yWkw0Sk5zeFIwQk9wQVNwSGlHTUk5YVI4dVJ5WFh0ekJncm9QSkTSAeoBQVVfeXFMUDAyNEVKN0VDX2pLdHRLUTdNODVfanZWTVA2M1VNVTFiajVyaDBDSzV0WUtLaG5TMnZLbE5wNTgxQkx1X1J2UDViSGJ5UmVtLUpqbzdFNEJ2cWd5cjNXak1iSHFjVDRwbUs5eVFweGdIQldFT18xa2tJektWSlE5QXlOM3NVSzZTbVhxa3cxV2FNc3VBOHdKWjNadlAwNWJIZHBvUTAzWDA2anRfZzgxSlNJUEVLa082c1c2NXBXNTRlWUVkX0hSMzFlaFhHY0sxUS05dXJtcFU2OThrWE9BYUR5MUtlZ2ZIbEVR?oc=5"
     },
     {
      "titulo": "Inditex supera a LVMH y recupera el título de mayor empresa de moda del mundo por capitalización",
@@ -304,9 +303,9 @@
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 9,
-   "medios": 8,
-   "tono": 0.11,
+   "titulares": 7,
+   "medios": 6,
+   "tono": 0.14,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -316,12 +315,6 @@
      "medio": "MarketWatch",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeDRVbHVhNWhvY0pMd2RfT3RsaVdlaHFtbkxkM1Z6Z3hFNmcwckhzV2NpSEYzRFgyMXJpb210NnlLY2d5T3l1SEFnSVFWRDFOb082YzFDMy0ybXJqQ2tETHNSZlNIY2FUMTk1Z0ROZ2daZGktS0xCaEg3UndIUEFYRTBrVVNUa0lYRTFURzY4WlF0Z3gxMG9Gem50VjNQb0REbFBBVmk0eFVGS2Y0RmUwal9JeG5Qd0xsWHhpOXFn?oc=5"
-    },
-    {
-     "titulo": "Visa, Inc. : Autonomous Research se mantiene neutral sin recomendación.",
-     "medio": "MarketScreener España",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUt2eEZfY1R1VzVTN1VVUDRUWmxway1mSjRweklWVFoxa2VDcDlKUUdrME5PLXFxN0JEZG9pTEtxZFZOTEI1dlRIZHRUd1Q1YS02OExlZ0tGZzZHYTByV3V1eUNWY1hkU05oM2dsb0RtQnBXLUpjZ1pnSW5oMkxmMlRvU3BCOFFtVGM1MzNwbUo5ZDRrNldta3I0cEM4UjY4SDFwV2daUk52U051Tm9QSHdtME5Zbks5cnVmcVBIdw?oc=5"
     },
     {
      "titulo": "Visa nombra a Gustavo Turquia como nuevo gerente general para Colombia",
@@ -334,30 +327,30 @@
      "medio": "Nasdaq",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUlV1NjA3TnRGYTBBWGpyemlkc2xYcWtXVXZKM1ZOOXNBd3pKcmJDU0I2RDlKLUJuVFNuX3NKWWVZM2xXcjhLaEhzcGpDaFVPWVY2Wml5cngxa1Vhdk0zRE9USkN5SUNnNUpMbEhaVzdrM2lmWnVCRVJqU1o1dnNTdXp2alpEaUNtc0ZMUFBESVFTV2JYSEhETXd3?oc=5"
+    },
+    {
+     "titulo": "Visa Investors Asked to Vote to Protect Shareholder Proposal Rights",
+     "medio": "National Legal and Policy Center",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjctQ3BxcUxydkl6c0xJTFRTT19rckFEbmNzMFplamllLWJ1b2FnUEF4Vk1nTkk4N1RQaWtucExhQzdSUDNKM292OW9OQjlNRlh3NUl4RHEwMW56eHZVOThqUVpMaV9lTVVwSUVCN3cwSkdMVVdfQXlkSUx6ZWtnYXBqYUVKZ1BFaFZaOFJtZWw?oc=5"
     }
    ]
   },
   "ai": {
    "nombre": "Air Liquide",
    "grupo": "vigilancia",
-   "titulares": 15,
-   "medios": 14,
-   "tono": 0.07,
-   "lectura": "neutro",
+   "titulares": 11,
+   "medios": 11,
+   "tono": 0.18,
+   "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
     {
-     "titulo": "Una caída de actividad en la planta de Air Liquide provoca una densa columna de humo negro en el entorno de la refinería",
-     "medio": "La Voz de Galicia",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQczYxaW0wSnFmUTA5RGtrc2dnTExpYlVCMVk1bEJXRVN5V1dRT0piM2t3dkJhUmxINDZlOHBXMHAxZFJHVkZCSkxNQWxCUnhDVlY5VlI5aHlvd1hzSUpzMlZDXzBJa1hoWmFMYkQwOVl5dVVkWkx4RGRvdVVobHJNY283VHdLa2VkY1c2clUzR1ZiT1BCTHVvLVJFNldzbmpqV00tZk1yQlIzbWd5ZzdZMDJTWm5jRkYzLVFQaDFXODlqUHdBVlNNdi1IM1l4bnE1dXVoVHZZdmY0emZzM1ZBR3MxRFhpSE5YUGVWODl1bzdxbXk2bzQ0RUxNeGNwM2ZxTmNsbGM0b9IBowJBVV95cUxNcTZXNXFuUU10Y3IyVUdJMUw4M0ZldXE2WS1ibHpZRlNxODRkenBUcmtMU2dxd1lBRmpKNy1QV1RpTWtlQWlQcGliOE8yUF9HRlNMT2FtcWlwUlluZDVmay1Ea3lzM2VzQnM1TUhMd3hQQ1FUSUwyRWY2XzJrSFo4NDJFa1dTOUFFMnZTNVZBVUtZOEpVSEpPQmFUTTF3U1VhbHpDZzFiQjFlTUUzR0QtN3N0TC1CVk5meERoeUJRRmtIS1R2XzNwbG90WG9jdjhITXVqOWpmbDAxUjM0VXBQd01JOHdFU2pLeVB1eUpwcmZGdjE4cVUzYTlEUTI4bmpFOVAxVFRlMVktTGRTbEp3QUZLWk1XV0k3RzN4TjhMT3pXdkk?oc=5"
-    },
-    {
-     "titulo": "Tantalum CVD Precursors Market Forecast Points Higher Toward 2035 on Rising Wafer Starts - News and Statistics",
-     "medio": "IndexBox",
+     "titulo": "French green hydrogen producer Lhyfe raises an extra €15m as it brings on new Belgian investor",
+     "medio": "Hydrogen Insight",
      "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMU80Z0lvRkZDZ1Zkc1RCeXo2SUd3dU11NUpTcEkyX00yalpOQTRjTk82U3NzMzlPOVQ4M2E0Y1RrZ0QzZXZ1OUg2SmZrVUNuMFM0bkdnNnlIQjlLVUt0S0RRM2dhbU94WExuRlA2bVV1eGxjeDZPYWZKUVNfeHN3TENUSllhSTRmSl8zQk5uTWNxemh1OW05YzVKNmk0aGxCQ011MVpXWkJnODJhM1RGcVFvdE5IOGp0bmtKWXVveVNibV8xLUE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOazBHeWVKaU1Ib2VoR1ptRGpmVDREOXloZ3RZak5RT1pLYnZNWkxKeWFYMlkySHg4NVpPNWFYTUQ5NkdLTlRuZjBkXzZiTWZaQ0xUUndqdGo2eExwbVl2XzRPRHNKRUtrWXZVLVRxdGZtMEI1ZXlRNnBZXzVpS0Z1NzJJNDVqVUo3OFl2S1lRNFhoTTFvbFhVYlU0MjFzcm96a1h5Z3g3MjJQUDZ3U2w4TTdRakVXVHRqY0tBMVdXbG0xbll2SHFKTFZDT2x3c2hoSU5KY1dvR25Gc0ZneEtweFJB?oc=5"
     },
     {
      "titulo": "Air Liquide stock signs long-term gas deal for Australian steel mill",
@@ -370,15 +363,21 @@
      "medio": "La Región",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdFZFaVcyb1VBRnp4SnEwOTg0M2xPdkRzSFotb3dyd3Z2SEhfSFY4Qko5dlFJRmdiQUY3TE5jQUktR01hdlpOT3huTjlncnAtb2k1RDg3RGstbmZ6VDhnaWxkOXhqQmF0TnRtSDFMN2ZGdHJzaTNHYzQzZlRocVFoa2hUeDNndC1pMk1hYXE4NlpyU0NCelVjNkdDa2pqaHpW?oc=5"
+    },
+    {
+     "titulo": "Francia ayuda a Kazajistán a descarbonizar su economía basada en fósiles",
+     "medio": "Euronews.com",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0l6TkJpeGFOck9SbWZXOHJidEFabXBYa19CWEpKdGc5VEdpZjczT2JPS0h0MG1NQnpBdzc4c2dYUmhDNk5kLVhaSGZtOFFyVzE0dG9oS000T28zRE5scmVNWWRBOGVDX0pCQXR5WE5acDgyOHFWMEJXLTBOZGtMX0ZBX1hsSkJGcjFrcFpubkNocWlyUWI2Y2sxMzBPTHRabENKa19PbTV0VUk?oc=5"
     }
    ]
   },
   "asml": {
    "nombre": "ASML",
    "grupo": "vigilancia",
-   "titulares": 39,
-   "medios": 23,
-   "tono": 0.08,
+   "titulares": 35,
+   "medios": 20,
+   "tono": 0.11,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -402,20 +401,20 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VaENNQmFPc3piRE03b0pyU0QxZEZfMzl3WW1yOHdsSjlCOWdBaUYxQjNWSjBRNHhJbmd6dmRSOVV1OU1MT2lEbk1DdE1aSmhieGdWRWxpckxpNzQ1cFFFbTBqVHN6OHZRY0dWWQ?oc=5"
     },
     {
-     "titulo": "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
-     "medio": "TradingView",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPd1RsWU5wVkFnVG9NZUY2dFUwUHdUbmljY2tlN01jOXAwUm9OZWUzdjlqazBPbGpDVmlVR0hmdFJIUFhTSlBwdDNZRXp4QWo4UXdra20waXJUUTk5NGk1bTRjQ05nRUduT3hJQ3BwakV2WTRBSFQtU3ZJTUE2WGdYckhCaVROcUNHRUdHYkhfYjFfUGhGb2gxQjNrNUVHR0RUUGd0Wk5DeFdlcGpVOGdwdUh0T25YVlMwMHd3UXRLYktMcE5VU1hqWVpYY0FMRkFnelhKUkxsdVN4Q2hTOVhPY2xOTUtQcURxSE1TNnJmMW5sOUVLOHFyaUNsYXVzUDJwRmc?oc=5"
+     "titulo": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
+     "medio": "Yahoo Finance",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWUwM01NSzhjTldwZmRYVnlLNnFlRENpOEVLcUVIalA4NTMwd01DYXcwckFyWG1IRkM3cnpOTkUyOXVmWGhDNm1tbXM2X3lOMTRJUG9EaC1BeUlLYmJ5S0hwU3hCT1lhZXpvODh0TWIzQlZJQUxKMVYxWlVRWHc1ZkdqakQ3VU1lZThEcFdFeUUxdC1QRnhzM3E4bW1raHc?oc=5"
     }
    ]
   },
   "unp": {
    "nombre": "Union Pacific",
    "grupo": "vigilancia",
-   "titulares": 38,
-   "medios": 30,
-   "tono": 0.08,
-   "lectura": "positivo",
+   "titulares": 40,
+   "medios": 31,
+   "tono": 0.07,
+   "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -432,23 +431,23 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1JhYVgxbWpGSElxaU5faXNIX0dhc2lRZ1lrUnYzc1pDd0ZpWGFEU3NnenRBVU9BbWxmSzNIdDZVakl5Z1FvaC02aGNZQlJ4YTBvYTVmVmktcll1c1NRUzhPdlZ0R0MtZF9JRTdWWkNjUUU4T2tkLWpzWlM5UHFnNmV6UkVzQlNock9DZl9CTGJBTDRBeF9LeWpwd00wcTJDVWMwWUxHd1ZyYTFNclJvX01oVl85UUdLQU9EQ25LZnVNdFlI?oc=5"
     },
     {
-     "titulo": "Genoa-Hugo/Karval vs. Flagler: Colorado High School Boys Basketball, Dec. 18, 2026",
-     "medio": "CHSAA",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNjdYaWNpTzZYSXVLSW5meEswVXdkTDBRMWU5dGdpMVdoSnlLLTJsVFJER3AyWDQ5VHNLSEdnRWVZTXpsYy1mWTQ3VlZzcFhUUmZIdmxZcVJWLVREU003cU9qMXo2MXhWVEk3TklFcWNLUmVoS3lwNXpTZVNpR2VjcTUxZDEta2dfQm1tMHQ2OWxxZzA?oc=5"
-    },
-    {
      "titulo": "Genoa-Hugo/Karval vs. Flagler: Colorado High School Girls Basketball, Dec. 18, 2026",
      "medio": "CHSAA",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0JWT0pxcmppTHlvZ08ycXBrV3p4MG5ZV19NU0p4TmNCWDFQYUd5NUphdGFVTlNpbVdKQ3lyN3BBTFBsU2pVTW56OVRScHBtd0IzVGVxeklkSWd4N0JDMTYzWGduaE53V2U1TkZlbUJDdVBaV0VydDRTbjk3UWFqM2ZVVlQ4cHVzQ1VRek9LYzVrcmRI?oc=5"
+    },
+    {
+     "titulo": "Genoa-Hugo/Karval vs. Flagler: Colorado High School Boys Basketball, Dec. 18, 2026",
+     "medio": "CHSAA",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNjdYaWNpTzZYSXVLSW5meEswVXdkTDBRMWU5dGdpMVdoSnlLLTJsVFJER3AyWDQ5VHNLSEdnRWVZTXpsYy1mWTQ3VlZzcFhUUmZIdmxZcVJWLVREU003cU9qMXo2MXhWVEk3TklFcWNLUmVoS3lwNXpTZVNpR2VjcTUxZDEta2dfQm1tMHQ2OWxxZzA?oc=5"
     }
    ]
   },
   "novo": {
    "nombre": "Novo Nordisk",
    "grupo": "vigilancia",
-   "titulares": 96,
+   "titulares": 98,
    "medios": 77,
    "tono": 0.45,
    "lectura": "muy positivo",
@@ -456,16 +455,16 @@
    "alarmas": [],
    "ejemplos": [
     {
-     "titulo": "Novo Nordisk logra la aprobación de la FDA para CagriSema, su combinación de semaglutida y cagrilintida",
-     "medio": "ConSalud",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX1JLUzdHNW9sWklsVG5UMmd4TGVQZ2UtRDcwLXFFc2kyLWlEaGgyMVBMREJkejg3ZGh1Y0xOM21NbWJQR1hqT2FBUWNlQU5EdjRjWlg4RVRwV3EyTGlyR3Y0dXBjeTJYNFBFQ3hBR19lTDN0YTJWaGp6dEoyamctUkF5ckRTaEwtZUNQZzhpa0dFUTY0LXpGaHdLRzk4S3FSRDl0OHVwV3dRSHJDZDBfNDdtbkRldGNBSWZVWEZxUUhETjNwMU9JSUoxa1h1dEhJQkJxM29JNy1MMXVid3lRMlJhYWNnMFhf?oc=5"
-    },
-    {
      "titulo": "¿Por qué sube hoy la acción de Novo Nordisk?",
      "medio": "Investing.com España",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSDJfeV8wbUs0Y0hDbWpTam5zM1hnX2Y2eTJXSnd4cU5PdFdYaTlSQklVOFpOd3JtRC1WcUJDOWJCYzVsU2RCNmNnb05CTE51a2RIekN0c1BEbWNlS29Pa3JVOHQ4aTRtbEo1QVQ0OTJpYmkxZnAwMjlJSU5hQkxDWkVMU0lTTWkwalFYNTA4SmFPeTkxbzFiNGFIS3h0Rkh1aFRmYnhn?oc=5"
+    },
+    {
+     "titulo": "Novo Nordisk logra la aprobación de la FDA para CagriSema, su combinación de semaglutida y cagrilintida",
+     "medio": "ConSalud",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX1JLUzdHNW9sWklsVG5UMmd4TGVQZ2UtRDcwLXFFc2kyLWlEaGgyMVBMREJkejg3ZGh1Y0xOM21NbWJQR1hqT2FBUWNlQU5EdjRjWlg4RVRwV3EyTGlyR3Y0dXBjeTJYNFBFQ3hBR19lTDN0YTJWaGp6dEoyamctUkF5ckRTaEwtZUNQZzhpa0dFUTY0LXpGaHdLRzk4S3FSRDl0OHVwV3dRSHJDZDBfNDdtbkRldGNBSWZVWEZxUUhETjNwMU9JSUoxa1h1dEhJQkJxM29JNy1MMXVid3lRMlJhYWNnMFhf?oc=5"
     },
     {
      "titulo": "Las bolsas europeas se mantienen estables mientras los inversionistas asimilan la decisión del BCE; Novo Nordisk sube",
@@ -484,9 +483,9 @@
   "tte": {
    "nombre": "TotalEnergies",
    "grupo": "vigilancia",
-   "titulares": 79,
-   "medios": 51,
-   "tono": 0.16,
+   "titulares": 85,
+   "medios": 55,
+   "tono": 0.2,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
    "alarmas": [
@@ -530,9 +529,9 @@
   "lly": {
    "nombre": "Eli Lilly",
    "grupo": "vigilancia",
-   "titulares": 52,
-   "medios": 42,
-   "tono": 0.35,
+   "titulares": 60,
+   "medios": 48,
+   "tono": 0.3,
    "lectura": "muy positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -566,63 +565,63 @@
  },
  "importantes": [
   {
-   "titulo": "Novo Nordisk Shares Gain on U.S. Approval of Next-Generation Weight-Loss Drug",
-   "medios": [
-    "ABC News - Breaking News, Latest News and Videos",
-    "Benzinga",
-    "Mugglehead Investment Magazine",
-    "NBC News",
-    "STAT",
-    "StreetInsider",
-    "The News International",
-    "WSJ"
-   ],
-   "n_medios": 12,
-   "tono": 0.46,
-   "alarma": false,
-   "importancia": 39,
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOFdjQkpacEhlVmhVT1FTcUNTV1hBWk1RNFFVc3dvdmJKemk1ZmZ1UTB4RDdMa3RSRHc0X01hSlVFVnE0TmRINkV5YmFkZl9DRlI3QU4wWGkyN2FSWUs1WmtBa0gyVlFqR29YeE5DR1VFMEpURFEzQzdYZUl5c2ZuQ21WSkpsREtoTnNSVzMzQTlIR1VGQnlHeU0wbDBMSnNaTUVDb2V4eXltYTZmUUlTVmk2elhQZnhfV0NR?oc=5"
-  },
-  {
    "titulo": "Novo gets US approval for next-gen obesity drug in race with Lilly",
    "medios": [
-    "AD HOC NEWS",
     "Bloomberg",
     "Business Standard",
     "BusinessLine",
     "EMJ",
-    "Financial Times",
+    "Health and Me",
     "Investing.com",
-    "Korea JoongAng Daily"
+    "Korea JoongAng Daily",
+    "MLQ.ai"
    ],
-   "n_medios": 12,
-   "tono": 1.0,
+   "n_medios": 15,
+   "tono": 0.93,
    "alarma": false,
-   "importancia": 38,
+   "importancia": 47,
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5"
   },
   {
-   "titulo": "Novo Nordisk Receives FDA Approval for Glemway Obesity Treatment Ahead of January 2027 Launch",
+   "titulo": "Novo Nordisk Shares Gain on U.S. Approval of Next-Generation Weight-Loss Drug",
    "medios": [
-    "Informat.ro",
-    "Peradaban.id",
-    "Pluang",
-    "TradingView",
-    "Yahoo Finance",
-    "cwibc.co.id",
+    "ABC News - Breaking News, Latest News and Videos",
+    "Benzinga",
+    "NBC News",
+    "NewsBytes",
+    "STAT",
+    "StreetInsider",
+    "WSJ",
     "marketscreener.com"
    ],
-   "n_medios": 7,
-   "tono": 0.25,
+   "n_medios": 9,
+   "tono": 0.44,
    "alarma": false,
-   "importancia": 24,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU04xX09nZl9qMkdVX1phM1N4bDNkTkY0RjhuWlkyOGJ1LTFSNkNBLTl1ZF9TZXlxOE8yTl9yMXQyRlVBbHFVTDBXejk4dlROWUQ3eExyZlo2X0FvQWNpVEltdUZyeTZ6ZFBaMkhveVdJQXkxZjVhd2JpMkNmRk9tT0hRdnZoUW5tNXJaaWM2X1Y5MjMxLS10U2pJUQ?oc=5"
+   "importancia": 29,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOFdjQkpacEhlVmhVT1FTcUNTV1hBWk1RNFFVc3dvdmJKemk1ZmZ1UTB4RDdMa3RSRHc0X01hSlVFVnE0TmRINkV5YmFkZl9DRlI3QU4wWGkyN2FSWUs1WmtBa0gyVlFqR29YeE5DR1VFMEpURFEzQzdYZUl5c2ZuQ21WSkpsREtoTnNSVzMzQTlIR1VGQnlHeU0wbDBMSnNaTUVDb2V4eXltYTZmUUlTVmk2elhQZnhfV0NR?oc=5"
+  },
+  {
+   "titulo": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+   "medios": [
+    "CompressorTECH²",
+    "Data Portuaria",
+    "Investing.com",
+    "Reuters",
+    "TotalEnergies.com",
+    "WSJ Mercados",
+    "World Oil"
+   ],
+   "n_medios": 7,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 23,
+   "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main"
   },
   {
    "titulo": "FDA approves Novo Nordisk’s two-in-one weight-loss shot",
    "medios": [
-    "BeritaJejaring.co.id",
-    "Demokratis.co.id",
+    "Blockonomi",
+    "Free Press Journal",
     "NBC News",
     "The Motley Fool",
     "The San Joaquin Valley Sun",
@@ -636,20 +635,20 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTy1KckVid3QzT3VieWFtLXVIZUFhc0kzcklwcE1IRC1EZlJPTkdPRlVYcjEzaC1aQ3F2TEh5S0ZhQk9xNmpVQm50MElUQk9yTS15UXJ6SURPZ000ZGE4alpNeXhCVXlGa3dRaXRsTTVGekllelZVVzUySDlxU2t2Z1o3Mm4?oc=5"
   },
   {
-   "titulo": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+   "titulo": "Novo Nordisk's Glemway Sales Consensus Forecast Looks Reasonable -- Market Talk",
    "medios": [
-    "CompressorTECH²",
-    "Data Portuaria",
-    "Reuters",
-    "TotalEnergies.com",
-    "WSJ Mercados",
-    "World Oil"
+    "Informat.ro",
+    "Moomoo",
+    "Peradaban.id",
+    "Pluang",
+    "Voice of Healthcare",
+    "cwibc.co.id"
    ],
    "n_medios": 6,
    "tono": 0.0,
    "alarma": false,
-   "importancia": 20,
-   "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main"
+   "importancia": 21,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZEg3REpwQUt0ZzVQd0JVNVRMc2pzWFJwWGwxQTQwX0p1U0RzekNna1BWLTJEM19NWWZkUDU1ekhaWThKekZsN2psRVJ4SWhsLUpVdHFDWTYyaVhNSXpUbXFFNWJ2bUFPTG1tTzE3LW1pZUtfSmNLVjdmSklsRWctbzdZaWx5QllXQldOaEk2Z1ZQTUVYT3YwQVA0S1VoTFhMSEZlX2ExS3Aza3B2dUZ2T3l4dmRQdw?oc=5"
   },
   {
    "titulo": "Shearwater wins additional 4D seismic work for TotalEnergies offshore Angola",
@@ -686,22 +685,65 @@
    "titulo": "US FDA approves Novo Nordisk’s Glemway for long-term weight management",
    "medios": [
     "Express Pharma",
-    "Health and Me",
-    "Livemint",
-    "Securities.io"
+    "Peradaban.id",
+    "Securities.io",
+    "cwibc.co.id",
+    "kalkine.co.uk"
+   ],
+   "n_medios": 5,
+   "tono": 0.2,
+   "alarma": false,
+   "importancia": 17,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHR0b0FHQlh2OTZncGc1YUZiTkpQdTl5YTUyRmUxb3F0T0VtNzhOdUVpQUI4V0gyUmNzNEltRlVCM3o0NTF1WU8tSnp3TnY0WTN5YkZfajRLSkk4T3phS0pVOGxiQnp2RnJtM0g3RXBlU3piSTMtZzNKUms2blVfa1dJbGdSejZHZlJLSlFRYXItUkY1cGg4U2pqVklCR0xp?oc=5"
+  },
+  {
+   "titulo": "Novo Nordisk contraataca con un nuevo medicamento contra la obesidad",
+   "medios": [
+    "Informat.ro",
+    "MarketScreener España",
+    "Telemundo",
+    "XTB.com"
    ],
    "n_medios": 4,
-   "tono": 0.5,
+   "tono": -0.25,
    "alarma": false,
    "importancia": 14,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHR0b0FHQlh2OTZncGc1YUZiTkpQdTl5YTUyRmUxb3F0T0VtNzhOdUVpQUI4V0gyUmNzNEltRlVCM3o0NTF1WU8tSnp3TnY0WTN5YkZfajRLSkk4T3phS0pVOGxiQnp2RnJtM0g3RXBlU3piSTMtZzNKUms2blVfa1dJbGdSejZHZlJLSlFRYXItUkY1cGg4U2pqVklCR0xp?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMldUdUw0ckh2RlZRSmFoY0NIa09MM2Z1bHByLTdpLVMtQ0VMRERHTlAtcjlyUGdtaE1PWUJpY2t5NTNFWEMtdmgzODRwYXdtamFfX2hRZ1JpWDJVZXZZRkVva1NhNGg2dk13aWhQalRXYmp0Rkx3MTFndUFnbHZzRHZXakViNURvbnJBUUsxeVE2OEdkTHRzaklIT2ZqeVd0a1N0d0lVcV9RM3VDazZQag?oc=5"
+  },
+  {
+   "titulo": "Eli Lilly to build drug discovery AI agents with Edison Scientific",
+   "medios": [
+    "Digg",
+    "FirstWord Pharma",
+    "The Pharma Letter",
+    "marketscreener.com"
+   ],
+   "n_medios": 4,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 14,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0YTZaRnpEeVlXYzhMcHRCQ05od0U4cTVNVmg0UGJUZzF2Uk9temtXMUhYaFJyS1JlSXRrREg1N0p2M1JEb1YwUXVRbTdQVGwtcTBn?oc=5"
+  },
+  {
+   "titulo": "Economía/Bolsa.- El Ibex 35 recupera los 18.900 puntos (+0,41%) en la última 'cuádruple hora bruja' del año",
+   "medios": [
+    "Bolsamanía (vía Google)",
+    "El Boletín",
+    "El Periódico",
+    "Europa Press Economía"
+   ],
+   "n_medios": 4,
+   "tono": -0.2,
+   "alarma": false,
+   "importancia": 13,
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN3RYWGNYS2lQNFpIZnFhMkdrOUl6Q2dXYWlWSDZ2RHIyTnNKcTZNX1VaeTVTVUo5Q1l3RS16YVBoX0JKZnVKb0RzUEZ3TERuRTFXUVRKUnU4M2hrbTltSGNzaVFDOXYyZjNlY0I0bFVoekVDdDBlMzNtXzhVNHhyNXlFeGpvY1ltSUx4OVhCZDdRRmtBazVlTjZpekx4VDBzbW5xQjJ6c2NGb2R1V1MwOENETmVJcGR0UGNQVnVwVzNhZVRwaHY0SnRrZ3RVVlE0RlhLb29uUzZqYXBYTzNVZU5DZ1FhR2pxeVREV2J30gHzAUFVX3lxTFBCYzc3WVNNV3Y1R1JneDhRR2wzLUdNZnVValV4cTBtNGUxTnRIM3lObHhxMHhSNFd0XzZRM0QyUWY0d25sbUdIbVBQcnctOEJYZUdJRnF1a0dPT2FJenliaHhZT25oTEI0YzQ3by1CclhDdnVKSTRPNTlzRFFDR3lNdXFOVnlYalV3LUVXbmZjNDZwOTJzRm5VZENJU1VZREVic1l5R0ZlWmI3SDQ1RVhtekxpekl3S1h1Qk9icjMyS0tIUXBNbTd4THpJX1kxdzJ5Z3h3NFpRRmJUaDFGUG5ZUU1kOWJLSG56LU00R1VWS1lKOA?oc=5"
   },
   {
    "titulo": "Inditex supera a LVMH en capitalización bursátil",
    "medios": [
     "Expansión",
-    "La Gaceta de la Iberosfera",
-    "Merca2.es"
+    "Merca2.es",
+    "ecommerce-news.es"
    ],
    "n_medios": 3,
    "tono": 1.0,
@@ -710,82 +752,43 @@
    "url": "https://www.expansion.com/mercados/2026/12/16/inditex-supera-lvmh-capitalizacion-bursatil.html"
   },
   {
-   "titulo": "¿Por qué sube hoy la acción de Wayfair?",
+   "titulo": "Novo Nordisk obtiene la aprobación de la FDA para una inyección de pérdida de peso de nueva generación.",
    "medios": [
-    "Investing España",
-    "Investing.com España",
-    "Investing.com México - Finanzas, Bolsa y Forex"
-   ],
-   "n_medios": 3,
-   "tono": 1.0,
-   "alarma": false,
-   "importancia": 12,
-   "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-wayfair-93CH-3970031"
-  },
-  {
-   "titulo": "Novo Nordisk contraataca con un nuevo medicamento contra la obesidad",
-   "medios": [
-    "Informat.ro",
     "MarketScreener España",
-    "XTB.com"
+    "Quartz",
+    "재경일보"
    ],
    "n_medios": 3,
    "tono": 0.0,
    "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMldUdUw0ckh2RlZRSmFoY0NIa09MM2Z1bHByLTdpLVMtQ0VMRERHTlAtcjlyUGdtaE1PWUJpY2t5NTNFWEMtdmgzODRwYXdtamFfX2hRZ1JpWDJVZXZZRkVva1NhNGg2dk13aWhQalRXYmp0Rkx3MTFndUFnbHZzRHZXakViNURvbnJBUUsxeVE2OEdkTHRzaklIT2ZqeVd0a1N0d0lVcV9RM3VDazZQag?oc=5"
+   "importancia": 12,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXVXbHIzNVNOb3I1V3A2X0U4TF9Bd1ZlSUNQMTF4d1JiUnExNjhaNXdaUHozdV9rb1I1aE1YanBlcDc1ZkRNLVFrZWthVEc1QWJGbHE1U2dPUFdPbWJsSk1SM0lSN2dJLXZTRENjNGxTeWNjZGdHWTM1TkxFTlY3V0x1OVpPSUE?oc=5"
   },
   {
-   "titulo": "Novo Nordisk wins FDA approval for first GLP-1-amylin obesity drug",
+   "titulo": "Novo Nordisk Receives FDA Approval for Glemway Obesity Treatment Ahead of January 2027 Launch",
    "medios": [
+    "TradingView",
+    "Yahoo Finance",
+    "marketscreener.com"
+   ],
+   "n_medios": 3,
+   "tono": 0.67,
+   "alarma": false,
+   "importancia": 11,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU04xX09nZl9qMkdVX1phM1N4bDNkTkY0RjhuWlkyOGJ1LTFSNkNBLTl1ZF9TZXlxOE8yTl9yMXQyRlVBbHFVTDBXejk4dlROWUQ3eExyZlo2X0FvQWNpVEltdUZyeTZ6ZFBaMkhveVdJQXkxZjVhd2JpMkNmRk9tT0hRdnZoUW5tNXJaaWM2X1Y5MjMxLS10U2pJUQ?oc=5"
+  },
+  {
+   "titulo": "Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly",
+   "medios": [
+    "Financial Times",
     "Simply Wall St",
-    "UCapital",
     "더파마뉴스"
    ],
    "n_medios": 3,
    "tono": 1.0,
    "alarma": false,
    "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkQzJqMUM2M2ptSi1zRmNaWHFnUlNLYTAwT3RuMm1QSmFLRlI5ODF6UzRXSS05YW5KUC1FbUtXMS1wMjdmazAyUEpTZFRPajJnUm9nUGtOR05QNTR3d3J0U1FGWmljbUNDLVZHVTlCSnByV0VHNWR5QS1KSDhPdw?oc=5"
-  },
-  {
-   "titulo": "Glemway Approved: What the New Novo Nordisk Weight Loss Shot Costs and Does",
-   "medios": [
-    "Around Prague",
-    "Nacionale",
-    "PRESS Insider"
-   ],
-   "n_medios": 3,
-   "tono": 1.0,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3dHc0JpdVFNRmJyQVc2NVEwZER5YnVuTDdvX0xmZ3pjR1liQlVXMWZjdVo5RkFKQUNoRVh1RHRMQnRvbmlXaFhUblJ0S242bE00TjNDTmo3QXd1MzlqUmNBWDZPYlhMNllpaTlyekp1a0RjbHFTTFF3SUItYXVaOHVCbkppRGNFbGZrNmhmdjM1RHJuUEpLN0Z1emg0MEtQTk5ZSUJTcTVjSlcyT3c?oc=5"
-  },
-  {
-   "titulo": "Novo shares rise after US approves new weight-loss drug",
-   "medios": [
-    "NewsBytes",
-    "Newsmax",
-    "The Copenhagen Post"
-   ],
-   "n_medios": 3,
-   "tono": 0.33,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaXBUQmFsdVFwSU02czNNMFZvOWU5VUJQbkktaV9IVnpCZU1la0VPWkFFdmxfSlIzNF9Cc2lsYnEyOURaZzBncHREbGs3dE5yY1BnbzRwQm5GMV8zd0xsMm5xUXJRcmZ4ZU54NGhQNnVRVDlRbzVFckcxQ0ZCVkhqdnBuZk01Y2VITUhkS1pXbTdNSkRSYWhMcnctalludUtfM2c?oc=5"
-  },
-  {
-   "titulo": "TotalEnergies y ExxonMobil aprueban una inversión en Papua LNG para impulsar su negocio de gas",
-   "medios": [
-    "Benzinga España",
-    "El Periódico de la Energía",
-    "MarketScreener España"
-   ],
-   "n_medios": 3,
-   "tono": 0.33,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZG5ObmFRVGpzaFNuOE5WOHJUcmZGRHJZSkg3S1pFOW5ueWpTdHVJX29seXJReXlHcmRKOXNZVVlldWFSamR1dzNvaXU1M1d6c1I4czFIMHJ1ZWlTOC1jRWtROGRpMjdwNUpyVVNGUkJCMERkUjUyQUlWczFRZHRuWFRoMmxMay1KZzNONDhWYmV4OTUtempiZ1Y2c25FR0FnZ0pPMXpyNA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFNBWmF5S3VjRDR2Y2NGUWtXTGhGQ3RYM3dDRDFqX2ZYTEdTR3BRMF9ucXlqR3RKMXo3TTlPcTJrZThzbkNJdFVtNWdnLU1wQkpzM0szUGpxVy1rLWdvLUQ4c2VTRGQ1QVAxRnBsWVNHU24zcGljQVBCdHFYU3BvMk5waGM?oc=5"
   }
  ],
  "fuentes": [
@@ -797,12 +800,12 @@
   {
    "nombre": "Cinco Días",
    "ok": true,
-   "titulares_24h": 94
+   "titulares_24h": 93
   },
   {
    "nombre": "elEconomista (vía Google)",
    "ok": true,
-   "titulares_24h": 56
+   "titulares_24h": 52
   },
   {
    "nombre": "El Confidencial",
@@ -812,7 +815,7 @@
   {
    "nombre": "Bolsamanía (vía Google)",
    "ok": true,
-   "titulares_24h": 91
+   "titulares_24h": 88
   },
   {
    "nombre": "Investing España",
@@ -867,7 +870,7 @@
   {
    "nombre": "The Guardian Economía",
    "ok": true,
-   "titulares_24h": 3
+   "titulares_24h": 2
   },
   {
    "nombre": "Investing.com",
@@ -902,12 +905,12 @@
   {
    "nombre": "Google News: stock market",
    "ok": true,
-   "titulares_24h": 98
+   "titulares_24h": 99
   },
   {
    "nombre": "Google Noticias: Inditex",
    "ok": true,
-   "titulares_24h": 19
+   "titulares_24h": 18
   },
   {
    "nombre": "Google News: Inditex",
@@ -917,32 +920,32 @@
   {
    "nombre": "Google Noticias: Visa Inc",
    "ok": true,
-   "titulares_24h": 4
+   "titulares_24h": 3
   },
   {
    "nombre": "Google News: Visa Inc",
    "ok": true,
-   "titulares_24h": 19
+   "titulares_24h": 18
   },
   {
    "nombre": "Google Noticias: Air Liquide",
    "ok": true,
-   "titulares_24h": 6
+   "titulares_24h": 3
   },
   {
    "nombre": "Google News: Air Liquide",
    "ok": true,
-   "titulares_24h": 9
+   "titulares_24h": 8
   },
   {
    "nombre": "Google Noticias: ASML",
    "ok": true,
-   "titulares_24h": 7
+   "titulares_24h": 6
   },
   {
    "nombre": "Google News: ASML",
    "ok": true,
-   "titulares_24h": 37
+   "titulares_24h": 31
   },
   {
    "nombre": "Google Noticias: Union Pacific",
@@ -952,12 +955,12 @@
   {
    "nombre": "Google News: Union Pacific",
    "ok": true,
-   "titulares_24h": 38
+   "titulares_24h": 39
   },
   {
    "nombre": "Google Noticias: Novo Nordisk",
    "ok": true,
-   "titulares_24h": 15
+   "titulares_24h": 17
   },
   {
    "nombre": "Google News: Novo Nordisk",
@@ -972,7 +975,7 @@
   {
    "nombre": "Google News: TotalEnergies",
    "ok": true,
-   "titulares_24h": 69
+   "titulares_24h": 77
   },
   {
    "nombre": "Google Noticias: Eli Lilly",
@@ -982,7 +985,7 @@
   {
    "nombre": "Google News: Eli Lilly",
    "ok": true,
-   "titulares_24h": 49
+   "titulares_24h": 56
   }
  ],
  "aviso": "Tono automático de titulares (-1 muy negativo, +1 muy positivo) con diccionario financiero. Es un termómetro, no una orden: la interpretación la hace el informe."
