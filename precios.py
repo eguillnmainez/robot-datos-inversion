@@ -68,7 +68,18 @@ def main():
             # segunda fuente (12-dic): si Tradegate y Yahoo no cuadran, se avisa para comprobar (no se cambia el precio)
             p2, hora2 = yahoo(v["yahoo"])
             moneda = "EUR" if v["yahoo"].endswith((".DE", ".AS", ".PA", ".MC", ".MI", ".CO")) else ("USD" if "." not in v["yahoo"] else None)
-            if v["yahoo"].endswith(".CO"):
+            # 17-dic: por la tarde la bolsa europea ya ha cerrado y Tradegate sigue al valor en EE. UU.; entonces se compara
+            # con su ADR en Nueva York (1 ADR = 1 acción en estos tres), no con el cierre de Ámsterdam o París
+            adr = {"asml": "ASML", "novo": "NVO", "tte": "TTE"}.get(v["id"])
+            try:
+                viejo = hora2 and (AHORA - dt.datetime.fromisoformat(hora2)).total_seconds() > 45 * 60
+            except Exception:
+                viejo = False
+            if adr and viejo:
+                pa, ha = yahoo(adr)
+                if pa and ha:
+                    p2, hora2, moneda = pa, ha, "USD"
+            if v["yahoo"].endswith(".CO") and moneda != "USD":
                 moneda = "DKK"  # 15-dic: coronas danesas con el cambio EUR/DKK de Yahoo
             if p2 and moneda and fx.get(moneda):
                 p2 = p2 / fx[moneda]

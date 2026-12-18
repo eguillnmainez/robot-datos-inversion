@@ -177,6 +177,8 @@ def analizar(tk, nombre):
     cons["recomendacion"] = {"strong_buy": "compra fuerte", "buy": "comprar", "hold": "mantener", "underperform": "peor que el mercado", "sell": "vender"}.get(info.get("recommendationKey"), info.get("recommendationKey"))
     cons["potencial_pct"] = round((cons["objetivo_medio_eur"] / precio_eur - 1) * 100, 1) if cons["objetivo_medio_eur"] and precio_eur else None
     cons["valor_frente_a_objetivo_pct"] = round((base / cons["objetivo_medio_eur"] - 1) * 100) if base and cons["objetivo_medio_eur"] else None
+    if est and est >= 5 and cons["valor_frente_a_objetivo_pct"] is not None and cons["valor_frente_a_objetivo_pct"] > 25:
+        est = 4   # prudencia: nuestro valor es mucho más alto que el que ven los analistas
     if cons["potencial_pct"] is not None and abs(cons["potencial_pct"]) > 60:   # suele ser un objetivo en otra moneda (p. ej. el ADR en dólares)
         cons = {"analistas": cons["analistas"], "recomendacion": cons["recomendacion"], "aviso": "precio objetivo descartado: no cuadra con el precio (probablemente en otra moneda)"}
     mult = {"per_futuro": _f(info.get("forwardPE")), "ve_ebitda": _f(info.get("enterpriseToEbitda")), "sector": info.get("sector")}
