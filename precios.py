@@ -13,7 +13,8 @@ def _num(x):
         return None
     if isinstance(x, (int, float)):
         return float(x)
-    s = str(x).strip()
+    # Tradegate usa espacio como separador de miles ("1 344,20"): quitarlo antes de convertir
+    s = str(x).strip().replace(" ", "").replace("\u00a0", "").replace("\u202f", "")
     try:
         return float(s.replace(".", "").replace(",", ".")) if "," in s else float(s)
     except Exception:

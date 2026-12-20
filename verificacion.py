@@ -140,8 +140,10 @@ ISIN = {
 def _num_de(x):
     if isinstance(x, (int, float)):
         return float(x)
+    # Tradegate usa espacio como separador de miles ("1 344,20"): quitarlo antes de convertir
+    s = str(x).strip().replace(" ", "").replace("\u00a0", "").replace("\u202f", "")
     try:
-        return float(str(x).replace(".", "").replace(",", ".")) if "," in str(x) else float(x)
+        return float(s.replace(".", "").replace(",", ".")) if "," in s else float(s)
     except Exception:
         return None
 

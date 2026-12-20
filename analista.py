@@ -159,6 +159,10 @@ def analizar(tk, nombre):
         g = _f(info.get("earningsGrowth")) or _f(info.get("revenueGrowth")) or 0.05
     g = max(-0.02, min(0.20, g))
     fos, fos_txt = foso(roic[:4], wacc, margenes[:4])
+    # 19-dic: las petroleras no tienen foso ancho aunque sus años buenos lo parezcan: su rentabilidad depende del precio
+    # del crudo, no de una ventaja propia (criterio Morningstar: TotalEnergies, Shell o Repsol no tienen foso ancho)
+    if fos == "ancho" and info.get("sector") == "Energy":
+        fos, fos_txt = "estrecho", fos_txt.replace(", y márgenes estables", "") + "; rebajado a estrecho porque sus beneficios dependen del precio del petróleo"
     hist = t.history(period="1y")["Close"].dropna()
     vol = float(hist.pct_change().std() * (252 ** 0.5)) if len(hist) > 50 else 0.3
     vb = (max(benef[:4]) - min(benef[:4])) / abs(sum(benef[:4]) / len(benef[:4])) if len(benef) >= 3 and sum(benef[:4]) else 0.5
