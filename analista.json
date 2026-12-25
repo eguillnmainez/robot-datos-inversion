@@ -1,19 +1,19 @@
 {
- "generado_utc": "2026-12-24T07:20+00:00",
+ "generado_utc": "2026-12-25T07:20+00:00",
  "metodo": "Ficha de analista para cada acción que se sigue (16-dic-2026), con los métodos de los grandes analistas:\n1) Valor razonable por flujos de caja descontados en 3 etapas, como Morningstar: 5 años de previsión con el crecimiento\n   que esperan los analistas, una etapa en la que la ventaja competitiva se va gastando (1 año sin foso, 7 con foso\n   estrecho, 12 con foso ancho) y un valor final que crece como la economía. Coste del capital por bloques\n   (rentabilidad real 6,5-7 % + inflación 2-2,5 % + riesgo propio por beta).\n2) Foso (ventaja competitiva): rentabilidad sobre el capital (ROIC) frente a su coste, años seguidos, y márgenes estables.\n3) Incertidumbre (baja / media / alta / muy alta) según volatilidad y lo que varían sus beneficios; fija el margen de\n   seguridad que se pide para comprar (Morningstar: 20 / 30 / 40 / 50 %).\n4) Múltiplos frente a su sector (PER futuro y valor empresa/EBITDA frente a la mediana de empresas parecidas): es lo que\n   usan el 94 % de los informes de bancos (Ben-David y Chinco, 2024).\n5) Consenso de analistas: precio objetivo medio, alto y bajo, número de analistas y recomendación.\n6) Escenarios pesimista / base / optimista.\nTodo en euros. Escribe analista.json. Es información para decidir, no una orden de compra.",
  "estrellas_que_son": "5 = precio muy por debajo del valor razonable (margen de seguridad completo); 3 = precio justo; 1 = muy por encima. Como Morningstar.",
  "fichas": {
   "itx": {
    "nombre": "Inditex",
    "ticker": "ITX.MC",
-   "precio_eur": 59.44,
+   "precio_eur": 59.7,
    "valor_razonable_eur": 63.65,
    "escenarios_eur": {
     "pesimista": 37.14,
     "base": 63.65,
     "optimista": 98.44
    },
-   "precio_entre_valor": 0.93,
+   "precio_entre_valor": 0.94,
    "estrellas": 3,
    "fiable": true,
    "flujo_normalizado": false,
@@ -56,32 +56,32 @@
     "objetivo_bajo_eur": 41.5,
     "analistas": 24,
     "recomendacion": "comprar",
-    "potencial_pct": 7.0,
+    "potencial_pct": 6.6,
     "valor_frente_a_objetivo_pct": 0
    },
    "multiplos": {
-    "per_futuro": 25.081438,
-    "ve_ebitda": 18.14,
+    "per_futuro": 25.191149,
+    "ve_ebitda": 18.222,
     "sector": "Consumer Cyclical",
     "empresas_parecidas": 7,
-    "per_sector": 21.129927,
-    "ve_ebitda_sector": 15.774,
+    "per_sector": 21.193045,
+    "ve_ebitda_sector": 15.814,
     "per_vs_sector_pct": 19,
     "ve_ebitda_vs_sector_pct": 15
    },
-   "resumen": "a precio justo (0,93 veces su valor razonable, foso ancho, incertidumbre alta); PER futuro +19 % frente a su sector; los analistas le ven 7,0 % de recorrido"
+   "resumen": "a precio justo (0,94 veces su valor razonable, foso ancho, incertidumbre alta); PER futuro +19 % frente a su sector; los analistas le ven 6,6 % de recorrido"
   },
   "v": {
    "nombre": "Visa",
    "ticker": "V",
-   "precio_eur": 412.2,
-   "valor_razonable_eur": 577.67,
+   "precio_eur": 417.7,
+   "valor_razonable_eur": 571.74,
    "escenarios_eur": {
-    "pesimista": 297.75,
-    "base": 577.67,
-    "optimista": 961.42
+    "pesimista": 295.34,
+    "base": 571.74,
+    "optimista": 950.45
    },
-   "precio_entre_valor": 0.71,
+   "precio_entre_valor": 0.73,
    "estrellas": 4,
    "fiable": true,
    "flujo_normalizado": false,
@@ -90,9 +90,9 @@
    "foso_por_que": "rentabilidad sobre el capital del 33 % todos los años (4), muy por encima de su coste (8,0 %), y márgenes estables",
    "incertidumbre": "media",
    "margen_pedido_pct": 30,
-   "comprar_por_debajo_de_eur": 404.37,
+   "comprar_por_debajo_de_eur": 400.22,
    "supuestos": {
-    "crecimiento_5a_pct": 14.1,
+    "crecimiento_5a_pct": 14.0,
     "coste_capital_pct": 8.02,
     "beta": 0.768,
     "flujo_caja_libre_medio": 22057000000,
@@ -119,37 +119,37 @@
     }
    },
    "consenso": {
-    "objetivo_medio_eur": 430.71,
-    "objetivo_alto_eur": 467.6,
-    "objetivo_bajo_eur": 334.8,
+    "objetivo_medio_eur": 431.94,
+    "objetivo_alto_eur": 466.8,
+    "objetivo_bajo_eur": 334.23,
     "analistas": 38,
     "recomendacion": "compra fuerte",
-    "potencial_pct": 4.5,
-    "valor_frente_a_objetivo_pct": 34
+    "potencial_pct": 3.4,
+    "valor_frente_a_objetivo_pct": 32
    },
    "multiplos": {
-    "per_futuro": 25.699318,
-    "ve_ebitda": 25.648,
+    "per_futuro": 26.087059,
+    "ve_ebitda": 26.03,
     "sector": "Financial Services",
     "empresas_parecidas": 1,
-    "per_sector": 29.03994,
-    "ve_ebitda_sector": 26.058,
+    "per_sector": 29.562632,
+    "ve_ebitda_sector": 26.516,
     "per_vs_sector_pct": -12,
     "ve_ebitda_vs_sector_pct": -2
    },
-   "resumen": "barata frente a su valor (0,71 veces su valor razonable, foso ancho, incertidumbre media); PER futuro -12 % frente a su sector; los analistas le ven 4,5 % de recorrido"
+   "resumen": "barata frente a su valor (0,73 veces su valor razonable, foso ancho, incertidumbre media); PER futuro -12 % frente a su sector; los analistas le ven 3,4 % de recorrido"
   },
   "ai": {
    "nombre": "Air Liquide",
    "ticker": "AI.PA",
-   "precio_eur": 184.88,
-   "valor_razonable_eur": 169.13,
+   "precio_eur": 186.0,
+   "valor_razonable_eur": 169.06,
    "escenarios_eur": {
-    "pesimista": 90.71,
-    "base": 169.13,
-    "optimista": 277.42
+    "pesimista": 90.68,
+    "base": 169.06,
+    "optimista": 277.3
    },
-   "precio_entre_valor": 1.09,
+   "precio_entre_valor": 1.1,
    "estrellas": 3,
    "fiable": true,
    "flujo_normalizado": false,
@@ -158,7 +158,7 @@
    "foso_por_que": "rentabilidad sobre el capital del 9 % frente a un coste del 7,2 % en 4 de 4 años",
    "incertidumbre": "media",
    "margen_pedido_pct": 30,
-   "comprar_por_debajo_de_eur": 118.39,
+   "comprar_por_debajo_de_eur": 118.34,
    "supuestos": {
     "crecimiento_5a_pct": 12.1,
     "coste_capital_pct": 7.22,
@@ -192,32 +192,32 @@
     "objetivo_bajo_eur": 172.0,
     "analistas": 20,
     "recomendacion": "compra fuerte",
-    "potencial_pct": 10.9,
+    "potencial_pct": 10.3,
     "valor_frente_a_objetivo_pct": -18
    },
    "multiplos": {
-    "per_futuro": 25.819824,
-    "ve_ebitda": 17.524,
+    "per_futuro": 25.976238,
+    "ve_ebitda": 17.618,
     "sector": "Basic Materials",
     "empresas_parecidas": 2,
-    "per_sector": 25.802462,
+    "per_sector": 25.983952,
     "ve_ebitda_sector": 18.693,
     "per_vs_sector_pct": 0,
     "ve_ebitda_vs_sector_pct": -6
    },
-   "resumen": "a precio justo (1,09 veces su valor razonable, foso estrecho, incertidumbre media); PER futuro +0 % frente a su sector; los analistas le ven 10,9 % de recorrido"
+   "resumen": "a precio justo (1,10 veces su valor razonable, foso estrecho, incertidumbre media); PER futuro +0 % frente a su sector; los analistas le ven 10,3 % de recorrido"
   },
   "asml": {
    "nombre": "ASML",
    "ticker": "ASML.AS",
-   "precio_eur": 1262.2,
+   "precio_eur": 1271.8,
    "valor_razonable_eur": 1432.17,
    "escenarios_eur": {
     "pesimista": 742.0,
     "base": 1432.17,
     "optimista": 2338.98
    },
-   "precio_entre_valor": 0.88,
+   "precio_entre_valor": 0.89,
    "estrellas": 3,
    "fiable": true,
    "flujo_normalizado": false,
@@ -260,12 +260,12 @@
     "objetivo_bajo_eur": 1288.0,
     "analistas": 33,
     "recomendacion": "compra fuerte",
-    "potencial_pct": 57.6,
+    "potencial_pct": 56.4,
     "valor_frente_a_objetivo_pct": -28
    },
    "multiplos": {
-    "per_futuro": 22.133455,
-    "ve_ebitda": 29.218,
+    "per_futuro": 22.3018,
+    "ve_ebitda": 29.445,
     "sector": "Technology",
     "empresas_parecidas": 0,
     "per_sector": null,
@@ -273,17 +273,17 @@
     "per_vs_sector_pct": null,
     "ve_ebitda_vs_sector_pct": null
    },
-   "resumen": "a precio justo (0,88 veces su valor razonable, foso ancho, incertidumbre muy alta); los analistas le ven 57,6 % de recorrido"
+   "resumen": "a precio justo (0,89 veces su valor razonable, foso ancho, incertidumbre muy alta); los analistas le ven 56,4 % de recorrido"
   },
   "unp": {
    "nombre": "Union Pacific",
    "ticker": "UNP",
-   "precio_eur": 270.18,
-   "valor_razonable_eur": 263.32,
+   "precio_eur": 270.84,
+   "valor_razonable_eur": 262.71,
    "escenarios_eur": {
-    "pesimista": 126.06,
-    "base": 263.32,
-    "optimista": 449.67
+    "pesimista": 125.77,
+    "base": 262.71,
+    "optimista": 448.59
    },
    "precio_entre_valor": 1.03,
    "estrellas": 3,
@@ -294,10 +294,10 @@
    "foso_por_que": "rentabilidad sobre el capital del 16 % todos los años (4), muy por encima de su coste (7,7 %), y márgenes estables",
    "incertidumbre": "media",
    "margen_pedido_pct": 30,
-   "comprar_por_debajo_de_eur": 184.33,
+   "comprar_por_debajo_de_eur": 183.9,
    "supuestos": {
     "crecimiento_5a_pct": 9.7,
-    "coste_capital_pct": 7.67,
+    "coste_capital_pct": 7.68,
     "beta": 0.842,
     "flujo_caja_libre_medio": 5499000000,
     "moneda_cuentas": "USD",
@@ -323,25 +323,25 @@
     }
    },
    "consenso": {
-    "objetivo_medio_eur": 311.19,
-    "objetivo_alto_eur": 350.7,
-    "objetivo_bajo_eur": 239.41,
+    "objetivo_medio_eur": 310.66,
+    "objetivo_alto_eur": 350.1,
+    "objetivo_bajo_eur": 239.0,
     "analistas": 24,
     "recomendacion": "comprar",
-    "potencial_pct": 15.2,
+    "potencial_pct": 14.7,
     "valor_frente_a_objetivo_pct": -15
    },
    "multiplos": {
-    "per_futuro": 19.960396,
-    "ve_ebitda": 15.037,
+    "per_futuro": 20.043306,
+    "ve_ebitda": 15.091,
     "sector": "Industrials",
     "empresas_parecidas": 10,
-    "per_sector": 21.355589,
-    "ve_ebitda_sector": 18.079,
-    "per_vs_sector_pct": -7,
+    "per_sector": 21.291687,
+    "ve_ebitda_sector": 18.143,
+    "per_vs_sector_pct": -6,
     "ve_ebitda_vs_sector_pct": -17
    },
-   "resumen": "a precio justo (1,03 veces su valor razonable, foso ancho, incertidumbre media); PER futuro -7 % frente a su sector; los analistas le ven 15,2 % de recorrido"
+   "resumen": "a precio justo (1,03 veces su valor razonable, foso ancho, incertidumbre media); PER futuro -6 % frente a su sector; los analistas le ven 14,7 % de recorrido"
   },
   "novo": {
    "nombre": "Novo Nordisk",
@@ -404,8 +404,8 @@
     "ve_ebitda": 7.139,
     "sector": "Healthcare",
     "empresas_parecidas": 11,
-    "per_sector": 20.479454,
-    "ve_ebitda_sector": 18.351,
+    "per_sector": 20.485907,
+    "ve_ebitda_sector": 18.456,
     "per_vs_sector_pct": -41,
     "ve_ebitda_vs_sector_pct": -61
    },
@@ -414,12 +414,12 @@
   "tte": {
    "nombre": "TotalEnergies",
    "ticker": "TTE.PA",
-   "precio_eur": 79.03,
-   "valor_razonable_eur": 104.61,
+   "precio_eur": 78.89,
+   "valor_razonable_eur": 104.45,
    "escenarios_eur": {
-    "pesimista": 67.98,
-    "base": 104.61,
-    "optimista": 149.33
+    "pesimista": 67.88,
+    "base": 104.45,
+    "optimista": 149.12
    },
    "precio_entre_valor": 0.76,
    "estrellas": 4,
@@ -430,7 +430,7 @@
    "foso_por_que": "rentabilidad sobre el capital del 16 % todos los años (4), muy por encima de su coste (6,9 %); rebajado a estrecho porque sus beneficios dependen del precio del petróleo",
    "incertidumbre": "alta",
    "margen_pedido_pct": 40,
-   "comprar_por_debajo_de_eur": 62.76,
+   "comprar_por_debajo_de_eur": 62.67,
    "supuestos": {
     "crecimiento_5a_pct": -2.0,
     "coste_capital_pct": 6.88,
@@ -459,17 +459,17 @@
     }
    },
    "consenso": {
-    "objetivo_medio_eur": 93.87,
-    "objetivo_alto_eur": 101.61,
-    "objetivo_bajo_eur": 82.33,
+    "objetivo_medio_eur": 93.71,
+    "objetivo_alto_eur": 101.43,
+    "objetivo_bajo_eur": 82.19,
     "analistas": 22,
     "recomendacion": "comprar",
     "potencial_pct": 18.8,
     "valor_frente_a_objetivo_pct": 11
    },
    "multiplos": {
-    "per_futuro": 7.5626726,
-    "ve_ebitda": 4.197,
+    "per_futuro": 7.5492754,
+    "ve_ebitda": 4.19,
     "sector": "Energy",
     "empresas_parecidas": 0,
     "per_sector": null,
@@ -482,14 +482,14 @@
   "lly": {
    "nombre": "Eli Lilly",
    "ticker": "LLY",
-   "precio_eur": 1243.1,
-   "valor_razonable_eur": 1153.08,
+   "precio_eur": 1260.18,
+   "valor_razonable_eur": 1150.68,
    "escenarios_eur": {
-    "pesimista": 578.04,
-    "base": 1153.08,
-    "optimista": 2010.88
+    "pesimista": 576.88,
+    "base": 1150.68,
+    "optimista": 2006.57
    },
-   "precio_entre_valor": 1.08,
+   "precio_entre_valor": 1.1,
    "estrellas": 3,
    "fiable": true,
    "flujo_normalizado": true,
@@ -498,7 +498,7 @@
    "foso_por_que": "rentabilidad sobre el capital del 26 % frente a un coste del 7,4 % en 4 de 4 años",
    "incertidumbre": "muy alta",
    "margen_pedido_pct": 50,
-   "comprar_por_debajo_de_eur": 576.54,
+   "comprar_por_debajo_de_eur": 575.34,
    "supuestos": {
     "crecimiento_5a_pct": 20.0,
     "coste_capital_pct": 7.4,
@@ -527,25 +527,25 @@
     }
    },
    "consenso": {
-    "objetivo_medio_eur": 1432.19,
-    "objetivo_alto_eur": 1678.68,
-    "objetivo_bajo_eur": 897.79,
+    "objetivo_medio_eur": 1429.74,
+    "objetivo_alto_eur": 1675.81,
+    "objetivo_bajo_eur": 896.26,
     "analistas": 30,
     "recomendacion": "comprar",
-    "potencial_pct": 15.2,
-    "valor_frente_a_objetivo_pct": -19
+    "potencial_pct": 13.5,
+    "valor_frente_a_objetivo_pct": -20
    },
    "multiplos": {
-    "per_futuro": 26.11986,
-    "ve_ebitda": 26.428,
+    "per_futuro": 26.524265,
+    "ve_ebitda": 26.823,
     "sector": "Healthcare",
     "empresas_parecidas": 11,
-    "per_sector": 17.908566,
-    "ve_ebitda_sector": 14.87,
-    "per_vs_sector_pct": 46,
-    "ve_ebitda_vs_sector_pct": 78
+    "per_sector": 18.024366,
+    "ve_ebitda_sector": 14.874,
+    "per_vs_sector_pct": 47,
+    "ve_ebitda_vs_sector_pct": 80
    },
-   "resumen": "a precio justo (1,08 veces su valor razonable, foso estrecho, incertidumbre muy alta); PER futuro +46 % frente a su sector; los analistas le ven 15,2 % de recorrido"
+   "resumen": "a precio justo (1,10 veces su valor razonable, foso estrecho, incertidumbre muy alta); PER futuro +47 % frente a su sector; los analistas le ven 13,5 % de recorrido"
   }
  }
 }
