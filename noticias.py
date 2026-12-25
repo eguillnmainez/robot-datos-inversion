@@ -41,18 +41,18 @@ POS = """sube subid alza alcist record maximo gana ganancia beneficio mejora mej
 impuls crece crecimiento optimis compra eleva elevan recupera rebot fuerte solido acuerdo logra acelera convence
 rally surge soar jump gain gains beat beats record high upgrade upgraded raises raised strong growth rebound
 outperform bullish optimism profit profits boost tops recovery deal approval approved hausse progresse
-breakthrough buyback recompra rise rises rising rose resiste conquista""".split()
+breakthrough buyback recompra rise rises rising rose resiste conquista ganador""".split()
 NEG = """baja bajad cae caida desplom hund pierde perdida perdidas recorta recorte rebaja rebajan peor bajist
 minimo alerta riesgo crisis temor miedo incertidumbre guerra arancel sancion multa investigacion fraude
 dimite despid quiebra impago recesion inflacion desacelera debil volatil tension conflicto
 fall falls fell drop drops plunge plunges slump tumble tumbles loss losses miss misses cut cuts downgrade
 downgraded warning warns weak fear fears risk risks crisis recession inflation tariff tariffs war sanction
 probe lawsuit fraud default layoffs bearish selloff sell-off slowdown baisse chute recul
-descien desciend retroced deterior frena amenaz congel restriccion correccion correction slid slump lag sacud ciberataq curb tighten""".split()
+descien desciend retroced deterior frena amenaz congel restriccion correccion correction slid slump lag sacud ciberataq curb tighten perdedor slip slips slipped""".split()
 # 8-dic: raices cortas en ingles que daban falsos aciertos (war-ner, high-er, miss-ion, deal-er, bate-rias...):
 # solo cuentan como palabra entera o con terminaciones normales
 CORTAS = {"war", "cut", "cuts", "miss", "deal", "high", "gain", "gains", "beat", "beats", "fall", "drop", "loss", "risk",
-          "fear", "weak", "jump", "soar", "tops", "bate", "slid", "probe", "rally", "surge", "boost", "lag", "curb", "rise", "rose"}
+          "fear", "weak", "jump", "slip", "soar", "tops", "bate", "slid", "probe", "rally", "surge", "boost", "lag", "curb", "rise", "rose"}
 SUFIJOS = ("", "s", "es", "ed", "ing", "n", "en", "ped", "ping", "ting", "ning", "est", "ged", "ging")
 # frases que cambian el sentido de sus palabras sueltas: se puntuan como frase y se quitan antes de mirar palabras
 FRASES = {"weight loss": 0, "weight-loss": 0, "perdida de peso": 0, "rate hike": -1, "rate hikes": -1, "subida de tipos": -1,
@@ -61,7 +61,9 @@ FRASES = {"weight loss": 0, "weight-loss": 0, "perdida de peso": 0, "rate hike":
           "a la baja": -1, "pone en alerta": -1, "en alerta": -1,
           # 15-dic: "gestión de riesgos" es un producto, no un riesgo; las alianzas son buena noticia
           "gestion de riesgos": 0, "gestion del riesgo": 0, "risk management": 0, "risk-management": 0,
-          "alianza con": 1, "se alia con": 1, "partnership with": 1, "partners with": 1}
+          "alianza con": 1, "se alia con": 1, "partnership with": 1, "partners with": 1,
+          # 20-dic (revisión semanal de titulares): "high school" no es un máximo; buenas/malas noticias
+          "high school": 0, "great news": 1, "good news": 1, "buenas noticias": 1, "bad news": -1, "malas noticias": -1}
 HISTORICO = "noticias_historico_v2.csv"
 NEGACION = {"no", "sin", "not", "no.", "never", "nunca"}
 
@@ -96,10 +98,17 @@ BUSQUEDA = {"itx": "Inditex", "v": "Visa Inc", "ai": "Air Liquide", "asml": "ASM
             "novo": "Novo Nordisk", "tte": "TotalEnergies", "lly": "Eli Lilly"}
 
 
-BASURA = re.compile(r"\b(call|put) \(|Stock Price, News, Quote|Interactive Stock Chart|Mejores Cuotas|Listado de noticias para la categor|Composition Indices|[A-Z]{1,5}\d{6}[CP]\d{8}")
+BASURA = re.compile(r"\b(call|put) \(|Stock Price, News, Quote|Interactive Stock Chart|Mejores Cuotas|Listado de noticias para la categor|Composition Indices|Stock Price & Latest News|Historique Actions|Acciones e informaci|Options Chain|[A-Z]{1,5}\d{6}[CP]\d{8}")
 # nombres que también son palabras corrientes: el titular debe nombrarlos y no hablar de otra cosa (11-dic: "visa" de inmigración)
-REQUIERE = {"v": re.compile(r"(?i)\bvisa\b")}
-EXCLUIR = {"v": re.compile(r"(?i)visa (rules|requirements|applications?|holders?|policy|policies|fees?|ban|waiver|free|on arrival|system|scheme|route|sponsor)|\bvisas\b|passport|immigra|inmigra|schengen|golden visa|visado|work visa|student visa|h-1b|travel ban|asylum")}
+REQUIERE = {"v": re.compile(r"(?i)\bvisa\b"),
+            # 20-dic: la búsqueda de Google traía baloncesto de instituto (Burlington) y fútbol africano patrocinado por TotalEnergies
+            "unp": re.compile(r"(?i)union pacific|\bunp\b|\brail|railroad|ferrocarril|norfolk southern|bnsf|\bcsx\b"),
+            "tte": re.compile(r"(?i)total ?energies|\btte\b|\btotal\b|eacop|hoima|mozambique lng"),
+            "lly": re.compile(r"(?i)lilly|zepbound|mounjaro|orforglipron|retatrutide|\blly\b")}
+EXCLUIR = {"v": re.compile(r"(?i)visa (rules|requirements|applications?|holders?|policy|policies|fees?|ban|waiver|free|on arrival|system|scheme|route|sponsor)|\bvisas\b|passport|immigra|inmigra|schengen|golden visa|visado|work visa|student visa|h-1b|travel ban|asylum"),
+           "unp": re.compile(r"(?i)basketball|baloncesto|football|high school|soccer|volleyball"),
+           "tte": re.compile(r"(?i)\bCAF\b|confederation cup|champions league|afcon|copa africana|football|soccer|f[uú]tbol"),
+           "lly": re.compile(r"(?!x)x")}
 
 
 def norm(s):
