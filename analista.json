@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-25T07:20+00:00",
+ "generado_utc": "2026-12-28T07:41+00:00",
  "metodo": "Ficha de analista para cada acción que se sigue (16-dic-2026), con los métodos de los grandes analistas:\n1) Valor razonable por flujos de caja descontados en 3 etapas, como Morningstar: 5 años de previsión con el crecimiento\n   que esperan los analistas, una etapa en la que la ventaja competitiva se va gastando (1 año sin foso, 7 con foso\n   estrecho, 12 con foso ancho) y un valor final que crece como la economía. Coste del capital por bloques\n   (rentabilidad real 6,5-7 % + inflación 2-2,5 % + riesgo propio por beta).\n2) Foso (ventaja competitiva): rentabilidad sobre el capital (ROIC) frente a su coste, años seguidos, y márgenes estables.\n3) Incertidumbre (baja / media / alta / muy alta) según volatilidad y lo que varían sus beneficios; fija el margen de\n   seguridad que se pide para comprar (Morningstar: 20 / 30 / 40 / 50 %).\n4) Múltiplos frente a su sector (PER futuro y valor empresa/EBITDA frente a la mediana de empresas parecidas): es lo que\n   usan el 94 % de los informes de bancos (Ben-David y Chinco, 2024).\n5) Consenso de analistas: precio objetivo medio, alto y bajo, número de analistas y recomendación.\n6) Escenarios pesimista / base / optimista.\nTodo en euros. Escribe analista.json. Es información para decidir, no una orden de compra.",
  "estrellas_que_son": "5 = precio muy por debajo del valor razonable (margen de seguridad completo); 3 = precio justo; 1 = muy por encima. Como Morningstar.",
  "fichas": {
@@ -74,12 +74,12 @@
   "v": {
    "nombre": "Visa",
    "ticker": "V",
-   "precio_eur": 417.7,
-   "valor_razonable_eur": 571.74,
+   "precio_eur": 418.64,
+   "valor_razonable_eur": 573.03,
    "escenarios_eur": {
-    "pesimista": 295.34,
-    "base": 571.74,
-    "optimista": 950.45
+    "pesimista": 296.0,
+    "base": 573.03,
+    "optimista": 952.58
    },
    "precio_entre_valor": 0.73,
    "estrellas": 4,
@@ -90,7 +90,7 @@
    "foso_por_que": "rentabilidad sobre el capital del 33 % todos los años (4), muy por encima de su coste (8,0 %), y márgenes estables",
    "incertidumbre": "media",
    "margen_pedido_pct": 30,
-   "comprar_por_debajo_de_eur": 400.22,
+   "comprar_por_debajo_de_eur": 401.12,
    "supuestos": {
     "crecimiento_5a_pct": 14.0,
     "coste_capital_pct": 8.02,
@@ -119,9 +119,9 @@
     }
    },
    "consenso": {
-    "objetivo_medio_eur": 431.94,
-    "objetivo_alto_eur": 466.8,
-    "objetivo_bajo_eur": 334.23,
+    "objetivo_medio_eur": 432.91,
+    "objetivo_alto_eur": 467.85,
+    "objetivo_bajo_eur": 334.98,
     "analistas": 38,
     "recomendacion": "compra fuerte",
     "potencial_pct": 3.4,
@@ -278,12 +278,12 @@
   "unp": {
    "nombre": "Union Pacific",
    "ticker": "UNP",
-   "precio_eur": 270.84,
-   "valor_razonable_eur": 262.71,
+   "precio_eur": 271.45,
+   "valor_razonable_eur": 263.3,
    "escenarios_eur": {
-    "pesimista": 125.77,
-    "base": 262.71,
-    "optimista": 448.59
+    "pesimista": 126.05,
+    "base": 263.3,
+    "optimista": 449.6
    },
    "precio_entre_valor": 1.03,
    "estrellas": 3,
@@ -294,7 +294,7 @@
    "foso_por_que": "rentabilidad sobre el capital del 16 % todos los años (4), muy por encima de su coste (7,7 %), y márgenes estables",
    "incertidumbre": "media",
    "margen_pedido_pct": 30,
-   "comprar_por_debajo_de_eur": 183.9,
+   "comprar_por_debajo_de_eur": 184.31,
    "supuestos": {
     "crecimiento_5a_pct": 9.7,
     "coste_capital_pct": 7.68,
@@ -323,9 +323,9 @@
     }
    },
    "consenso": {
-    "objetivo_medio_eur": 310.66,
-    "objetivo_alto_eur": 350.1,
-    "objetivo_bajo_eur": 239.0,
+    "objetivo_medio_eur": 311.35,
+    "objetivo_alto_eur": 350.89,
+    "objetivo_bajo_eur": 239.54,
     "analistas": 24,
     "recomendacion": "comprar",
     "potencial_pct": 14.7,
@@ -415,13 +415,13 @@
    "nombre": "TotalEnergies",
    "ticker": "TTE.PA",
    "precio_eur": 78.89,
-   "valor_razonable_eur": 104.45,
+   "valor_razonable_eur": 104.69,
    "escenarios_eur": {
-    "pesimista": 67.88,
-    "base": 104.45,
-    "optimista": 149.12
+    "pesimista": 68.03,
+    "base": 104.69,
+    "optimista": 149.45
    },
-   "precio_entre_valor": 0.76,
+   "precio_entre_valor": 0.75,
    "estrellas": 4,
    "fiable": true,
    "flujo_normalizado": false,
@@ -430,7 +430,7 @@
    "foso_por_que": "rentabilidad sobre el capital del 16 % todos los años (4), muy por encima de su coste (6,9 %); rebajado a estrecho porque sus beneficios dependen del precio del petróleo",
    "incertidumbre": "alta",
    "margen_pedido_pct": 40,
-   "comprar_por_debajo_de_eur": 62.67,
+   "comprar_por_debajo_de_eur": 62.81,
    "supuestos": {
     "crecimiento_5a_pct": -2.0,
     "coste_capital_pct": 6.88,
@@ -459,12 +459,12 @@
     }
    },
    "consenso": {
-    "objetivo_medio_eur": 93.71,
-    "objetivo_alto_eur": 101.43,
-    "objetivo_bajo_eur": 82.19,
+    "objetivo_medio_eur": 93.94,
+    "objetivo_alto_eur": 101.68,
+    "objetivo_bajo_eur": 82.39,
     "analistas": 22,
     "recomendacion": "comprar",
-    "potencial_pct": 18.8,
+    "potencial_pct": 19.1,
     "valor_frente_a_objetivo_pct": 11
    },
    "multiplos": {
@@ -477,17 +477,17 @@
     "per_vs_sector_pct": null,
     "ve_ebitda_vs_sector_pct": null
    },
-   "resumen": "barata frente a su valor (0,76 veces su valor razonable, foso estrecho, incertidumbre alta); los analistas le ven 18,8 % de recorrido"
+   "resumen": "barata frente a su valor (0,75 veces su valor razonable, foso estrecho, incertidumbre alta); los analistas le ven 19,1 % de recorrido"
   },
   "lly": {
    "nombre": "Eli Lilly",
    "ticker": "LLY",
-   "precio_eur": 1260.18,
-   "valor_razonable_eur": 1150.68,
+   "precio_eur": 1263.02,
+   "valor_razonable_eur": 1153.26,
    "escenarios_eur": {
-    "pesimista": 576.88,
-    "base": 1150.68,
-    "optimista": 2006.57
+    "pesimista": 578.18,
+    "base": 1153.26,
+    "optimista": 2011.09
    },
    "precio_entre_valor": 1.1,
    "estrellas": 3,
@@ -498,7 +498,7 @@
    "foso_por_que": "rentabilidad sobre el capital del 26 % frente a un coste del 7,4 % en 4 de 4 años",
    "incertidumbre": "muy alta",
    "margen_pedido_pct": 50,
-   "comprar_por_debajo_de_eur": 575.34,
+   "comprar_por_debajo_de_eur": 576.63,
    "supuestos": {
     "crecimiento_5a_pct": 20.0,
     "coste_capital_pct": 7.4,
@@ -527,9 +527,9 @@
     }
    },
    "consenso": {
-    "objetivo_medio_eur": 1429.74,
-    "objetivo_alto_eur": 1675.81,
-    "objetivo_bajo_eur": 896.26,
+    "objetivo_medio_eur": 1432.96,
+    "objetivo_alto_eur": 1679.58,
+    "objetivo_bajo_eur": 898.27,
     "analistas": 30,
     "recomendacion": "comprar",
     "potencial_pct": 13.5,
