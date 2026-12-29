@@ -1,41 +1,40 @@
 {
- "generado_utc": "2026-12-29T08:16+00:00",
+ "generado_utc": "2026-12-29T09:14+00:00",
  "ventana_horas": 24,
- "fuentes_ok": 39,
- "medios_distintos": 205,
- "titulares": 1126,
- "tono_mercado": -0.001,
+ "fuentes_ok": 38,
+ "medios_distintos": 200,
+ "titulares": 1030,
+ "tono_mercado": 0.026,
  "tono_mercado_lectura": "neutro",
- "acuerdo_entre_medios": 0.05,
+ "acuerdo_entre_medios": 0.25,
  "tono_por_medio": {
   "Expansión": 0.1,
-  "Cinco Días": 0.06,
+  "Cinco Días": 0.07,
   "elEconomista (vía Google)": -0.04,
   "El Confidencial": 0.0,
-  "Investing España": -0.1,
-  "Europa Press Economía": 0.17,
+  "Investing España": 0.6,
+  "Europa Press Economía": 0.37,
   "CNBC": -0.37,
   "MarketWatch": -0.5,
   "WSJ Mercados": -0.02,
   "Reuters (vía Google)": 0.08,
-  "Bloomberg (vía Google)": -0.07,
   "Financial Times": 0.12,
   "New York Times Economía": -0.02,
   "BBC Economía": 0.0,
-  "Investing.com": 0.0,
-  "Seeking Alpha": 0.29,
-  "Les Echos (vía Google)": 0.02,
+  "Investing.com": 0.2,
+  "Seeking Alpha": 0.0,
+  "Les Echos (vía Google)": 0.04,
   "BCE (comunicados)": -0.07,
   "Reserva Federal (comunicados)": 0.05,
-  "Google Noticias: bolsa": -0.02,
-  "Google News: stock market": 0.01
+  "Google Noticias: bolsa": 0.07,
+  "Google News: stock market": -0.03
  },
  "temas": [
   {
    "tema": "Geopolítica y guerras",
-   "titulares": 125,
-   "medios": 36,
-   "tono": -0.13,
+   "titulares": 100,
+   "medios": 32,
+   "tono": -0.05,
    "ejemplos": [
     {
      "titulo": "El dólar roza máximos del año tras el ataque a Cuba",
@@ -56,9 +55,9 @@
   },
   {
    "tema": "Inteligencia artificial y chips",
-   "titulares": 86,
-   "medios": 24,
-   "tono": -0.19,
+   "titulares": 79,
+   "medios": 23,
+   "tono": -0.16,
    "ejemplos": [
     {
      "titulo": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
@@ -79,9 +78,9 @@
   },
   {
    "tema": "Bancos centrales y tipos",
-   "titulares": 41,
-   "medios": 13,
-   "tono": -0.1,
+   "titulares": 42,
+   "medios": 14,
+   "tono": -0.07,
    "ejemplos": [
     {
      "titulo": "La banca renuncia al mandato de competitividad del BCE",
@@ -102,9 +101,9 @@
   },
   {
    "tema": "Divisas (euro/dólar)",
-   "titulares": 37,
-   "medios": 13,
-   "tono": -0.05,
+   "titulares": 32,
+   "medios": 14,
+   "tono": 0.0,
    "ejemplos": [
     {
      "titulo": "El dólar roza máximos del año tras el ataque a Cuba",
@@ -125,9 +124,9 @@
   },
   {
    "tema": "Petróleo y energía",
-   "titulares": 27,
-   "medios": 13,
-   "tono": 0.14,
+   "titulares": 25,
+   "medios": 15,
+   "tono": 0.31,
    "ejemplos": [
     {
      "titulo": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
@@ -140,17 +139,17 @@
      "tono": 0.0
     },
     {
-     "titulo": "El precio del petróleo cae a mínimos de dos semanas ante el optimismo de Trump sobre Irán",
-     "medio": "Europa Press Economía",
-     "tono": -0.33
+     "titulo": "FTSE 100: Las acciones suben tras el descanso navideño con el petróleo al alza",
+     "medio": "Investing España",
+     "tono": 1.0
     }
    ]
   },
   {
    "tema": "Pánico y volatilidad",
-   "titulares": 9,
-   "medios": 8,
-   "tono": -0.67,
+   "titulares": 11,
+   "medios": 10,
+   "tono": -0.73,
    "ejemplos": [
     {
      "titulo": "Agricultura achaca el desplome del precio en origen del aceite de oliva a “maniobras” de la industria",
@@ -163,17 +162,40 @@
      "tono": -1.0
     },
     {
-     "titulo": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
-     "medio": "Financial Times",
-     "tono": -1.0
+     "titulo": "Truck crash kills at least 41 in Nigeria",
+     "medio": "Reuters (vía Google)",
+     "tono": 0.0
+    }
+   ]
+  },
+  {
+   "tema": "Resultados empresariales",
+   "titulares": 10,
+   "medios": 6,
+   "tono": 0.1,
+   "ejemplos": [
+    {
+     "titulo": "Vincent Rouget (Westfield): “España está en lo más alto de la lista de ventas en nuestros centros comerciales”",
+     "medio": "Cinco Días",
+     "tono": 0.0
+    },
+    {
+     "titulo": "VanEck Technology TruSector ETF declares quarterly distribution of $0.0313",
+     "medio": "Seeking Alpha",
+     "tono": 0.0
+    },
+    {
+     "titulo": "VanEck Consumer Discretionary TruSector ETF declares quarterly distribution of $0.0382",
+     "medio": "Seeking Alpha",
+     "tono": 0.0
     }
    ]
   },
   {
    "tema": "Inflación",
-   "titulares": 9,
-   "medios": 6,
-   "tono": -0.67,
+   "titulares": 8,
+   "medios": 5,
+   "tono": -0.62,
    "ejemplos": [
     {
      "titulo": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
@@ -193,47 +215,19 @@
    ]
   },
   {
-   "tema": "Resultados empresariales",
-   "titulares": 6,
-   "medios": 6,
-   "tono": 0.33,
-   "ejemplos": [
-    {
-     "titulo": "Vincent Rouget (Westfield): “España está en lo más alto de la lista de ventas en nuestros centros comerciales”",
-     "medio": "Cinco Días",
-     "tono": 0.0
-    },
-    {
-     "titulo": "Emerging Market Equities Poised to Gain From Earnings Growth, Attractive Valuations",
-     "medio": "WSJ Mercados",
-     "tono": 1.0
-    },
-    {
-     "titulo": "¿Por qué esperar a comprar acciones de Intel después de los resultados trimestrales?",
-     "medio": "Estrategias de Inversión",
-     "tono": 1.0
-    }
-   ]
-  },
-  {
    "tema": "Aranceles y comercio",
-   "titulares": 4,
-   "medios": 4,
+   "titulares": 2,
+   "medios": 2,
    "tono": -1.0,
    "ejemplos": [
-    {
-     "titulo": "HSBC recorta el precio objetivo de SolarEdge a 20 dólares por riesgos arancelarios",
-     "medio": "Investing España",
-     "tono": -1.0
-    },
     {
      "titulo": "The Morning Risk Report: Congress Passes Chip Export Controls",
      "medio": "WSJ Mercados",
      "tono": -1.0
     },
     {
-     "titulo": "It’s Time for Lawmakers to Reclaim Their Power Over Tariffs",
-     "medio": "Bloomberg (vía Google)",
+     "titulo": "More teetotallers, more trade wars - the woes facing California's wine industry",
+     "medio": "BBC Economía",
      "tono": -1.0
     }
    ]
@@ -263,7 +257,7 @@
    "grupo": "seguimiento",
    "titulares": 13,
    "medios": 13,
-   "tono": 0.23,
+   "tono": 0.15,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -287,19 +281,19 @@
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDM0VXhBbTZQSUVKckNpSGdUZlFCb1pubmxNZVVYbC1SNUpuVmxXMFdUWjluSDBXN05RNkZsR3RaRWJSNEoxemZDR3Qyb0JpRFhaeEkxSmtUcWtNWl9RYUJtRllRUzl4MF9RcmZ0WFFHd0tZc0QzVXpSOWUxRmhJMU8xeDQ0NHdIMThNdVAtMW9zVmk5Ti1N0gGXAUFVX3lxTE5vMkZOZklUWFptbGJpVy1tUm5Vd2hjd0o1Mkw5QlF0THE2dDd5VF9PZDN6SEdSd0RaVWF1a2VKVWhxQ21hRmFUbjNjVXdObGxMY0dvQ2UxUXZpVkRhcWw3b0YzcTJZa0dCbndHd1dNRmd4Sk94YlZkczdpM0ZqTUswbVZHU0dtS09fa25kV245dHNaUkFQSW8?oc=5"
     },
     {
-     "titulo": "Marta Ortega (42 años): “Mi padre sabe como nadie sacar lo mejor de la gente...Y creo que esa es la clave, porque obviamente nadie es bueno en todo”",
-     "medio": "InStyle",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3BSMzFjYlM4Wm1qOXpBSDJXZDFSU0k2LWM4eG5EYWVVTk5PUVMyTEhUNWw0NnZHbVY2ckwxM001SE43VHdKMG9oLTFfU0xkTHVhM0Jyd0F5Z3pxNk5GT08yYlVQa3VRTTc3M3ZJQVpCTVBRNTRoTnMwMjZyVEpJUXFwU0d1R1BGaXVxY284Q2ZuTnBFLUR2ZmFwc1kzQkszd0lEUWdGOA?oc=5"
+     "titulo": "Cuándo son las rebajas de invierno 2027: a partir de enero, las tiendas cuelgan los carteles de descuento en cientos de productos",
+     "medio": "El Economista",
+     "tono": -1.0,
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNb2FHRDE5My0yVzhQdUdqTjZpam5KQjBzLUFTZkxFeGF0YlZQT2phYnh1WnhNX1cyM2ZsdEVJRng5UWx5YzhVV3BNUklTTERiSElFOFRERmxzX0tNR3I1TGZ3R001dW0yOVhEX0M4bWJnVXBiRFUwUHdUdlRkYXFCZ2dqZkcwSGVZYkwtTXVaeDM0MUdYNUpQQ2VjNTF2TFEzMEx1allnXzFIQmJmS3E4cjh2TFIzMjhaZ1FHTk0zZ09aQnlOYnJNWGNZcF9TdFBvcXBSYUhVamV4Yk1wX01sQktNSWI1bjJWd1BUb0dOV2lPZnEzRWg0RFdhWHpvdW9PSnUzc1VDMlJHMmJvUHVEWUlVU3B4TjdhcnUzUmVuXzJ2V3VGa0HSAZACQVVfeXFMUEpaMnE5WnRfMkpsZnJ6eEd2WU9DcV9wdGJXRnVxc1M4bHhtMlZiZEtWRThtV3JWOGxvMW8zLWdJbUUxVWY1UDk3aDlyWGhKanliWWI0Zlc1Y0VsN2dlT2liUGJ3MEtsOWFqZV8zS09DUlFGSnR4MzBRbW0tNzdURzVfRmlULXlBNW5CQUZjaDI1SlBYLXV5RDdyVkI4aHFQTzN2Wm1mMlZoRnkyeFY4ajIyRV9UcjUtZ2djM1VHTHJ2WWdpUkxuOHZITzd1SGJOSEVodmo5bnlpX3lTaF9sOFZoT1F3UlJVbWQ2LUtkWnJQam9tcVFueGxieVdFNWF1T09GZEk4VHI5UTFaU1lVVGI?oc=5"
     }
    ]
   },
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 6,
-   "medios": 5,
-   "tono": 0.33,
+   "titulares": 7,
+   "medios": 6,
+   "tono": 0.29,
    "lectura": "muy positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -323,10 +317,10 @@
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85cjNRc0Y3M0hHTXhkVG1SSGZmcWM1SDMxcHk3X3lLRlc2OWRoMi1wdkxFRmNWVk5MMEw0bUQybG91TFVfR3kwQUREOTVCQWFZYnEwQ1lqZTVmX2VvZW9QNW5YdW9keVVlbmNER1h1SDF3b01PYTg4UA?oc=5"
     },
     {
-     "titulo": "Form 8K Visa Inc For: 28 December By Investing.com",
-     "medio": "Investing.com South Africa",
+     "titulo": "Top Analyst Reports for Apple, Visa & Cisco",
+     "medio": "Zacks Investment Research",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc3lXZW1fZzNaWjljX3RnYl8xX01uVjltd1B5eFY5NEVvS3hfWTV1Q2Vla0RaUWtUaUpQdFotRE5zdkRaQXQyVFZXT3pjc28zbjBibEhDV0dCRlhZTi1zQVVLM19MUFk1YkFIeHVDMDdoREdJUFJyVFlYN19PZU5lTlJQQ1B5NzFURjhwNFBTZEozRE9YazM3WA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdk5WcjFPY1lYYXR2NERJR205SkR2VFVHb2YtNWliNmRPanJTWmpiUnE2Z1hXb1h0SFVNcWV6a2lkbVBMWEtySUh5d0JXWDFkUi1BanBBU1VtM0RYNjNCdVBUR3RlOEhKY19XUGRKa2lrRXZFR2JNMm52N1kySXdldEx3UWEtWEpFaWlwSVF3?oc=5"
     }
    ]
   },
@@ -369,9 +363,9 @@
   "asml": {
    "nombre": "ASML",
    "grupo": "vigilancia",
-   "titulares": 45,
-   "medios": 40,
-   "tono": -0.01,
+   "titulares": 40,
+   "medios": 36,
+   "tono": 0.06,
    "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -405,9 +399,9 @@
   "unp": {
    "nombre": "Union Pacific",
    "grupo": "vigilancia",
-   "titulares": 8,
-   "medios": 6,
-   "tono": 0.25,
+   "titulares": 7,
+   "medios": 5,
+   "tono": 0.29,
    "lectura": "muy positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -416,7 +410,7 @@
      "titulo": "Resumen semanal: Union Pacific defiende la fusión propuesta y Evercore ISI eleva el precio objetivo a $342",
      "medio": "TradingView",
      "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OVE9VRmlMYzRDc1pveVVOd3o1NGlCeXoybWZURjJzcUpYemZqeUhPbE9EdDYyeUhyMzFkajhGazBqbHNCd0Q2WXJORnB1ZWw0V0dtUmowWmwwN3FZZkZZVzdWc0xfYXY2M1hWelZB?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBma1pkS0dXQWctUE9zTHhvekstTTFGalU5UmhjUFJOWkEtS0kyekFLYlpkSm52Q0hPdmo3UGlLcnJrclhuY01FTDJqRFFMX2tNUHNXc2s4SzhJeVJMZ2pKTEZWNmdCWFFGd0lSSQ?oc=5"
     },
     {
      "titulo": "Weekly Recap: Union Pacific defends proposed merger and Evercore ISI raises target to $342",
@@ -442,7 +436,7 @@
    "nombre": "Novo Nordisk",
    "grupo": "vigilancia",
    "titulares": 38,
-   "medios": 28,
+   "medios": 27,
    "tono": 0.08,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
@@ -465,16 +459,16 @@
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcjRfVm1lVFIyaF8wY0plMHRodnpBNjA4Rl9iQ3J5Uk1xTHduNi1qdGFBUWxTVnM4ZlBLNzNWSTdQQmFYN2tDLW90QncwUXc4TEtwVVJZZjVuaEN5dW9VcFpXRnhHQ19sQXlXUks4QWhTQmF2RzNEUnA2dmVVbHBVWVlsQU03QzRsclg0dFU0anpiSmk2ZE93RTJIdjdEamxyNHMtYjlkWV9ibmhCdjVEaHNvcXJJWXNaZGV5Rm9zX3MzSUQ3ak9oRU1kb0tmYUdJa2t4VXhaTzNsOG9HcnpaU21hOG44RzlxVWFn?oc=5"
     },
     {
-     "titulo": "Resumen semanal: Barclays recorta el precio objetivo de Hims & Hers y la empresa lanza Glemway",
-     "medio": "TradingView",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwWWM3ZGM3TXQ1eWJGYnp5RDhDbVlzdTltR1Q1U1hiYWhDdUVPclNtLUVJeDhDOXlUSmdIYUJtZDZWZkRNRTQxVkFzd05ZOE9SSjZ6a0dPS0lHVUlVSkJWVTI5SUJDeWdaQUU2SQ?oc=5"
-    },
-    {
      "titulo": "Eli Lilly Is Up 24.9% in 2026 While Novo Fell 24.4%. Glemway’s January Launch Is the Next Test",
      "medio": "TIKR.com",
      "tono": -1.0,
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaG9EVEphakVoQ2ZjYTJlRWM0NUJZQUJUQW9WU05nQk51YU40RTNkdXhhbm5mb1JVcUFwX295MExhS19CSXBBanY0aDhneGdleElGdFMybUNaNXllOHd1NnUzdTByZ2trZW53T2JVOGNrQ3JVS3BwM0k0Y29CZ0V3MlRzM0Vna0JyVDM3TmhkMXlQaXY3Qm84QXl2Z3RVd0RrZEpyUVh2Ny1wTmFuaUFadk5XdW9HU1BZLXlOXw?oc=5"
+    },
+    {
+     "titulo": "Resumen semanal: Barclays recorta el precio objetivo de Hims & Hers y la empresa lanza Glemway",
+     "medio": "TradingView",
+     "tono": -1.0,
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3TFh2OW1OMTBmMDZCWWJVcGhxdUxkeXVRejJKTG1aU1REY1g2WUk0M0VKMzB1aDNqcHowN3VXakNpZm53VkdDWElNdVZLZVE4NHBDVmlSTmFHenFLZ2ZDTGE1YVZwQk90UldzenJn?oc=5"
     },
     {
      "titulo": "Los medicamentos tipo Ozempic podrían estar relacionados con un menor riesgo de demencia",
@@ -487,24 +481,24 @@
   "tte": {
    "nombre": "TotalEnergies",
    "grupo": "vigilancia",
-   "titulares": 8,
-   "medios": 7,
-   "tono": 0.0,
-   "lectura": "neutro",
+   "titulares": 7,
+   "medios": 6,
+   "tono": 0.14,
+   "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
     {
-     "titulo": "TotalEnergies SE: Disclosure of Transactions in Own Shares",
-     "medio": "Yahoo Finance",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbkZvQUJmOWVzOWNNa1dfSzI1Ul8xR3FFWWhzcGRCd2tsTDlkc3RGak9UeU01V0FZLXRjaWtZTmJmVEcweGt2aEJQUS1pdUF1NFhjVEFZdXVUZkFfVE9HTGszSWZidHlNNVR5Y3V5cE5vNlRlRXlzUXF4bWlfQ2hlX2xRMDd4YmZPNUgxRjdmS0FYT29tdUg3TS1NWVJyd1pmb0o2MjRNNmlPQ1Brd0E?oc=5"
+     "titulo": "TotalEnergies Sees Strong Oil Trading Even as Gas Weakens",
+     "medio": "EnergyNow.com",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRGdGMml3NDZoaGZyS1M0MlZKMDhIRDBIOEJxQ01tX2VHM3FQYzMxeE9XNE5QNEtlc0UxTTU1S0ZXbi1wMUNNNldrOVVqb1BQeXNpeGs5Nm5tcDUtaVJ6UjR2ejVPT0gtT21OU3ZENnZvRHBXQkFqdk1ZeHhZaWNqb1NGWGRMVDBnZlliaFN3akxwZw?oc=5"
     },
     {
-     "titulo": "TotalEnergies",
-     "medio": "Anuncios.com",
+     "titulo": "TotalEnergies SE: Disclosure of Transactions in Own Shares",
+     "medio": "Finviz",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVTZTZkR2aEdWckNxTkloNXNiWFozTG1ndjk4RmVoUE5pQjRfM2k1N2tZdmd1QUc5NVBySU43Q0J3NjhYMlRWcE15X1Y0MkhkbHZWUkZYYlBUM2k2N0FvRm5XaExVS3hQYlVZTlptYjZDS1VFM3Mxc1hpU2ItNDFoRXk4SnJPeEtCV1JnaFVZUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZjl1TjU4SVVEZF9JN1FIZmFzb2pIYjZrZlFpczRlTlp0WFBHMG5KaVFmMnI3U3I2OGtXMF8wZTktT3p0cHQ1MEFrY2xEYW9hUmx3ejA4V1VqRFg1X1FxbnEtbXk1U2FCNHF1M1BBZU5oNXR1aG5CUm1LUVNLYXE2VWUxbGd2REVjc3ZyTTRTN1hLdw?oc=5"
     },
     {
      "titulo": "TotalEnergies and NextDecade to develop new trains in Rio Grande LNG",
@@ -523,9 +517,9 @@
   "lly": {
    "nombre": "Eli Lilly",
    "grupo": "vigilancia",
-   "titulares": 15,
-   "medios": 10,
-   "tono": 0.2,
+   "titulares": 17,
+   "medios": 11,
+   "tono": 0.18,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -573,20 +567,6 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZk1ma0hEYkRWQ3hNb2JnLTMtRFFBSHVncW9hVXZNOXJtZ1VYaXFaWS1IdVVRTVFHLXFMQjNFelEySWwxYzNCWEJIVVg5WkpMRVIxWlNYV3FyRTA4bDFpUEFwZUJ6TmxYcGV2cFA3ekNyeDFjZHhsejNFNDJuUHpWY0hmMWRETWtNN2NJMA?oc=5"
   },
   {
-   "titulo": "Wall Street arranca en rojo la sesión tras el ataque de EEUU a Cuba",
-   "medios": [
-    "Business People España",
-    "El Boletín",
-    "El Español",
-    "Europa Press Economía"
-   ],
-   "n_medios": 4,
-   "tono": -0.4,
-   "alarma": false,
-   "importancia": 13,
-   "url": "https://www.europapress.es/economia/finanzas-00340/noticia-wall-street-arranca-rojo-sesion-ataque-eeuu-cuba-20261228154748.html"
-  },
-  {
    "titulo": "Novo Nordisk (CPSE:NOVO B) Adds A New US Channel For Glemway",
    "medios": [
     "AD HOC NEWS",
@@ -600,30 +580,17 @@
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZnBrSUFOQmFKelRvZkxaUnVOSnRFeTl6Tng4Yllsc2pXTXJoc3ZkR2hTZHZmSDdSelJjOUF5Q2JXNkljelZxRzgtR0xFUC1ZUWYxU2FodzQ4RWxoRzNwYUhfRF9mVlU5cUlGZ0QyYVROQ0pTOVBrUk0yZmduUzNRWFRJVzFMQUkzTm9HOGJPVXBJQzVObW9BQUNRM3UxYjdiRGFCUnRpQWR4RjlaS2ppRk42aUZyZ2ItQmFscU1YT0wzZ1lKNU5vTXFIaXFmLTJHZE0zMFNpbEFYZUgxbzJfRDZ4VdIB6AFBVV95cUxOSHNLbkE1N0w3VS1XVWxFU1lfNVY1ZGZ4QWJ3QjRoVXdsSmJyaXMydkVBbERlXzZkdGt3dC0zVktNejh5S0dXYkJubjJPcmNPa1NRXzdiVjZlWjBzcnBZTy1VOVA0MVF4VG9oUV9aQ3FoeFM4VWdvTmladGJScHBOeGxUWHFBOGJyX0RIMDN5Y2ZDeDdDVGE3TlY3d3h6d0EwQ1M5bnQwQ0tkYXFiUmlMNjdfbGNnRmRBYUJqOERGZktrOVJXbXdHallDZ0h0d3h4aWxYQ1R2aGZNSkRUY3RDWnIyb2FyTWpy?oc=5"
   },
   {
-   "titulo": "Chip stocks under pressure as Trump allows export control bill to advance",
+   "titulo": "ASML rebounds 1.8% as European stocks close up 0.4%, DAX gains 0.5%",
    "medios": [
-    "DutchNews.nl",
-    "TradingView",
-    "grafa.com"
+    "Finimize",
+    "MLQ.ai",
+    "재경일보"
    ],
    "n_medios": 3,
-   "tono": 0.0,
+   "tono": 0.67,
    "alarma": false,
    "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZGR0YlBDTFFWdF9Pamt3WTRFbExkUEJIZ01XbGpBZFE5Y2s2bmVVTzZFVkk1TkYzbXJINGJrMktWUC1XdVB3RTl6RkhjM29PWEhaWHFBbElGQ21yOE95N1RtSXlqX2RPQ0JLUUJWUTJ3M01kTmZQRnNWcnJwdVZBdVJBb1didWd5NzZ5emdKWnk5M2NUdkV4b3BqMUlXd3VoYnRqYkNCVXJYLXlMMTEzdENZYmY2VExfc0dub3plQW40dU11M05PcnNUUjRfZWlZ?oc=5"
-  },
-  {
-   "titulo": "ASML shares rise after Trump declines to sign chip export law",
-   "medios": [
-    "StreetInsider",
-    "Techzine Global",
-    "grafa.com"
-   ],
-   "n_medios": 3,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRkdTSUxxcENKQzVmWVh1clpCZWw5cVBmcjFFMmFSYW1DZkg3VGNWZnpXUmNGekV2ZGd4bUhBRTcyckt2T0xOQzg2VEo3M3VTdmMzWURXdDR5SnpYRDktMU56bkYxZ2d0b2RsWm5iMFBkWGFjSlo1MERhQ20zOHQ3UlFCbmhyNW9UeU82WDNCeVpLNTE0VjZaVkYxT3BOQ1o1WHBUeU90NVJ5eFpscnBxVWJvTEtxQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbU1iS3dYQnQ4ZGJHWDBOOVRvcFhEbGc0WjlfSnZVckgyZ3FvUHZLMV9kenNxZFJUbEJKYnAtQkxVUlpWdmFVVEJIY1VWSXd4eWtnMEcyTVE3UVFveUNQbUJwV1Z4eGZwbDEyejdlX1dTZFV5UjVGTnUzZDhCZm8yZ0dNUnVGc0h4QjNiekRhNjI?oc=5"
   },
   {
    "titulo": "Baytown derailment shuts Highway 146 in both directions",
@@ -637,6 +604,19 @@
    "alarma": false,
    "importancia": 11,
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NSlE0X3FvVkxxWlRhT2RhZDI3QWl2eW5YY1EzYUJkbmczNmhmVC1sdWtKeUxQeGs2MVJpUUQ5Q3VLcXZuTUc5dEgyUTB6ZXdtU0Uta0oxU05NZDJlMXo3TnRmZXNEMVY1WjdsUEUzWlczQQ?oc=5"
+  },
+  {
+   "titulo": "Hanwha Group Donates 4 Billion Won in Year-End Aid With Eight Affiliates",
+   "medios": [
+    "매일경제",
+    "아시아경제",
+    "파이낸셜뉴스"
+   ],
+   "n_medios": 3,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 11,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mb1ZnNTBnT0puUlBRQkNxOXRSWEUtdEcxT2pQal85YTZTcjJBX3Z5THhuRnhyZDRJdGJXVkJ3d2djN25DcERJM0RqM2dwUlVrQU5z?oc=5"
   },
   {
    "titulo": "CAF to announce 2028 AFCON host before end of February 2027",
@@ -665,6 +645,17 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWFMzRXdqVFRfVlJPaFVWckdHVUNpV1BzQUd6YW1vT1ZGVzNYek85eXhRYTk4UDlWUFVYT3o2R0UzU21UU2NTUmRGWWZpUUdEWUFJTC1KT1JUSGZiR08zXzVfR2hHZ1lqTW5CbHlDM3l1STZzSmlDUzFYVlFROXlkTjBtLTR3eEVwNS1veDlFY3pFYVNadXhpWjdUV1M5X0ZZcWdUNlZvWXAtd1llZHZUNGdreG54aGc?oc=5"
   },
   {
+   "titulo": "Why is Entain stock climbing today?",
+   "medios": [
+    "Investing.com"
+   ],
+   "n_medios": 1,
+   "tono": 0.5,
+   "alarma": false,
+   "importancia": 10,
+   "url": "https://www.investing.com/news/stock-market-news/why-is-entain-stock-climbing-today-93CH-5105806"
+  },
+  {
    "titulo": "El dólar roza máximos del año tras el ataque a Cuba",
    "medios": [
     "Expansión",
@@ -678,24 +669,11 @@
    "url": "https://www.expansion.com/mercados/divisas/2026/12/28/dolar-roza-maximos-ano-ataque-cuba.html"
   },
   {
-   "titulo": "El Ibex 35 cierra plano y salva los 19.500 puntos tras el ataque de EEUU a Cuba",
-   "medios": [
-    "El Boletín",
-    "Estrategias de Inversión",
-    "Europa Press Economía"
-   ],
-   "n_medios": 3,
-   "tono": 0.33,
-   "alarma": false,
-   "importancia": 9,
-   "url": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-plano-salva-19500-puntos-ataque-eeuu-cuba-20261228180839.html"
-  },
-  {
    "titulo": "Trump’s Military Attack on Cuba",
    "medios": [
-    "Bloomberg (vía Google)",
-    "Reuters (vía Google)",
-    "WSJ Mercados"
+    "Les Echos (vía Google)",
+    "WSJ Mercados",
+    "Yahoo Finance"
    ],
    "n_medios": 3,
    "tono": 0.0,
@@ -717,19 +695,6 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5"
   },
   {
-   "titulo": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
-   "medios": [
-    "BBC Economía",
-    "Bloomberg (vía Google)",
-    "New York Times Economía"
-   ],
-   "n_medios": 3,
-   "tono": -0.33,
-   "alarma": false,
-   "importancia": 9,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5"
-  },
-  {
    "titulo": "The stock market's January trend could pay off big for investors in 2027",
    "medios": [
     "Business Insider",
@@ -743,16 +708,41 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmYwWXRLSHJvbjVYMzd3TElmQlI3NkhyUDBvVmZUcEp0bzVacXZ4V3EtRTh5X1JnUElSbmZFd01JWmh1enRtUl9xYTlxMWdyTGVIbXpOanl3YUc0bk03dzVVMEVab1JSeVVIbWU1ZkIwa3RBRVBTc0FHNjB4dC15M3hqUUhwckF1QU9mMHhXZXZuc2VEN2tWQUQyRVE0ZWttVkFYb00yc2RUNlFGME5oSWtpRmdoTmdMY2ZUM2F4OF9vRm5ub3dj?oc=5"
   },
   {
-   "titulo": "Hanwha Group Donates 4 Billion Won to South Korea’s Hope 2027 Campaign",
+   "titulo": "Stocks End Lower After US Attacks Cuba: Stock Market Today",
+   "medios": [
+    "Kiplinger",
+    "The Motley Fool",
+    "Yahoo Finance"
+   ],
+   "n_medios": 3,
+   "tono": -0.67,
+   "alarma": false,
+   "importancia": 9,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVhfLUNHTUJPNFBma3RTSjZvWlpyckl4M3RDZnlibkRCUWVOWWRnX3ZRRTBSVWdEMGxTblF4UWJTeTIxaURJT1pIcXlTeWF6dWloN3pJanJYWW1JVGM4R1N3Ui15d1R3Qk03aHZ0bkpScGJSTVJqVktjQTdNaDJmZy1NS0ZZVm95ZkxMN3FSc2F5R09FMVBEb2JnTlBCdnpjVEE?oc=5"
+  },
+  {
+   "titulo": "Hanwha Group Donates 4 Billion Won to Community Chest of Korea",
    "medios": [
     "매일경제",
-    "파이낸셜뉴스"
+    "머니투데이"
    ],
    "n_medios": 2,
    "tono": 0.0,
    "alarma": false,
    "importancia": 9,
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lNXZub2Q0ZnJWR2c3YW9qRy1mSnEwTGU2TlhneFBmcTBhYzRtSVJ2d1FnMHM1XzhFbDdZWXlxUEw1M3JhVFN6T0dwTkctZnJaS05j?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XYzdyeUNwMlVHU0drZkkzUXlGeFAtMTZCTjVjS0tacnF3SXJTRE40d1Vhcklnb2RYYXpFaTJ2Z29SUUxEVi0zMDJFUmVOaDJPQ2FR?oc=5"
+  },
+  {
+   "titulo": "¿Por qué está subiendo hoy la acción de ASML?",
+   "medios": [
+    "Investing.com España",
+    "Investing.com México - Finanzas, Bolsa y Forex"
+   ],
+   "n_medios": 2,
+   "tono": 0.5,
+   "alarma": false,
+   "importancia": 8,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVE9RVkpfSFVJeW56dFBJclRKUXRWTkFQMzI4YUV4QmNVYVNUN2ZUeG1DYVh0ZWhuLVlUSEdLYmRfOGhDQWhaUTFQY2tvZlFmZjdhb2ZBXzJGeUFCOXlYbEZTSm9HaGx6SUhGUnkzMldOSW1LYWJXaTliZ054c0Mtdy05Q3pQU2tjQlBuQmtQdllEa0FlcVRFbHVqTzBzLW1uSk5kWDJUaw?oc=5"
   }
  ],
  "fuentes": [
@@ -764,7 +754,7 @@
   {
    "nombre": "Cinco Días",
    "ok": true,
-   "titulares_24h": 78
+   "titulares_24h": 80
   },
   {
    "nombre": "elEconomista (vía Google)",
@@ -813,8 +803,8 @@
   },
   {
    "nombre": "Bloomberg (vía Google)",
-   "ok": true,
-   "titulares_24h": 100
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "nombre": "Financial Times",
@@ -849,7 +839,7 @@
   {
    "nombre": "Les Echos (vía Google)",
    "ok": true,
-   "titulares_24h": 97
+   "titulares_24h": 96
   },
   {
    "nombre": "BCE (comunicados)",
@@ -884,22 +874,22 @@
   {
    "nombre": "Google Noticias: Visa Inc",
    "ok": true,
-   "titulares_24h": 2
+   "titulares_24h": 1
   },
   {
    "nombre": "Google News: Visa Inc",
    "ok": true,
-   "titulares_24h": 6
+   "titulares_24h": 7
   },
   {
    "nombre": "Google Noticias: Air Liquide",
    "ok": true,
-   "titulares_24h": 3
+   "titulares_24h": 4
   },
   {
    "nombre": "Google News: Air Liquide",
    "ok": true,
-   "titulares_24h": 5
+   "titulares_24h": 4
   },
   {
    "nombre": "Google Noticias: ASML",
@@ -909,12 +899,12 @@
   {
    "nombre": "Google News: ASML",
    "ok": true,
-   "titulares_24h": 36
+   "titulares_24h": 31
   },
   {
    "nombre": "Google Noticias: Union Pacific",
    "ok": true,
-   "titulares_24h": 4
+   "titulares_24h": 5
   },
   {
    "nombre": "Google News: Union Pacific",
@@ -934,22 +924,22 @@
   {
    "nombre": "Google Noticias: TotalEnergies",
    "ok": true,
-   "titulares_24h": 4
+   "titulares_24h": 3
   },
   {
    "nombre": "Google News: TotalEnergies",
    "ok": true,
-   "titulares_24h": 42
+   "titulares_24h": 41
   },
   {
    "nombre": "Google Noticias: Eli Lilly",
    "ok": true,
-   "titulares_24h": 6
+   "titulares_24h": 7
   },
   {
    "nombre": "Google News: Eli Lilly",
    "ok": true,
-   "titulares_24h": 21
+   "titulares_24h": 23
   }
  ],
  "aviso": "Tono automático de titulares (-1 muy negativo, +1 muy positivo) con diccionario financiero. Es un termómetro, no una orden: la interpretación la hace el informe."
