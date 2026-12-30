@@ -1,41 +1,41 @@
 {
- "generado_utc": "2026-12-30T17:54+00:00",
+ "generado_utc": "2026-12-30T19:06+00:00",
  "ventana_horas": 24,
  "fuentes_ok": 39,
- "medios_distintos": 225,
- "titulares": 1212,
- "tono_mercado": 0.008,
+ "medios_distintos": 222,
+ "titulares": 1211,
+ "tono_mercado": 0.01,
  "tono_mercado_lectura": "neutro",
- "acuerdo_entre_medios": 0.14,
+ "acuerdo_entre_medios": 0.05,
  "tono_por_medio": {
   "Expansión": 0.12,
   "Cinco Días": 0.0,
-  "elEconomista (vía Google)": 0.0,
+  "elEconomista (vía Google)": -0.01,
   "El Confidencial": 0.0,
-  "Investing España": -0.3,
+  "Investing España": -0.2,
   "Europa Press Economía": 0.13,
   "CNBC": -0.33,
   "MarketWatch": -0.2,
-  "WSJ Mercados": -0.08,
+  "WSJ Mercados": -0.1,
   "Reuters (vía Google)": 0.0,
-  "Bloomberg (vía Google)": -0.14,
+  "Bloomberg (vía Google)": -0.15,
   "Financial Times": 0.0,
   "New York Times Economía": 0.09,
   "BBC Economía": 0.02,
   "The Guardian Economía": 0.0,
   "Investing.com": 0.0,
-  "Seeking Alpha": -0.14,
-  "Les Echos (vía Google)": 0.02,
+  "Seeking Alpha": 0.0,
+  "Les Echos (vía Google)": 0.01,
   "BCE (comunicados)": -0.07,
   "Reserva Federal (comunicados)": 0.05,
-  "Google Noticias: bolsa": 0.33,
-  "Google News: stock market": 0.0
+  "Google Noticias: bolsa": 0.31,
+  "Google News: stock market": 0.08
  },
  "temas": [
   {
    "tema": "Inteligencia artificial y chips",
    "titulares": 90,
-   "medios": 22,
+   "medios": 23,
    "tono": -0.14,
    "ejemplos": [
     {
@@ -57,9 +57,9 @@
   },
   {
    "tema": "Geopolítica y guerras",
-   "titulares": 86,
+   "titulares": 85,
    "medios": 16,
-   "tono": -0.19,
+   "tono": -0.18,
    "ejemplos": [
     {
      "titulo": "El dólar roza máximos del año tras el ataque a Cuba",
@@ -80,8 +80,8 @@
   },
   {
    "tema": "Bancos centrales y tipos",
-   "titulares": 62,
-   "medios": 17,
+   "titulares": 64,
+   "medios": 20,
    "tono": 0.02,
    "ejemplos": [
     {
@@ -103,9 +103,9 @@
   },
   {
    "tema": "Divisas (euro/dólar)",
-   "titulares": 51,
+   "titulares": 50,
    "medios": 16,
-   "tono": 0.07,
+   "tono": 0.05,
    "ejemplos": [
     {
      "titulo": "El precio del Bitcoin hoy, 29 de diciembre: el Bitcoin desciende hasta los 48.405,59 dólares",
@@ -126,15 +126,10 @@
   },
   {
    "tema": "Petróleo y energía",
-   "titulares": 31,
-   "medios": 16,
-   "tono": 0.16,
+   "titulares": 29,
+   "medios": 15,
+   "tono": 0.06,
    "ejemplos": [
-    {
-     "titulo": "Irak abre una nueva ruta para exportar petróleo sin pasar por Ormuz para continuar su estrategia de disparar las exportaciones",
-     "medio": "elEconomista (vía Google)",
-     "tono": 1.0
-    },
     {
      "titulo": "El mundo se olvida del petróleo ruso ante la recuperación del caudal por Ormuz: uno de sus crudos de referencia se hunde por debajo de los 50 dólares",
      "medio": "elEconomista (vía Google)",
@@ -144,6 +139,11 @@
      "titulo": "Técnicas Reunidas vuelve al Ibex 35 después de siete años para sustituir a Acciona Energía",
      "medio": "El Confidencial",
      "tono": 0.0
+    },
+    {
+     "titulo": "La demanda de gas natural aumenta un 0,7% en 2026, impulsada por la generación para electricidad",
+     "medio": "Europa Press Economía",
+     "tono": 1.0
     }
    ]
   },
@@ -172,9 +172,9 @@
   },
   {
    "tema": "Pánico y volatilidad",
-   "titulares": 13,
-   "medios": 10,
-   "tono": -0.41,
+   "titulares": 12,
+   "medios": 8,
+   "tono": -0.33,
    "ejemplos": [
     {
      "titulo": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
@@ -194,33 +194,10 @@
    ]
   },
   {
-   "tema": "Resultados empresariales",
-   "titulares": 6,
-   "medios": 6,
-   "tono": 0.39,
-   "ejemplos": [
-    {
-     "titulo": "Las compraventas de vivienda caen un 16,9% en noviembre y el precio de pisos sube un 14,5%, según los notarios",
-     "medio": "Europa Press Economía",
-     "tono": 0.33
-    },
-    {
-     "titulo": "India's Vedanta group targets $50 billion revenue, $20 billion profit over next two years",
-     "medio": "Reuters (vía Google)",
-     "tono": 1.0
-    },
-    {
-     "titulo": "S&P 500 U.S. Revenue Leaders ETF declares semi-annual distribution of $0.2200",
-     "medio": "Seeking Alpha",
-     "tono": 0.0
-    }
-   ]
-  },
-  {
    "tema": "Empleo y crecimiento",
-   "titulares": 3,
-   "medios": 2,
-   "tono": 0.33,
+   "titulares": 4,
+   "medios": 3,
+   "tono": 0.25,
    "ejemplos": [
     {
      "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
@@ -233,9 +210,32 @@
      "tono": 0.0
     },
     {
-     "titulo": "El empleo en el sector público crece a 3,7 millones de personas en septiembre y la temporalidad cae al 30,6%",
-     "medio": "Europa Press Economía",
+     "titulo": "Planteros Y Viveros Camparoma Sociedad Limitada.",
+     "medio": "elEconomista (vía Google)",
      "tono": 0.0
+    }
+   ]
+  },
+  {
+   "tema": "Resultados empresariales",
+   "titulares": 4,
+   "medios": 3,
+   "tono": 0.33,
+   "ejemplos": [
+    {
+     "titulo": "Las compraventas de vivienda caen un 16,9% en noviembre y el precio de pisos sube un 14,5%, según los notarios",
+     "medio": "Europa Press Economía",
+     "tono": 0.33
+    },
+    {
+     "titulo": "Lula brings back Maranhao to lead lender Banco do Brasil amid earnings crisis",
+     "medio": "Reuters (vía Google)",
+     "tono": -1.0
+    },
+    {
+     "titulo": "India's Vedanta group targets $50 billion revenue, $20 billion profit over next two years",
+     "medio": "Reuters (vía Google)",
+     "tono": 1.0
     }
    ]
   },
@@ -301,17 +301,17 @@
      "titulo": "Los herederos de José María Castellano (ex Inditex y Novagalicia) liquidan parte de su legado",
      "medio": "Economía Digital",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWlpnMjByejdrSTZIZEg1TWtYR05iWGNyUGUwNEdpZ2pIbmNOVlEtbW1Ycm8wd2pvb2JoYU9oYUg4aEQyWmlwYXowNzFxS01kdXB6YmhwbEFHazVRX242cHkwRERleE83X1VUTjEyTS1yQlpEV28yQUFnb2p4NndJTzJNYmJjRng1bnJsY01WQ1dPRGxhckVuSUpULTdTM1JEQy1rd3h0MTNwWkdzVkpzY09wUGwtUVo5bEVJMkVzOGlzUDZTVlJRdw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWlpnMjByejdrSTZIZEg1TWtYR05iWGNyUGUwNEdpZ2pIbmNOVlEtbW1Ycm8wd2pvb2JoYU9oYUg4aEQyWmlwYXowNzFxS01kdXB6YmhwbEFHazVRX242cHkwRERleE83X1VUTjEyTS1yQlpEV28yQUFnb2p4NndJTzJNYmJjRng1bnJsY01WQ1dPRGxhckVuSUpULTdTM1JEQy1rd3h0MTNwWkdzVkpzY09wUGwtUVo5bEVJMkVzOGlzUDZTVlJRd9IBzgFBVV95cUxQeWJZMGo0QjBZX01BUUpBR0liYUstVENCRWctOXpxOUhZTHRLOFBWUGR2dlNIb1A1WXRwU1BpVXZxZ0E4dVp4dTUteFl5eUkzS0NwNFlkeFRqU3pqOUZubnhxTU90UGVHZFZjeVdkTmpQbzNEbVRQeGRhN3Mwd2M2OUJBVlA2VVRQWEEyMFVpZ1hSMHBOZjJNVEg4dDU4Qk5yVG52dnZsWHRCRTlvbzc3LTJfNnVua2JTbE1Vb0lrRi1FOWN4M3V3Tnh1ME50Zw?oc=5"
     }
    ]
   },
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 8,
-   "medios": 8,
-   "tono": 0.12,
-   "lectura": "positivo",
+   "titulares": 6,
+   "medios": 6,
+   "tono": 0.0,
+   "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -328,16 +328,16 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSDdtR2R4NmVQRTh3cU5GU0dtcEdCSXQ0TUowelhkSDdGZmJaY3BtZF85Wm1obUlFMVRmZWxiNzQ2aUVMZE9ISHZ4aUFyMUpSdnROTGdOcXllNXpVSFVaN0YxcGROUWVnUUR4SU9pb2t2WFI4VUdMRTBfbTV2aFBrVjhUVWFPZWlYNGEzQk1HaE5zQ2NiNVZaRjlTZ09fM2pSbnZ3bVR3Zmk?oc=5"
     },
     {
-     "titulo": "Visa (NYSE:V) Charges To Record Highs In Its Strongest Quarter In Many Years",
-     "medio": "Kalkine Media",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlduSjVuWFRUem04bUZXb1FkOEZlSWwyVi02eUVDdWxzTWZPR1o2WG1wQkRMZ3BmdWdHYUNHaHNGM3E5NUF5UUd0dk9vZWFqNUUyWmtvU3k2bmNnWFlISExUZHNBM0V3dGJNUGZaaW5UaTZ0bzhSTFdtWjJXc0pUcWE5Q0dTNUxSeEptVW13dGNRWkx0N3Uxb2JVbEdhMGR3S3BCUjdTeXZPdGVhNEtWR3JUZmxIU3F6?oc=5"
+     "titulo": "Broker Darlings of the Dow: Visa Ranks As a Top 15 Analyst Pick",
+     "medio": "Nasdaq",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2VuMWdPbzduY2dmZFRBUjJ1dXVqSFJoelltVDNVckljRmNmNmdnYS1hVVhWZV9keGlkRjZYY2oyUVhwMEJEQnZrSjh3OFZvdmJGeXhXS2FMUEZBbFVHS0ZNbEpDWWpoQXBXRDB3ZG9JbzFzTmZKSkN4SGRIWk9rWHNSUkIyVE1LQmc?oc=5"
     },
     {
-     "titulo": "Visa Inc. (V) stock price, news, quote and history",
-     "medio": "Yahoo Finance Singapore",
+     "titulo": "Form 8K Visa Inc For: 29 December By Investing.com",
+     "medio": "Investing.com South Africa",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10b3VXVzRXLWpVaGlITnJUUVQ3VGNqT2NQQm13MU1KWTZKQ3VpeUlyM01TQkpaOTF6MkJXS2xKdi1VeER3RXE4cWg2TDdlQQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdk5uWG5NcC1yYVBSTW1BVGxpMy1XSDRRelkwRENKQnFiR25DNXl2THJELTk0UUx5MncwVExYcEdQaUdGMjVCSUs3VTVpX2VDaTZGdjJJbVFsUzRvNDdRV1VCWDhXLTlNc3plM1pSeWV1UGZ4b3VxX0dhRmd2QlJMT3Z2UEVGMXlwSDdEX3BKR0IwS3FYZklPZA?oc=5"
     }
    ]
   },
@@ -380,9 +380,9 @@
   "asml": {
    "nombre": "ASML",
    "grupo": "vigilancia",
-   "titulares": 99,
-   "medios": 69,
-   "tono": 0.2,
+   "titulares": 100,
+   "medios": 67,
+   "tono": 0.19,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -394,22 +394,22 @@
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYTdWYkMyREM4cXZKdkUyaHp2eFE1QXZ6dmlIdGNTd21neUtiX1RLd0Fnc3VpTjRoLVV4WHFfdUZIT2JFeWVYVmNCMHhMQkpEcDVyUG9DY2RtQU5iX1J0NG5GU3h5V1A4RGR2NEJkQlJKTzNMVTc3ZTlTOHRzTTBDcGJQRHhORHZfVXBmZ1c2VTNJVWN0Yi1hX2F4WE9OQl9xeWRCbmtiT0xmRHR3SFIxeUxGNFRVRzFpNUtuNEV1bUo2SHl5X3F0N1ljWkZZVkNhLXc?oc=5"
     },
     {
+     "titulo": "SK Hynix Stock Rises Premarket After $7B ASML Order",
+     "medio": "TradingView",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWVIYnhFWHFqOGVOSVhtdHlySGgzVlF2OXBYMXNzeEZidzZGYlNPVjUzSzBZcXJLMDdJRE1MRFRpYnQ2YUdZek9XVXhMcGlseVRzSUNNclg0UTN2SUNlU0xJWF9iUkpjcV9YTUhGd242WUN0VzVSZ2N6VHVvWWFGMlB1WFBqeFZVOEJYdkhVUkJURVFSMm1IdjJocnBOR2x4M1J1OUVWTnlDRFhqQXI0?oc=5"
+    },
+    {
      "titulo": "SK Hynix acuerda la compra de equipos de litografía a la neerlandesa ASML por 6.530 millones de euros",
      "medio": "Empresa Exterior",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV1BYMVRNUXJMeUZRV0hWbnhKT2lELWhvMkRidnp5X0EzSzhXdWxZTHJQM21jSkRnU3ZMb3BjYWhuZ1NQU1Q4RVNmNEJKd2V5NGU5R0hoNDJSWXgyTkNaOTEtQ3hlZmdoVXA1QmlKcEtlczhwZEdZQWxPSFJ2N29XNG85aVJUWWZxMDdkVXZwMkt3eF9UT0FwOGZObm1UYllKcG50aWJLVlhubGVhbWI0X2hsN0h4ZFg2bTRZbl93Q1RhYzFCX2ZsVXd3?oc=5"
     },
     {
-     "titulo": "La surcoreana SK Hynix comprará escáneres DUV a ASML por 6.900 millones de dólares",
-     "medio": "TradingView",
+     "titulo": "SK Hynix comprará escáneres DUV de ASML por 6.900 millones de dólares hasta 2028",
+     "medio": "Investing.com España",
      "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tWnpsR3p0QklQcEMweWo3ZXFqNHhmUUlCWERCeERGTUwyYzlJUEpMRnNReWtKV2ZnRVJxVnpsbmpvbXk1d2lRYjlyZ3ZqZzhTZzJBNlhId1J6VXY5SzlMR0E0dV9iaTBVVTNYRkdNa1U0Mi13SUlB?oc=5"
-    },
-    {
-     "titulo": "SK Hynix busca comprar herramientas de fabricación de chips DUV de ASML por un valor de 6.900 millones de dólares",
-     "medio": "Cryptonews.net",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54eDB5YlhmVGVXb2p4SDZBaUttVmU2UV9QU0JmX2luT21oc1JQbG04OE5ocHJVNms0SFZmYXA3X1lrV1k3RFJsZG5JdUNqdHlCanBNNGdPME1lT19SQkE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYjdQVF8tVExTWjBVb0tEaU9VM3l1a3VWUkRmOVAxb1VsUGU0Ql9tV2NCekNrbkd3ek84R1l0T0g4WXdzckxzS2J0cUF5c1J5aEFuV3MwYXhCTm9uODgzR2R5VVprWWVVMHhiOVhXQU1LbUJQRTlQNjZReDNjSVJGVnRoLWl1dkh6cG96STJYZHFrNDVlU1FESEM2WGwzcFRtOGtCVnI5aW1sNC12U0hZSzNBTzJ6RzViVjJQM0x2V0htWm1SNlJhcmo0M1BYcGpC?oc=5"
     }
    ]
   },
@@ -418,7 +418,7 @@
    "grupo": "vigilancia",
    "titulares": 11,
    "medios": 11,
-   "tono": -0.09,
+   "tono": -0.18,
    "lectura": "negativo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -430,16 +430,16 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1ZXWWlVX2ZfbjdQbC10RlFhRzRHMWNBQ2JBd2JtcS1pdUoxSm1lM20xNElyVkFSc3NoRVhuc0Z5TC10WXctNXU3QndTa3UtRnRQRG5Ja1oyZWUwRW1Hem41MEpwZGI1bHR5LXlBSFd0SlBBenU3SFBXVExBWHpmbnVESXRaVjdveU1TUzEyV3djSG03ckhDa0RSQXlnZ1pUYy1wOVVHUHRTVDZzMXdWWlZRRTYtWWM?oc=5"
     },
     {
+     "titulo": "Missing Lafourche Parish woman found dead near railroad tracks in St. Charles Parish, police say",
+     "medio": "The Lafourche Gazette",
+     "tono": -1.0,
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQQ014UUloaU1GX1FSLVl6bVFjYzRHdGNtODlBczVtOUttZVVUTEpfM0hxaUdSdVhfdWowSU1HWTd3cXFBM1RzNDYybl8wNkk2SEN5UXRpaE1KeHFDRnFXTUJIeGhuSHNxbVRlTFkyMWRKRDBqWUFvODQ5MHJDOWJxeGtJNjQ1M2lVSVlsQUJrajVDdFlNUGJEY3c0Rk9zSElkbGtWdWlrT3ZKOTlaaDhUaDl4Y1ktZ2Y2aU4wTTBNRGRVeFB4OUdwMzB5RGJlLXE3eFJUaVRzUDhBWUlXWDNHV3lVUWRwN1Z4UERQNDQ0R1c4cjZEa0d1ZUx4Z2RvclhjTHpVQzVFNU1FTjNFUmY5WlBad2g4NkpyYnB3?oc=5"
+    },
+    {
      "titulo": "Berkshire’s BNSF Could Add “Almost $600 Million a Year” Without a Single New Customer, per Kyle Grieve",
      "medio": "TIKR.com",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdG9YX0FkeTdhR3ZrRnFSTkViOEViRGszM0NWTlMwZ3NycFdHcWdJQjZIUEZaM2YydDFYYlZhQm9JM193emZaVTR4aVFvZG5XaFpUNVJXSTJIM3d1VXBNTHB1X0dOdjdoallzZXl6Q19NSk1YNXoyZjc5TWZDWHRXbXZPZGYwMU55TVlXQjh6ZG8yci1VbzlpWlBTRzQtcEIzTlBPRTN1X3lqbGRYWXgtei1PY3lGRnpVaEZUT2dzNmQzMDFO?oc=5"
-    },
-    {
-     "titulo": "BNSF prevé demoras de hasta 48 horas en hasta el Año Nuevo",
-     "medio": "Info Transportes",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdU50eVl5OC03c25sbzFlOVp0ZlcyNzVENG9KSjEyWHJ3UWRlNVdQT1kwSjFmQ1dJeUVpLXNzOGRNeXpvekg0NFh2YkQxaWN5cUZ2VmM5Q3U2MVZISzdxbzEzMHp4Q0NPcTFvNmI5c0t5UE1PcGpjdloxT3RrdWM0aUNUZk9WdXY0NDVfakRHa19YTDRQVEgyOEd5eS1JbnM?oc=5"
     },
     {
      "titulo": "Operating expenses (excl. COGS) of Union Pacific Corporation (TAH) – EURONEXT:2UNP",
@@ -452,10 +452,10 @@
   "novo": {
    "nombre": "Novo Nordisk",
    "grupo": "vigilancia",
-   "titulares": 16,
-   "medios": 16,
-   "tono": -0.25,
-   "lectura": "muy negativo",
+   "titulares": 17,
+   "medios": 17,
+   "tono": -0.24,
+   "lectura": "negativo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -524,8 +524,8 @@
   "lly": {
    "nombre": "Eli Lilly",
    "grupo": "vigilancia",
-   "titulares": 16,
-   "medios": 13,
+   "titulares": 17,
+   "medios": 14,
    "tono": 0.0,
    "lectura": "neutro",
    "alarma_confirmada": false,
@@ -565,11 +565,11 @@
     "Bloomberg (vía Google)",
     "Crypto Briefing",
     "Cryptopolitan",
+    "Investing.com",
     "PrimeXBT",
     "Quartz",
     "Reuters (vía Google)",
-    "The Business Times",
-    "The Edge Malaysia"
+    "The Business Times"
    ],
    "n_medios": 11,
    "tono": 0.0,
@@ -578,21 +578,21 @@
    "url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main"
   },
   {
-   "titulo": "SK hynix to Acquire 9.3-Trillion-Won ASML DUV Equipment",
+   "titulo": "SK hynix invertirá 6.530 millones de euros en maquinaria de ASML para fabricar más memoria",
    "medios": [
-    "BigGo Finance",
-    "Businesskorea",
-    "Chosunbiz",
-    "TipRanks",
-    "marketscreener.com",
-    "뉴스1",
-    "파이낸셜뉴스"
+    "Business Insider España",
+    "Cryptopolitan",
+    "Demócrata",
+    "Forbes España",
+    "Geeknetic",
+    "Investing.com México - Finanzas, Bolsa y Forex",
+    "Zonamovilidad.es"
    ],
    "n_medios": 7,
-   "tono": 0.14,
+   "tono": 0.29,
    "alarma": false,
    "importancia": 23,
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43dGstM3o0bF9zWVhtT3JtcndSZk9EQ0ZUbHZ1eWZyQ0ZZcVFqcWpvY2pEX2VLV05lQzRrb1d6cDNDY0NQZ28ydkhJdnlXNzdhQjkxMUVsZWliLXBGSFI4UDYxX0Rjc0xLV0R4OWFJSTF6N1ZZ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdS1XQ0FYWjJsSUtEeFcwdkU1UEkzWW1qanRrbzJ4NDNZRzFJZTZlVnYzSy16dkJkcldzNk1Nc3hHQ3M3TDgzMV9mbGE3Z3VjSGd3WVhWX25xWE9qQUZRN1h4dHNiRHlyNEJnYTZ1aXpNd3VnQlNKcTJab2FrcG81MlRaQnNKZDloVlNUamlOZi02dmVYcVJvYlVJMUNPMGhDajBac1JKaXR6NTVIOWgzWENGZ2lLblRhVzhHSmxZWFVMNlAyNnBiTTRKMlNoZw?oc=5"
   },
   {
    "titulo": "SK Hynix to Buy $7B ASML DUV Tools",
@@ -600,46 +600,60 @@
     "Benzinga",
     "Briefs Finance",
     "GuruFocus",
+    "Quantisnow",
     "Seeking Alpha",
-    "StreetInsider",
     "TradingView"
    ],
    "n_medios": 6,
-   "tono": 0.57,
+   "tono": 0.5,
    "alarma": false,
-   "importancia": 21,
+   "importancia": 20,
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUzZGOUxZTzBGOXBNZlNvaUlGdEdFc2tJSUprZXk0c0JWdk9tSDd5U1FWMno1UkUwcVBuOHFXRkp4NUcyeHhvZ21KWWNiSUNEZHoxUVRlWFZQMUFkRTVkdzFxOTBoRzN5X1Q0c3BhUXZpRFRpbzNnbzN0Tkt6YUZlckM4bw?oc=5"
   },
   {
-   "titulo": "SK hynix invertirá 6.530 millones de euros en maquinaria de ASML para fabricar más memoria",
+   "titulo": "ASML secures €6.5 billion order from South Korean chipmaker SK Hynix",
    "medios": [
-    "Business Insider España",
-    "Demócrata",
-    "Forbes España",
-    "Geeknetic",
-    "Investing.com México - Finanzas, Bolsa y Forex",
-    "Zonamovilidad.es"
+    "BusinessLine",
+    "NL Times",
+    "StreetInsider",
+    "TipRanks",
+    "marketscreener.com",
+    "뉴스1"
    ],
    "n_medios": 6,
-   "tono": 0.33,
+   "tono": 0.0,
    "alarma": false,
    "importancia": 20,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdS1XQ0FYWjJsSUtEeFcwdkU1UEkzWW1qanRrbzJ4NDNZRzFJZTZlVnYzSy16dkJkcldzNk1Nc3hHQ3M3TDgzMV9mbGE3Z3VjSGd3WVhWX25xWE9qQUZRN1h4dHNiRHlyNEJnYTZ1aXpNd3VnQlNKcTJab2FrcG81MlRaQnNKZDloVlNUamlOZi02dmVYcVJvYlVJMUNPMGhDajBac1JKaXR6NTVIOWgzWENGZ2lLblRhVzhHSmxZWFVMNlAyNnBiTTRKMlNoZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmZRUE9YWjhpc3FwMGxhd19VdXlnME1OdEROX2UtT1djazNPOHVPcjB3TnpOMENqeklrZ1JTUmFpdFg3bXhwNWU2Q0M2ejhIcDRGZWx3VUZBNzd0aTlRTURoMGptRklLUlNVN2hiSU53dTZYOTRLY0RkSGx2STJFQnZTd3pwdTJXbFVyTjZFUmJVWUhpN3VLMF9B?oc=5"
   },
   {
-   "titulo": "La surcoreana SK Hynix comprará escáneres DUV a ASML por 6.900 millones de dólares",
+   "titulo": "SK Hynix comprará escáneres DUV de ASML por 6.900 millones de dólares hasta 2028",
    "medios": [
-    "Cryptonews.net",
+    "DiarioBitcoin",
     "Investing.com España",
     "MarketScreener España",
     "Quartz",
     "TradingView"
    ],
    "n_medios": 5,
-   "tono": 0.8,
+   "tono": 0.6,
    "alarma": false,
    "importancia": 17,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tWnpsR3p0QklQcEMweWo3ZXFqNHhmUUlCWERCeERGTUwyYzlJUEpMRnNReWtKV2ZnRVJxVnpsbmpvbXk1d2lRYjlyZ3ZqZzhTZzJBNlhId1J6VXY5SzlMR0E0dV9iaTBVVTNYRkdNa1U0Mi13SUlB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYjdQVF8tVExTWjBVb0tEaU9VM3l1a3VWUkRmOVAxb1VsUGU0Ql9tV2NCekNrbkd3ek84R1l0T0g4WXdzckxzS2J0cUF5c1J5aEFuV3MwYXhCTm9uODgzR2R5VVprWWVVMHhiOVhXQU1LbUJQRTlQNjZReDNjSVJGVnRoLWl1dkh6cG96STJYZHFrNDVlU1FESEM2WGwzcFRtOGtCVnI5aW1sNC12U0hZSzNBTzJ6RzViVjJQM0x2V0htWm1SNlJhcmo0M1BYcGpC?oc=5"
+  },
+  {
+   "titulo": "SK Hynix to Acquire Deep Ultraviolet Scanner from ASML for $6.99 Billion",
+   "medios": [
+    "Businesskorea",
+    "Chosunbiz",
+    "TipRanks",
+    "marketscreener.com"
+   ],
+   "n_medios": 4,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 15,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTlVJNkotOE1DQXZyU3IwQldoc0dUREZNQV9NY0V0WXpVU0pDTWNQeThqaDRaYktVdVY5dzZhRzRFS3VNT2lDalZxbEx6S0djNktsaVBkZEVGcG9qbm1lVTU3UFI0bVFKU2RXbmItYUt6VGlsdjFjVEFHUGVPbkNaRElUQWxtMVBxU0hOMm5HSlBaMDJsejN5VW1vZXNIcHM3Qkp1OE9VRzFhNHQtLVRhSUhRUnFxaTJZc1Q1aEV6SXFlQQ?oc=5"
   },
   {
    "titulo": "Invima alerta falsificación del medicamento Norditropin Nordiflex: utilizado como hormona de crecimiento",
@@ -670,19 +684,6 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlA4YnA5V0VBSWwxWW9zV09ub0ZwandfSzRlM3NTbnFkT2l6U2tZWmRrN3prWDU4Q1RoSnBDZVN2VUFRdVJzSHp4S3FKQ2JfRVh4MEt6M25DSFdsVmpYeGRkSWQ0dmFnX2MxUXFQVmdoT0Uyc2xvRFlsdkw4UVRGVFNGRmdSRXhlQ0F2X0pkcEJSVzVBcUl1dmtRONIBoAFBVV95cUxNc1NyWWlla0MyOTZrXzF1VmtmbktmUnRyTFR6dVptTGJ3aVhXbnlZc1ZqZXVKWUxDM2FfSm1JWHpuQmx4eUJMenQ3YU90TWdoWnJKeUVGaFJWaTd3bmZaUnhRQTdMeFFoZ3JpX2NCS213Nkk2STBOVl9hWEVCc2o1a0JaQW10WFVpRGZGZ3k2T1N1X1phQ29YNDl1QmN4Wksx?oc=5"
   },
   {
-   "titulo": "ASML secures €6.5 billion order from South Korean chipmaker SK Hynix",
-   "medios": [
-    "BusinessLine",
-    "NL Times",
-    "marketscreener.com"
-   ],
-   "n_medios": 3,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 12,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmZRUE9YWjhpc3FwMGxhd19VdXlnME1OdEROX2UtT1djazNPOHVPcjB3TnpOMENqeklrZ1JTUmFpdFg3bXhwNWU2Q0M2ejhIcDRGZWx3VUZBNzd0aTlRTURoMGptRklLUlNVN2hiSU53dTZYOTRLY0RkSGx2STJFQnZTd3pwdTJXbFVyTjZFUmJVWUhpN3VLMF9B?oc=5"
-  },
-  {
    "titulo": "SK Hynix acuerda la compra de equipos de litografía a la neerlandesa ASML por 6.530 millones de euros",
    "medios": [
     "Empresa Exterior",
@@ -694,32 +695,6 @@
    "alarma": false,
    "importancia": 11,
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV1BYMVRNUXJMeUZRV0hWbnhKT2lELWhvMkRidnp5X0EzSzhXdWxZTHJQM21jSkRnU3ZMb3BjYWhuZ1NQU1Q4RVNmNEJKd2V5NGU5R0hoNDJSWXgyTkNaOTEtQ3hlZmdoVXA1QmlKcEtlczhwZEdZQWxPSFJ2N29XNG85aVJUWWZxMDdkVXZwMkt3eF9UT0FwOGZObm1UYllKcG50aWJLVlhubGVhbWI0X2hsN0h4ZFg2bTRZbl93Q1RhYzFCX2ZsVXd3?oc=5"
-  },
-  {
-   "titulo": "SK Hynix Stock Rises Premarket After $7B ASML Order",
-   "medios": [
-    "Invezz",
-    "Stocktwits",
-    "TradingView"
-   ],
-   "n_medios": 3,
-   "tono": 1.0,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3dsMnRjUWdiWDIzcXhsaTdpS0c2elF1ZzlGWVMydF9YanZ2M2x0TVFRckF5LWg4bWhfV0Z3WnZhTDRTZE1SUVM3THc4VmFlOU1LYktCTkRPUlkta2VwVmF6ektXSHdhODI3dVdFdXpTVEV2U19ySnUwUDg2RjlEY2ZMdlRYMC1RclRVbGRZRVlYMHQyZU9MQUFRdnFjQUpLUDdwX3ZJNElYcU9Uc0tzalhsVHdNdw?oc=5"
-  },
-  {
-   "titulo": "SK Hynix Orders $7 Billion in ASML DUV Chip Equipment",
-   "medios": [
-    "Eurasia Business News",
-    "Startup Fortune",
-    "TradingView"
-   ],
-   "n_medios": 3,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXlfLVdvN1ZwVHVQRExHQ3VkeGFWS29PYkR4dmc5SWg4UkZidVNDU29RNWF4TmxoOXBScElHWkU3SDJLZnhVdnR5aElOU21VUTk3eWpUdlFrY0ZHcHoxWERSVWRCVklYRndwX3FYSXZRM2dKOVVqUG1MVWQ3NEF6VnBIcFdLc3RoWGtTSHNrQ2JfY1NGcnQxTlBwcHgtRVRPY0hBVTFFcVhZbzhQVG5PY3FqN05YaVNWMWlBdE4yUQ?oc=5"
   },
   {
    "titulo": "SK Hynix Plans Two-Year ASML DUV Purchase as AI Memory Demand Grows",
@@ -735,11 +710,24 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWW1aR2U4VldIM3FEeGUzY0ZCSjR4bUxRcVcySk9lRlZscHBOSEoyblEzTlp4ZFhMUWdzekxyMjVzZl9xeUJXVU5hTl9mZE5xR0ZITTdWX2dTaEtid3cwYktscDdReEJJb0JlV05YQ2NwQ0ZFVWY1SzFfZUlyNXdGWGlNRG9QUjlYQzN5bUNfR1dOejA?oc=5"
   },
   {
+   "titulo": "SK Hynix Orders $7 Billion of ASML Chip Machines for Delivery Into 2028",
+   "medios": [
+    "FourWeekMBA",
+    "Startup Fortune",
+    "عرب هاردوير"
+   ],
+   "n_medios": 3,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 11,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGxBOTkyNkk5Zk9aX1JVbFFpc2dFWmF3Q0tvTGV5blJmTHJMX3hnaW5obFU1Q3lFSS0zamZyQkRTbEtZREplaGhBVDZJT0FBZGhXVjVMWEJDQ0xQXzFGc1U2ZElRWG9yeG9FMHZQZ3Qtei1FOHdlVHVFWUY0QVM4SGFWMUViVV9sTXlTUzlaVUYzZFotQ01wLUZ1MDh5NU0?oc=5"
+  },
+  {
    "titulo": "SK Hynix Files $7B Order for 80-100 ASML DUV Scanners, Capacity Due 2027-2028",
    "medios": [
     "AI Weekly",
     "Breakingthenews.net",
-    "Investing.com"
+    "explainx.ai"
    ],
    "n_medios": 3,
    "tono": 0.0,
@@ -748,30 +736,43 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLUhkMFZ3VGdYcm0wYldEUW1rQlJGRklGMTdsN2NzYUNXQ0tqZ0J2VWdaMm4wRE5XWkx2ckI1SFVXaGpDWi1JSFVQZ3ZUTnhqdnpMRWI4WVRnM0JCaVpxZ3NiV2Z4VmQ1aEt3Y1k0Szl4aU9yM3ZTZllwMFo4YkpRSmhwakl6WUlnZlUweWJqZzdJdFF1TzFncFdOeDVXeTNVR0JGYg?oc=5"
   },
   {
-   "titulo": "SK hynix orders €6.53B of ASML DUV tools",
+   "titulo": "SK Hynix to spend nearly $7B on ASML chipmaking equipment",
    "medios": [
-    "GuruFocus",
-    "MLQ.ai",
-    "عرب هاردوير"
+    "AASTOCKS.com",
+    "AskTraders.com",
+    "US Muslims"
    ],
    "n_medios": 3,
    "tono": 0.0,
    "alarma": false,
    "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lU0hQZ3hMblZPcjFTSEswdV9MUlFQZVVTcnBJRnVWcm05TUdiZGRhV05MemhWUjVQblp5NzM3Rk5ER3pMZXpneWlfVmVBeWY0OHVTVHExM28tRWZJVWxjMndqZXFpMzA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGt5MkVFUERySDg3ZHlJd3JfRHdpTEVqQ1hVMzdXSlFCanVPVWw1MElmTnhnUUZ4c2NsSDBzZmJNc3NIdnpQMUpQbGhvNE1NaWVjWHpNUk1EdS1wbkpMZ3hqRmpvbzNaYThISUhfazRxb0FFejJTeWVmblJHQmdGNUlvTHVISDI3bnBZbmVNUHRvN3FTREVPcTl30gGqAUFVX3lxTE1kSkZpTjFQc3ZzZ2FNdWRwM1RPMld1WW5XNURGcERyUk1HTVFab2UtZ1Y5WmxNV2hMOUVOdEZqVTlOZDZHNlUzOUxpYWYxRk9JZTJ6WVFTS0RQT2pSeXJ4UEw1VVVGdGVYS2VmM3NuNGFZZTB2R0V3RlNLMUpZYW1GZENXdkFCSFVzd2dPOGFEeVp5VmlDUXpwdVduaXZtZkJIb0UyWlg4Mkh3?oc=5"
   },
   {
-   "titulo": "Judge says paid access to Trump's social media posts likely unconstitutional",
+   "titulo": "SK Hynix (SKHY) to Invest $7B in ASML Lithography Tools",
    "medios": [
-    "Bloomberg (vía Google)",
-    "Financial Times",
-    "Reuters (vía Google)"
+    "GuruFocus",
+    "MLQ.ai",
+    "StockTitan"
    ],
    "n_medios": 3,
-   "tono": 0.0,
+   "tono": 0.33,
+   "alarma": false,
+   "importancia": 11,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNTk4RkhpNXhndVp4Tk11UFhZSWRXVkVmVzQ0WUhJNmVDc1BnaTl2Z2hxUERxckJGTlJ1MXIxUUlUcEFhU2VIMnBoY2VuUHNpekxCUjJhRGtkMlZaNTJrWUZPSGVKeE5rTWlRNzRHaHNGZ1lWeGtidnR5dWQ0c2lCOG84ZG1Hb1hqWlZYMEVFckRsQWRGaWc?oc=5"
+  },
+  {
+   "titulo": "Mundo 2027 S.l.",
+   "medios": [
+    "Nasdaq",
+    "The Motley Fool",
+    "elEconomista (vía Google)"
+   ],
+   "n_medios": 3,
+   "tono": 0.33,
    "alarma": false,
    "importancia": 9,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90b0tBaVJUOUtPWFhKNjNHb1oxaTBPYXRHZjZFODl4dXRUampwY0V0bGsxcUYybEpqa0R6ZU0wak1YVmkySVdjTnM5b2Zjc0VuenB2NzRBREZSa2IyRHc?oc=5"
   }
  ],
  "fuentes": [
@@ -788,7 +789,7 @@
   {
    "nombre": "elEconomista (vía Google)",
    "ok": true,
-   "titulares_24h": 83
+   "titulares_24h": 85
   },
   {
    "nombre": "El Confidencial",
@@ -843,7 +844,7 @@
   {
    "nombre": "New York Times Economía",
    "ok": true,
-   "titulares_24h": 44
+   "titulares_24h": 43
   },
   {
    "nombre": "BBC Economía",
@@ -893,7 +894,7 @@
   {
    "nombre": "Google Noticias: Inditex",
    "ok": true,
-   "titulares_24h": 9
+   "titulares_24h": 10
   },
   {
    "nombre": "Google News: Inditex",
@@ -908,7 +909,7 @@
   {
    "nombre": "Google News: Visa Inc",
    "ok": true,
-   "titulares_24h": 18
+   "titulares_24h": 16
   },
   {
    "nombre": "Google Noticias: Air Liquide",
@@ -923,7 +924,7 @@
   {
    "nombre": "Google Noticias: ASML",
    "ok": true,
-   "titulares_24h": 26
+   "titulares_24h": 27
   },
   {
    "nombre": "Google News: ASML",
@@ -933,7 +934,7 @@
   {
    "nombre": "Google Noticias: Union Pacific",
    "ok": true,
-   "titulares_24h": 6
+   "titulares_24h": 5
   },
   {
    "nombre": "Google News: Union Pacific",
@@ -948,7 +949,7 @@
   {
    "nombre": "Google News: Novo Nordisk",
    "ok": true,
-   "titulares_24h": 9
+   "titulares_24h": 10
   },
   {
    "nombre": "Google Noticias: TotalEnergies",
@@ -963,12 +964,12 @@
   {
    "nombre": "Google Noticias: Eli Lilly",
    "ok": true,
-   "titulares_24h": 9
+   "titulares_24h": 10
   },
   {
    "nombre": "Google News: Eli Lilly",
    "ok": true,
-   "titulares_24h": 22
+   "titulares_24h": 24
   }
  ],
  "aviso": "Tono automático de titulares (-1 muy negativo, +1 muy positivo) con diccionario financiero. Es un termómetro, no una orden: la interpretación la hace el informe."
