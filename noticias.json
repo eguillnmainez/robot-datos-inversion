@@ -1,24 +1,24 @@
 {
- "generado_utc": "2026-12-30T06:03+00:00",
+ "generado_utc": "2026-12-30T07:25+00:00",
  "ventana_horas": 24,
- "fuentes_ok": 36,
- "medios_distintos": 178,
- "titulares": 1091,
- "tono_mercado": 0.033,
+ "fuentes_ok": 39,
+ "medios_distintos": 198,
+ "titulares": 1130,
+ "tono_mercado": 0.028,
  "tono_mercado_lectura": "neutro",
  "acuerdo_entre_medios": 0.05,
  "tono_por_medio": {
   "Expansión": 0.13,
   "Cinco Días": 0.03,
-  "elEconomista (vía Google)": -0.01,
-  "El Confidencial": -0.2,
-  "Investing España": 0.0,
+  "elEconomista (vía Google)": 0.02,
+  "El Confidencial": 0.0,
+  "Investing España": -0.1,
   "Europa Press Economía": 0.3,
   "CNBC": -0.33,
   "MarketWatch": -0.2,
-  "WSJ Mercados": -0.1,
-  "Reuters (vía Google)": 0.06,
-  "Bloomberg (vía Google)": -0.01,
+  "WSJ Mercados": -0.06,
+  "Reuters (vía Google)": 0.05,
+  "Bloomberg (vía Google)": -0.06,
   "Financial Times": 0.04,
   "New York Times Economía": 0.06,
   "BBC Economía": 0.02,
@@ -28,12 +28,12 @@
   "BCE (comunicados)": -0.07,
   "Reserva Federal (comunicados)": 0.05,
   "Google Noticias: bolsa": 0.23,
-  "Google News: stock market": 0.03
+  "Google News: stock market": 0.0
  },
  "temas": [
   {
    "tema": "Inteligencia artificial y chips",
-   "titulares": 86,
+   "titulares": 91,
    "medios": 24,
    "tono": -0.1,
    "ejemplos": [
@@ -56,9 +56,9 @@
   },
   {
    "tema": "Geopolítica y guerras",
-   "titulares": 95,
+   "titulares": 96,
    "medios": 18,
-   "tono": -0.1,
+   "tono": -0.13,
    "ejemplos": [
     {
      "titulo": "El dólar roza máximos del año tras el ataque a Cuba",
@@ -79,8 +79,8 @@
   },
   {
    "tema": "Bancos centrales y tipos",
-   "titulares": 50,
-   "medios": 16,
+   "titulares": 48,
+   "medios": 15,
    "tono": -0.04,
    "ejemplos": [
     {
@@ -102,9 +102,9 @@
   },
   {
    "tema": "Divisas (euro/dólar)",
-   "titulares": 40,
+   "titulares": 37,
    "medios": 13,
-   "tono": 0.07,
+   "tono": 0.1,
    "ejemplos": [
     {
      "titulo": "El precio del Bitcoin hoy, 29 de diciembre: el Bitcoin desciende hasta los 48.405,59 dólares",
@@ -135,20 +135,20 @@
      "tono": 1.0
     },
     {
-     "titulo": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-     "medio": "CNBC",
+     "titulo": "Técnicas Reunidas vuelve al Ibex 35 después de siete años para sustituir a Acciona Energía",
+     "medio": "El Confidencial",
      "tono": 0.0
     },
     {
-     "titulo": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains",
-     "medio": "WSJ Mercados",
-     "tono": 0.33
+     "titulo": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+     "medio": "CNBC",
+     "tono": 0.0
     }
    ]
   },
   {
    "tema": "Pánico y volatilidad",
-   "titulares": 11,
+   "titulares": 12,
    "medios": 11,
    "tono": -0.33,
    "ejemplos": [
@@ -196,7 +196,7 @@
    "tema": "Empleo y crecimiento",
    "titulares": 4,
    "medios": 4,
-   "tono": 0.0,
+   "tono": -0.25,
    "ejemplos": [
     {
      "titulo": "La otra cara de la IA: la gestora de activos de Deutsche Bank creará más de 100 empleos en Madrid",
@@ -204,37 +204,14 @@
      "tono": 0.0
     },
     {
-     "titulo": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-     "medio": "MarketWatch",
+     "titulo": "El PMI de servicios de Rusia cae a 47,6 en diciembre por la débil demanda",
+     "medio": "Investing España",
      "tono": -1.0
     },
     {
-     "titulo": "Russia's manufacturing grows in December for first time in five months - PMI",
-     "medio": "Reuters (vía Google)",
-     "tono": 0.0
-    }
-   ]
-  },
-  {
-   "tema": "Resultados empresariales",
-   "titulares": 3,
-   "medios": 3,
-   "tono": 1.0,
-   "ejemplos": [
-    {
-     "titulo": "US, Europe Look Beyond AI, Oil as Earnings Growth Diversifies",
-     "medio": "Bloomberg (vía Google)",
-     "tono": 1.0
-    },
-    {
-     "titulo": "India’s Vedanta group targets $50 billion revenue, $20 billion profit over next two years",
-     "medio": "Investing.com",
-     "tono": 1.0
-    },
-    {
-     "titulo": "¿Por qué esperar a comprar acciones de Intel después de los resultados trimestrales?",
-     "medio": "Estrategias de Inversión",
-     "tono": 1.0
+     "titulo": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+     "medio": "MarketWatch",
+     "tono": -1.0
     }
    ]
   },
@@ -255,15 +232,33 @@
      "tono": -1.0
     }
    ]
+  },
+  {
+   "tema": "Resultados empresariales",
+   "titulares": 2,
+   "medios": 2,
+   "tono": 1.0,
+   "ejemplos": [
+    {
+     "titulo": "US, Europe Look Beyond AI, Oil as Earnings Growth Diversifies",
+     "medio": "Bloomberg (vía Google)",
+     "tono": 1.0
+    },
+    {
+     "titulo": "India’s Vedanta group targets $50 billion revenue, $20 billion profit over next two years",
+     "medio": "Investing.com",
+     "tono": 1.0
+    }
+   ]
   }
  ],
  "valores": {
   "itx": {
    "nombre": "Inditex",
    "grupo": "seguimiento",
-   "titulares": 14,
-   "medios": 13,
-   "tono": -0.07,
+   "titulares": 13,
+   "medios": 12,
+   "tono": -0.15,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
    "alarmas": [
@@ -307,9 +302,9 @@
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 11,
-   "medios": 10,
-   "tono": -0.09,
+   "titulares": 10,
+   "medios": 9,
+   "tono": -0.1,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
    "alarmas": [
@@ -353,9 +348,9 @@
   "ai": {
    "nombre": "Air Liquide",
    "grupo": "vigilancia",
-   "titulares": 11,
-   "medios": 10,
-   "tono": 0.18,
+   "titulares": 9,
+   "medios": 8,
+   "tono": 0.11,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -365,12 +360,6 @@
      "medio": "IndexBox",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDM0aDBVX3o2UnRZd3pfZ3RkQ3NnVUNDa1R5WExmd2gtNzFMWnZuZmV3bTJsa0JMVHpjZ2Etc2xGSE9LU3hGT05wMFFtQUIxRzRmOUl3ZktoU0tFb3N0c2RXTWZSNGhFejdvV2xOR2xGQ0RnVTdwemhBdkN4QVlkY2FSZjV0bGJlb3hSMmtkR05oamh5aVRqa1dKbzJqbi14OGZXYVQ1WXlyMU1vZUdCR1Q3YnBhcTE3NXM1bjVHWkVNRk5INU9LYg?oc=5"
-    },
-    {
-     "titulo": "United States High Purity Methane Gas Faces a Quality-Control",
-     "medio": "openPR.com",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQktQbFEwN2haMjlENEJDMkJ4MUFWeEo5cHFSS3I0UXRZQzBqblNnZi1TY0dGR3puVmlTR1hHb2hxNGk0UFQtdktLTGRub3BIYjhnc3JLRVd5czNGZk1kLXVaX0IwWVdvWDFwYmp4aURiYVJ3SFdpREx1NHU5dmxSbXFGNEtjanFzY190N0d1SU5OZHk0V3NyM2wweHlNZw?oc=5"
     },
     {
      "titulo": "Curiosa incoherencia: La ministra de Sanidad en funciones y líder de Más Madrid Mónica García privatiza por 5 millones otro servicio en uno de los dos únicos hospitales que gestiona",
@@ -383,16 +372,22 @@
      "medio": "El Español",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOajh3U20zck9DeEdCNXF6My1rcC0wLWNZUFFWcTc3clVnY0hVTWdzekdabklZVmJwamdYTExkaktLVnZ1Ti1ENHVOcExjMF95ai0wd3JWbGxtMXh1ZTR3R1cwc1dEbU5ucUJ3QlRuQmljT2ROQkhrb2VtdWFIbG9qN2tOY1FmNzd6akNtbkZmRlFrc0Q5RXRsZHlrUUU1eUhBOHFuTk9PLTVPR2FlMHZsYlNwQk1uNzVDUGNES1htRHNGMUFSS2xFbDlJdVk1WnpOTi00NXR0VnlkWEJiQmxrNklTbVJvVW11bFFSTlFlZTJ5T0JIN2o00gH8AUFVX3lxTE1lMVpYRWg1dnRTV0FpMElIZklzUF94Zk10dzBjeHE1QVVwNmJzdDB1ZUp5cl9KeGozaWpxWXZOSDI1dFIzZTRDVmJYM1B0OW1wZTU2bUltYy1PREJ0dTU0bVduNWhVMmpfMUtRX21LZkFaWnVGSy1KR2VVRkV4VTFLMElLM1JhTnQ0Vnl4dUU2eUpaS0d3dmRSSmdTVVR6a1BDR05Wb3N5NHRLX3VZTHJhcWtSaEtMLUNIVFV4Q2FBOS1wbC1FcGtqcXJEemNjWEY3bmVKM3Z5VERxOUZncnZpUnhjMjhveUpwTjAtajhtRi1NUU5TRHVlWk1HYg?oc=5"
+    },
+    {
+     "titulo": "Mónica García recurre a la sanidad privada en Melilla con un contrato de 5,4 millones pese a sus críticas a...",
+     "medio": "La Gaceta de la Iberosfera",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNd0U1QUhTbjAybkh4S08yV2U3MFRPdDNhdEhOV2c2OUM1MGNSOTh5SGFnUTFlRU9Wam9kMlNsSFhLMWtjNjdnZXlCazdmZjhCbnN3ZE16REtWdU5wcDlLVWpEN1pTVXBDQU1QZ2I2RGk0WVFncHNUT1N5OV9IVmJMLWhtNkRDWTVyQ0s3OUw5Z29IREZ2ekdQWmF3Zi1jalRWeTk0UUZwcXlfTWxEOWlMTXhNVzFBdFhkUFd2WXhFSjhfdVRJMi00Q09wS2U0elNiNDI3T1p1c256ZjVjVXVSeUVaUk5TMFRRdXFVNXk3S1E3SEYtdjYyRlpHOWvSAYICQVVfeXFMUHdvcU1GYWg1RnlJZmVVRzNhejljbjZSSjk4YWQ0MWlaaGlScnprU0M3d19sWk5lMVFrQl9LU0NPdnIxOUpPaDVIZHRZVUNjY09icDM5WTlIZWpOeU9nTEdEQkFQRWI5MlkyLVZOcjJBb1pIdmdDQVd6UEZOc05HYmtkclcyU3FCYVZSalN4NllmMVhYcjhRTWRISGtUNFpVemE2dzhXV294NnNhQ0dkT21IYkNDZG5SZ29tM2lWV0ZTdzJHZUtIYm5KTDl2U2ljQmpjTzFyTGR3SFI3SDFpd19ZUGpNR25QckJHS1V1ME1hYnNjMUpLUkZ0YzBNb1UtRVNB?oc=5"
     }
    ]
   },
   "asml": {
    "nombre": "ASML",
    "grupo": "vigilancia",
-   "titulares": 34,
-   "medios": 27,
-   "tono": -0.06,
-   "lectura": "neutro",
+   "titulares": 28,
+   "medios": 22,
+   "tono": -0.08,
+   "lectura": "negativo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -403,46 +398,77 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2NSVkoyV1ZfQ0NLXzNnT0RUT0Fsai0xdERFV0dBRU1mN1htTksxYzVKRDIzdFkyeWZma2pUX3l4R2Z4eWRWZlpDX2ZNNUdMRzJIbk5ZeE01RWlxWGM1ai1xdXdETlppckIwR3I3eDNGN0VXbk8tQ3VoeG45YndjblF4c3YtRUxOcVk5ODR1Y29aVEFIR1NIT2pTQjJ1aHRsbnQw?oc=5"
     },
     {
-     "titulo": "Trump's Chip Decision Exposes a Bigger Risk Than Nvidia",
-     "medio": "TradingView",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnhQeUVLRWZpeEZ2UGROT3ZMeUxscGk5WEtDbjc2ZHdadnMwQ3ZwQXVhcVdVVTZlOGpfSGZ6QmtveFRjUlZTeW1VR2pOYmVJNEU4ZzdNTldNa3FvNWNyM1h1YkVLUUlBUlI3R3JBMkthckxBOFpyMnl2VEUtYkRpVXcwVWhNSThTcVBmUk5TMExjUExBLUQta2xCMHd0VmtaZ1Z1bE5pcnptR0hpX2VRQmdwLXg?oc=5"
-    },
-    {
      "titulo": "La guerra de los chips ha entrado en una nueva y peligrosa fase",
      "medio": "Infobae",
      "tono": -1.0,
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGdRVGVvQnY5OXFuTllSLV9KSjBacmozMW5mV19LcGV2QjBGT2o1dUNTYUdHX3VHbTIwWGd5Z3NPR2hpQ255dUtiYl9iTndhU3hmVTk2ZEF1WUozTkQ1QmhsaVVkLWs2SVhwVXFJMUw3a0ZoaXVXUTRONFE3MFpZZXQwZWVNQ2RpZVNjWnJ0REJRSjZXR3Nac3JEVTJLblpiOEU3VnhDWU14QmNnbEHSAcgBQVVfeXFMTnoxazctR1NCcHI1WFJfekZURlB5YTRDcllhLVpvaTZsMW5YcXcxNUIzQ1cyQmZIRnhXaFpwSlowUlgzYzNab3dKLTV0MWJUZmNuNHhLaHlITlktSEM5R1ZkcjNPMUNMdno4S0gtV0JlbmdYV3ZDTS1aTjFWdXloa09pRm1tTnFvTlZ2T3FYankwNXFqOGVnQkdsb2hodF9Bdlh4SVVkUmlVdzBkbFNMMHl6UlpvMkpaWXVlRW81VkFRLW5LYm1DdVY?oc=5"
     },
     {
+     "titulo": "Trump's Chip Decision Exposes a Bigger Risk Than Nvidia",
+     "medio": "TradingView",
+     "tono": -1.0,
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnhQeUVLRWZpeEZ2UGROT3ZMeUxscGk5WEtDbjc2ZHdadnMwQ3ZwQXVhcVdVVTZlOGpfSGZ6QmtveFRjUlZTeW1VR2pOYmVJNEU4ZzdNTldNa3FvNWNyM1h1YkVLUUlBUlI3R3JBMkthckxBOFpyMnl2VEUtYkRpVXcwVWhNSThTcVBmUk5TMExjUExBLUQta2xCMHd0VmtaZ1Z1bE5pcnptR0hpX2VRQmdwLXg?oc=5"
+    },
+    {
      "titulo": "SXXP: STOXX 600 Hits Six-Week High as European Bourses Outperform US Stocks in 2026",
      "medio": "TradingView",
      "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVndldW9kRDFLUmFWSFUwZVFoVm0wUFFEZlhFN3NIb3hiLWYxaEl1NFVscVl1ZVdnNkFLNWpZR2lHSC1kNDVScU5JZ1RTWE9ic0ZHV3BJdEhUZkhiM2FraEY0SExFN2lZS0pDejVmNTlYWGYtMkR3TlVTV0lBOGN2WEtnUUQyYk1sOVRqdmFTZUFJalFvRmFLdGNiWkY5bENTVVRWUnd3X2xrS201NGloSnhTakR3Nk9zcjNGTEhRY280dlc4ekY0LVlha3pjVV9HNGRkVzl5dFNKU2hFM0pVTUhDRThlSEZSQkNSbE5FT2RSVFRX?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUGpMMHJzSzJvN0JENG8zUlptazNBQ21PN3BwNHROTERwa2ZXMUtMdS0yZFJBVU9mS0ZkM3ZxUFU3cTFPNlNyUlI0U1dNZUQwYjlUaGdhMEpZZlNDdmkyQS1HRXY4YV9xZHF6a0NfTWZabzZjaXo2NWo3bnFXc05wcURQeC1WbTZuZ1lRMXJFc09HRU9VU2ZEVW1rQ0x3STQ2X2I5TXVPazJYOHFnUE1FbHBweEJFVGVaMW1yY0JxLUt3bWN3WU9neWJGOGtZSDNMNy1GMUEwZ0dyYVU?oc=5"
     }
    ]
   },
   "unp": {
    "nombre": "Union Pacific",
    "grupo": "vigilancia",
-   "titulares": 0,
-   "medios": 0,
-   "tono": null,
-   "lectura": "pocas noticias",
-   "alarma_confirmada": false,
-   "alarmas": [],
-   "ejemplos": []
-  },
-  "novo": {
-   "nombre": "Novo Nordisk",
-   "grupo": "vigilancia",
-   "titulares": 19,
-   "medios": 19,
-   "tono": 0.07,
+   "titulares": 15,
+   "medios": 14,
+   "tono": 0.0,
    "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
+    {
+     "titulo": "Berkshire’s BNSF Could Add “Almost $600 Million a Year” Without a Single New Customer, per Kyle Grieve",
+     "medio": "TIKR.com",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdG9YX0FkeTdhR3ZrRnFSTkViOEViRGszM0NWTlMwZ3NycFdHcWdJQjZIUEZaM2YydDFYYlZhQm9JM193emZaVTR4aVFvZG5XaFpUNVJXSTJIM3d1VXBNTHB1X0dOdjdoallzZXl6Q19NSk1YNXoyZjc5TWZDWHRXbXZPZGYwMU55TVlXQjh6ZG8yci1VbzlpWlBTRzQtcEIzTlBPRTN1X3lqbGRYWXgtei1PY3lGRnpVaEZUT2dzNmQzMDFO?oc=5"
+    },
+    {
+     "titulo": "Union Pacific ganó 132 millones de dólares con el recargo por combustible",
+     "medio": "Martin Cid Magazine",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLWoxcGpKN01NT0taVkpYQ3VGbENoUEttOEptVmlGdXRsVlhtdjhoaV9oYnRUNmJfRFFaVFJsUXVDbm5FRzBCNkZvVHhucWdHY0RCUXlnSmRSQk1PaGZWZmhSb3AycFd2VnVyekowY0tkQlhTdGRYSDQ4dTR2U3QtQnFUYUxZczFZVEFsWVpYa3FxQjdFc1lJWlc1bjBnLXZxNldILWYtdk9YUGRNSHJ1RHNyUlBQMU1NcGZV?oc=5"
+    },
+    {
+     "titulo": "Former Missouri AG Andrew Bailey rails against Union Pacific merger",
+     "medio": "FOX 2",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmxpOFVlQjZtRWNSSjh0emxTTmM1cGowWnNZeUpLM2Q1a0Ntc3M0aFBaaXJ1U1c4RG43RkNZOG5NekxHaXlnbDhfRHVaMV8tZVZfRi1rQU0tRXl0ZXo2WWFNekVxeDhCbTNGb2tDSl9SNG02QTVLZ3Z1VHVTa0o0T0tmNEUwT1FZSE55MDdLN2VUNlgxeVc5bjY5X0pnX3V3NURTetIBqgFBVV95cUxOZWJrOWhFTHlVYkhlckppVUZsRkd0MVpaY3lTM19TTXBKVXZJYmZLbzhJaVFLcFM4MUM2Y0ltSEw4QUVlVElDai15T1F2SUk5OWgtQkkxZHN0TXZLb3NHX3BkMEZkenppRXFJY0g2amZJSmY4RG9MM3F0YTA2QnZiVHk1RndZYnE5SENBZnpCUlMyZ3FkTnlsUWY2RmJybnI1Z0VjMnNyUkllUQ?oc=5"
+    },
+    {
+     "titulo": "Union Pacific train derailment shuts Houston highway",
+     "medio": "FreightWaves",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUWpmTVBkSHVUMUc5UWlwbkptdjN2WnFPcmVqLWkwN0tUNHhCMWtzZV9neXBDQmplelF5NFRFWVpwclBhb3M4MjZ3aEl1QVBTbDJUaHdVd2tIeVZpZjA1eG1yVDJSYjBzU0tFelI2R0NUUGlHSHBwN3dHRWluS2NUX1IzUDdWdmN5R1BLV2k4OA?oc=5"
+    }
+   ]
+  },
+  "novo": {
+   "nombre": "Novo Nordisk",
+   "grupo": "vigilancia",
+   "titulares": 24,
+   "medios": 22,
+   "tono": -0.03,
+   "lectura": "neutro",
+   "alarma_confirmada": false,
+   "alarmas": [],
+   "ejemplos": [
+    {
+     "titulo": "Invima alerta por Norditropin Nordiflex falsificado: pide no comprar el lote LK92638",
+     "medio": "Minuto30",
+     "tono": -1.0,
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaXpCZ0JaU2VSRUtjMVc2aTgxUlMxNUJwa21GVUp1b2owVUprMnZVZUNyTUJtNE9EbjZHc0lQYXlVT1R6cnZBNzNiRGF1SGF4QjZNSkQ0aUZ4Z1lGVFYwMkgxMWMtc2VOakNCUGxaRko3X3RWcldxcnpYNHJ3Q25qckFtV1FUbXhNb1E?oc=5"
+    },
     {
      "titulo": "Novo Nordisk Foundation Postdoctoral Fellowships at Uppsala University 2027 – Up to DKK 3.6 Million in Research Funding",
      "medio": "Global South Opportunities",
@@ -460,22 +486,16 @@
      "medio": "Moomoo",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1B0WTdtY19yZDUwRHBGS2J3WlJ1ZUQzSWU5d0d4WjdsNEZRRDNxYm5iWHNsSnBwX0xfT3FBVjkyMTkyT2ZxTGxxdTlkVzRmNkRTS09FM1Vtc0M0MFVMT0dZZU95OVlodnQ5SGJJSFBFTktvSzNfd3o0NGNXd3NYa2ktQTZPT0hRam9FYkpMeUtRUWpXU3l5R1hkcmh0U0JnYnc?oc=5"
-    },
-    {
-     "titulo": "Great News for Eli Lilly Investors Heading Into 2027",
-     "medio": "AOL.com",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjTlpzU1ZWdnM1NUdJMTVReHhsNUZrcVFRN1pjZkdGMU5Fc1RMb1k5cl9MN0sxZU5TSS1KWDcxSGN2OGVWSGVaVzc0Slp1ZjdDLUpfTE9yXzJEMmtFSWFzb05pTjNhVWhsajZEdTJWcjQ3Q1FMdTFIVm1MdDdCV0U?oc=5"
     }
    ]
   },
   "tte": {
    "nombre": "TotalEnergies",
    "grupo": "vigilancia",
-   "titulares": 13,
-   "medios": 13,
-   "tono": 0.0,
-   "lectura": "neutro",
+   "titulares": 10,
+   "medios": 10,
+   "tono": 0.1,
+   "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -484,12 +504,6 @@
      "medio": "Minuto Neuquén",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOekxhaDRYOVVuRWZ2R3ZNOS1KdDdXWFQ2Y1JkYk16X1B3Q0FDSlpvSUpJQkNpY2ItZWp0RXFnOUswa0dUcXN2ZE0yU1BiYlNpZGtJV3czaUYtcVZSRm5RcFdHR2NWOVl2b2hWajlpWC0tVEhITHBtTHhJbUpFS3poX3lTNUZjNURadVFkdjVfVEpnNzg0ZWdfSDZCYXFtajI2ZnpsV2dOYXNaWVQ1YVlpYk1FZ2dnSGRkVTB0TGtId2JGSWZTTHJ6UVBuOA?oc=5"
-    },
-    {
-     "titulo": "Kano Sanitation Board Seals Firm, Sanctions Mobil, NNPC, TotalEnergies",
-     "medio": "LEADERSHIP Newspapers",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00S3lCb1ZPZEZ5YjhZVzdybFpkOFlIU1BVdDdpOG9VdGFiZDA1Z0w2Q3g4ZC1peXZmZUUzWHRIaGNEY1JvQU9sM2l2b3JDeHppU0J4T2xKOUNkSm83b0VNNVVMMGVFUQ?oc=5"
     },
     {
      "titulo": "Vaca Muerta: TotalEnergies concretó un primer test de exportación de gas al Brasil a través del gasoducto Juana Azurduy",
@@ -502,14 +516,20 @@
      "medio": "pv magazine Global",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRHZGTTZUTXdxd1lsVmlNVlFpc1AxYl9KdUh2LUlfRURIVG1SZG9fX09iNHI0N0xaLTNsRVRXaW04WkozcVFzYXhOVGd5ZmxQRmV3RW1sRlZJWlAzMGlpNEE4OV95bmNnNDUwLWR1UDZTdF9ZZHVVVkRMaE42SmVkNTlSaHlNNFlyWWVKVVh6VVAzNWl2eENmYi1wOU5OX0Z4dVpiOUcwaHFtVk9kdHBENDdjX0ZLa1E?oc=5"
+    },
+    {
+     "titulo": "Are Investors Undervaluing TotalEnergies (TTE) Right Now?",
+     "medio": "Nasdaq",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTklWQVZseGZNbTVWMzZPVDdSUDNSRmxQU1gzeW5EdEdGblhuZE5iZ01wZFM5Z0VMbDFjRDFtTEc4c1N3OC1JWmc0UlRBYm1Oc1BrcHJsQkV2RG9sS2RDUTg1R3drMUtvUzFDeE9WTVdvSUxJYUtJVnVaZFlQRWtudWphTWlHaFdUM3l5QW1IZ0kwZw?oc=5"
     }
    ]
   },
   "lly": {
    "nombre": "Eli Lilly",
    "grupo": "vigilancia",
-   "titulares": 19,
-   "medios": 18,
+   "titulares": 20,
+   "medios": 19,
    "tono": 0.05,
    "lectura": "neutro",
    "alarma_confirmada": false,
@@ -544,6 +564,33 @@
  },
  "importantes": [
   {
+   "titulo": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
+   "medios": [
+    "Bloomberg (vía Google)",
+    "Investing.com",
+    "Reuters (vía Google)",
+    "Seeking Alpha"
+   ],
+   "n_medios": 4,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 13,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko?oc=5"
+  },
+  {
+   "titulo": "Invima alerta falsificación del medicamento Norditropin Nordiflex: utilizado como hormona de crecimiento",
+   "medios": [
+    "ELHERALDO.CO",
+    "La FM",
+    "Minuto30"
+   ],
+   "n_medios": 3,
+   "tono": -0.33,
+   "alarma": false,
+   "importancia": 11,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU2IwZzk2UHBkMVJUc05uNFhlZ29PUnFoOUM4MmpCallMcWFOZ1cwWUZudGhpVV8wbk5ibmp5VDlKcHFnVnhEQXlaOHBCQUZjYXhwVE1KbnRmWXZWWVpzbmxGMThuVG8wa0toUHFodURUUjJQU0pJWjlaVW94OF9sdGhvc053TlFIVkJuUlVMNjl4UnA3dS1vMDlWZlhyTVFhaUJ5QWstVzUzYk5PT281NkJrNE03SDlVajhwYWk5ekd0WUl6SzBTVzFEeFJMSjTSAeoBQVVfeXFMT0hzc3p5R3ZUek96MmxMajZnMGxJOVNUT3hpSnVwbW9JVHJWS0Iwd3gtTDduT3hPc0wzeloxQXVXMjdnSEhyNVMwbVVPTkY2WHlnaUxZLVdHQVRxeTlLOXQ3SmNVbXRyQnoyR2xkNnhSZjlvNFI1azJLZXZJOEFSZWUycTFNTHR1TnJkUDFSV215R2F0SHJWcU83TjJnX3dVZ3NLY0lNVnBZaXVFYVQxcTk2MWpFM2pHMUJaSXdISWUtZGNMdHR3ZWVaMjZZRk5qUTg2cnd5NXZKRzN6UVUxNTE1TWtoUk1YWWJ3?oc=5"
+  },
+  {
    "titulo": "TotalEnergies impulsa las exportaciones de gas de Vaca Muerta a Brasil a través del Juana Azurduy",
    "medios": [
     "Diario Río Negro",
@@ -570,19 +617,6 @@
    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main"
   },
   {
-   "titulo": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
-   "medios": [
-    "Bloomberg (vía Google)",
-    "Investing.com",
-    "Reuters (vía Google)"
-   ],
-   "n_medios": 3,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 10,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko?oc=5"
-  },
-  {
    "titulo": "Judge says paid access to Trump's social media posts likely unconstitutional",
    "medios": [
     "Bloomberg (vía Google)",
@@ -594,18 +628,6 @@
    "alarma": false,
    "importancia": 9,
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5"
-  },
-  {
-   "titulo": "Kingdom Holding vende casi 2.000 millones de euros en acciones de Telefónica, Uber, Meta y otras multinacionales",
-   "medios": [
-    "Yahoo",
-    "elEconomista (vía Google)"
-   ],
-   "n_medios": 2,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 8,
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeFVVaTg0UTQxNmlwVUM3SHEwZEk1VklDaERqdzQxMTRfUnczbkRrQ3ZtdkJXUlBCXy1ZWWxoMEJMODNUb20tekQtUl9NVkEtd05jb3B6alRvaFB4NzIwaC1kZ0dkMkF0WlNoYm9nc0VSaU42VE1XYWNFTURiVV82XzdYbHNjRVlmQWZGMW1KZFdYVWdKWWVwNU9wN3JRLVZqM1dIRlcxaURDTkNlbThFdFpHbGlMTS1fMnl4azF3STJjeHp3S2ROaXQxMGxBb0s0eFlxbWk3OG5wdWhER283c0h0NWhNb1hqbzNySVhWWEdqcUNnWTEwMm9WM3BjSWNUeUHSAewBQVVfeXFMTThVTVd2ZlpqQ3k4Wjlad3JDTlJ3SkQ4Q1RiRXUza3AtLXdtc084T3MxS2F2WG51Y29UTFgtaEwzbXFaOUhoWTdacWdFWkpXYkhEQnZMdm5ieDRZRk91UmoycXo5TFAyeDZmWmtaYTlKTVA0OURCT3VuTGQtN3JVZHljd09vTnFKQVFRa2U0VWFZRlY2QlJlN1JqMkowN1p0OTVrNVRWZHo2UUpHX25abno3cFdFZXdwcmhaM3FiNjZkWFpJOWNLY1ZBMHFCY0ZWRm1VcF9QdlI4Z1haYUNKS0ZVeWlCRWk1RE9FMVI?oc=5"
   },
   {
    "titulo": "European Stocks Close in on Record High as AI Sentiment Improves",
@@ -632,16 +654,16 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLTNXQ0J1OWNOUkt6ZzRNZ0FlTUZnUXhvcnpSS194amI2cmNXd1huTFc3NGpPT3cxV2dDQXM3STA3bVVBTFFRSmdCdF9tV0RLeFR6S01YMGtfX19weW9UZkFZQk43Y1h3S2RHTVZ2bFBpRDFDanZpclFjQWlXWlc1a0lrQUZTVWZHQmVUN0dVN0pwZUNLZFRjVkJiTnVQcUV4NmEybHJGbTU?oc=5"
   },
   {
-   "titulo": "Rocío Osorno encuentra los vaqueros de Zara que mejor sientan y combinan con todo por menos de 28 euros",
+   "titulo": "Why GMR Solutions (GMRS) Is Back In The Spotlight",
    "medios": [
-    "El Món",
-    "La Razón"
+    "Simply Wall St",
+    "Yahoo Finance"
    ],
    "n_medios": 2,
-   "tono": 1.0,
+   "tono": 0.0,
    "alarma": false,
    "importancia": 8,
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWHcxZlg1VkViSk8yS1k4bTJrWHp0aWZpWUxCNUl2eTJuOWxHLVJmc3hwaWdqZUlrUXlFeEc1RncxM3c3WXk1Tkd2Vy1VVFdoR2VhOHJ4cUVFVE9IVjFZd3pXM0llWnFTRFJiZGJSZlhTbXJQT1h3UEM4dVNrS3BPWUtUYXVJaXQ2SVBEMXBtRVBLckRjT2pqOXU4eFlJQy1Qb002bTY0Z01pYVVFQVNHdVMzWEdoVjBhNTAzUWFnZy1QUTZXWEFYWG05TEtoaTVaay02a2JVWXlVUUJuRk5aOXRMTVRVc1pqeTVoTkpwMGnSAYQCQVVfeXFMTUp5Y2xWYlFIRDhsSDNGSXB1dEcxbVMybDFCbTVIMWppOHo3Q19XaGl5OEJsSjVKdlctOUpMbzQtNzMwNTJ2anNLenYtV0Z6QUhwejU4bHE5RFRieTdyYjk5SGJtN1dPWUxvUGlGQnVxbEhHVzRXU1FQOVAxQjAzUTBGX2JpaU45V1lhVjhobmFueWppWGgzUkx0bW9RYXZZeTZyMENMRWlYMEo4VVdoY1M3YVFGbmlJdG5pNVJWWU8zVG5qT0VRYzg1dVZUck5DWDZ5T010MEFPMHpzZVQyeTl6YXRYallveVN6VWlYNXpDbjBfbU9mSGlTR2dQeEkwSlRqOVY?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHN2NHBqYWVIZ3pyY1lkTVN5cjh6SzhLRHFfRmVNalUyMHlPMjRPZWZUeWZtODVzZkhsVGdCbVRwbk10bkRNVkZLN2ZEVkpmbnI2V015RHlKM0c3WmpZRkVzXzgtWC1yN29ydVZFZ3FRdFVtbWJsWTk5RTA2WEpxblJ3aTJEVW54WlczWHNPak1TYjROTHZ3?oc=5"
   },
   {
    "titulo": "Visa: The Upside Is Already Priced In (Rating Downgrade) (V)",
@@ -667,6 +689,54 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSEdFazNqeUVmOXNqZXRzSWhyYzdtWmE4cGdyTnRVSjFiY21Ucm9Oa3FPV1Y2Y0dkMjZuY0ppMG1FMWFlUTZ4VE9NVzMxWVZ4VGNRNVAxNmg2SlBzR2VuT0hQekZFVjJpazFiaV9QQ1pibFVSdEtGUjlCUHdKRmVKSWdnNA?oc=5"
   },
   {
+   "titulo": "Union Pacific train derailment shuts Houston highway",
+   "medios": [
+    "FreightWaves",
+    "cbs19.tv"
+   ],
+   "n_medios": 2,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 8,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUWpmTVBkSHVUMUc5UWlwbkptdjN2WnFPcmVqLWkwN0tUNHhCMWtzZV9neXBDQmplelF5NFRFWVpwclBhb3M4MjZ3aEl1QVBTbDJUaHdVd2tIeVZpZjA1eG1yVDJSYjBzU0tFelI2R0NUUGlHSHBwN3dHRWluS2NUX1IzUDdWdmN5R1BLV2k4OA?oc=5"
+  },
+  {
+   "titulo": "Union Pacific, Amtrak Brace for Powerful California Storms",
+   "medios": [
+    "NewsBytes",
+    "Railfan & Railroad Magazine"
+   ],
+   "n_medios": 2,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 8,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUU14NWJ5OWJCcXFJdV80SWhNWFh6VGdkV290UjlYQ2JUZ1BnckhWZXlJS1dVcXhfbmdXMnhXNEZMamZ0TnV6c1EtR3R0N2lUOHdwTDR0VmNOdjlQY3BwYkdiQ1hfUWlwRkNySjltbWxtZks3MTZBZDM2V1hXVHJxMmtTVDc?oc=5"
+  },
+  {
+   "titulo": "Train derails in Northern California as high winds hit",
+   "medios": [
+    "KRCR",
+    "Trains Magazine"
+   ],
+   "n_medios": 2,
+   "tono": 1.0,
+   "alarma": false,
+   "importancia": 8,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZk1ma0hEYkRWQ3hNb2JnLTMtRFFBSHVncW9hVXZNOXJtZ1VYaXFaWS1IdVVRTVFHLXFMQjNFelEySWwxYzNCWEJIVVg5WkpMRVIxWlNYV3FyRTA4bDFpUEFwZUJ6TmxYcGV2cFA3ekNyeDFjZHhsejNFNDJuUHpWY0hmMWRETWtNN2NJMA?oc=5"
+  },
+  {
+   "titulo": "Alerta sanitaria en Colombia por falsificación de hormona de crecimiento utilizada en niños y adultos",
+   "medios": [
+    "Agencia de Periodismo Investigativo",
+    "Zona Cero"
+   ],
+   "n_medios": 2,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 8,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcG90dTZCMEp6N09xREl6QWk0MXVOTUQtTTNuWnZRYWhJbWpNemlhcEJQM0hPdkVtM2J0Nzh3RlVUbWdwRmdHamtXYi1tTWYxam05ZU5uMDY4LVRIMXdVbFQ5dGp5Z2trMEVXMGVBakFrcmliVXpIazFOQVNPU3BYWng0dEx3aWVsOGtrM3RWa1dCdXBZUS15a1NIeVJGdkMzVmw1ZDQ0MmZSaDh5aW5saWpIc3Z0aUc5SkRXdVVJSXktdk8zMFhuZDJ6TV9WZV9YZ0lxVHJmWQ?oc=5"
+  },
+  {
    "titulo": "Great News for Eli Lilly Investors Heading Into 2027",
    "medios": [
     "AOL.com",
@@ -677,54 +747,6 @@
    "alarma": false,
    "importancia": 8,
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjTlpzU1ZWdnM1NUdJMTVReHhsNUZrcVFRN1pjZkdGMU5Fc1RMb1k5cl9MN0sxZU5TSS1KWDcxSGN2OGVWSGVaVzc0Slp1ZjdDLUpfTE9yXzJEMmtFSWFzb05pTjNhVWhsajZEdTJWcjQ3Q1FMdTFIVm1MdDdCV0U?oc=5"
-  },
-  {
-   "titulo": "Could the world's most popular weight-loss drugs also help us live longer?",
-   "medios": [
-    "Female First",
-    "ProPakistani"
-   ],
-   "n_medios": 2,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 8,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT0Vva1pUU1o2azBVLTFXY251clNtcGFMaDU5Q3ROTG5qM25mM0VMbW45YzRBQUQ1NXZ0Y2FwYUV0QmFzNU9CT0FaS3c4aXo1Rzh3YmJVNWZTVXRlX3UwLTZKRndlNWRVVm5vd0lwMFk5QmJUVzNvblFhSmlNTUNDck1MNWd2S2cwT0hVQ0M5cFJ1eVFRV19CQnA4OENRbFUzTE1yZDFDaw?oc=5"
-  },
-  {
-   "titulo": "Aarti Shah studied statistics at Gujarat University, spent 27 years at pharma giant Eli Lilly, now sits on",
-   "medios": [
-    "The Economic Times",
-    "The Times of India"
-   ],
-   "n_medios": 2,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 8,
-   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPcjkxS1BnNHFkaW5wa0ZRdVhrVlVGcVRzVVVLVFFtdlZTYUxIQmtNWlRYT3JVLXlia2wxQTE3WVZWbDRCLWZRRmpwQkpacmEtWHRtU0pMVzhqWVlRZzVkZnBCRURvODRSakpxX1daTTRDNWVYUTNoVmxUZXdCSmdjOVlsX3dtRFA0NGlEejFQYjBUR0l0REpSNGdJekRrdlNtaTVjRkxUaGFvZGwzSXJZOEswVEU5eFBpaTU0YVBwNndLN09vVHdfcGVNWmRhTTR6M0JIc0RQdnNCYlRFc25Cd042SkFXTEluS1AtN3JXU0NxUTJaWnIzMzhZcFg2QWZJTWF2cUtnUlU3LU95VzJpeEVsb3BFU3g4MVRuQUhLZlZFN2ZTNXZueENxanpBWlQ0T1hrYmVEd3MtbWdwSHJjVWhiZTBRMkliQ0FNM2ZDblE3d1VWR0HSAdsCQVVfeXFMUHJ3Q2REN2RQNC15YjctNHZnVTY1TFQwXzJkbE1FZC02b1ZreG9FYjhRaTJ5ckxtZnVVNGNfQW9LT3FPTFN4YmFJTG42WHZKMDZqTmN3ZWstUmFKRG4tN2F3NVM3ZDVUZlF4UlBQSzBsRld5Z3I4X1E4OVVITEJEMk5nUmYyZWx1NVhMbFJPV2cxX2xNTlhhVWFiMlYxel9RVkJiVS1pX21uMVJpNElWM3FBdlktckNmT0RVYTlpbWJWczNVMFk0VWJlSlphWmNnNnFIU0ZaQlVLLXh3Q3hMdzg4S0swMTdXcXlOVHA5alBtLVUtRzBjWkRIZk82c0VIM1pBTjFydXhpNUQwOGtteDJoWjdJb3dRT2xrSmVTaWxqeS1nY1BxNGtRNEZjaVUwY0tUYVhRMmlCZTJEOE04anZpUEtMNGYyX3RNMEdoeUI1eHkxRW9PTlo1dVU?oc=5"
-  },
-  {
-   "titulo": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
-   "medios": [
-    "Investing.com",
-    "Reuters (vía Google)"
-   ],
-   "n_medios": 2,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 7,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5"
-  },
-  {
-   "titulo": "Thai Stock Market May Open In The Red On Wednesday",
-   "medios": [
-    "Coinpedia",
-    "Nasdaq"
-   ],
-   "n_medios": 2,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 7,
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5eUNCMXBFZXBic0hUVXR6V3J5UFV3dW91WWVTbGdxeXpvaWZnX1dXZVFOLUY2c1F0dmxrTDlTSUZTRDJmSkI4TlNmdlh3b0lOaE5PU0Y1VmJ1R0dJV0IxNEVUSzFWbjB5a1hfcWttaDdBNDJibVVBRHdER2VvMFk?oc=5"
   }
  ],
  "fuentes": [
@@ -736,17 +758,17 @@
   {
    "nombre": "Cinco Días",
    "ok": true,
-   "titulares_24h": 70
+   "titulares_24h": 72
   },
   {
    "nombre": "elEconomista (vía Google)",
    "ok": true,
-   "titulares_24h": 47
+   "titulares_24h": 57
   },
   {
    "nombre": "El Confidencial",
    "ok": true,
-   "titulares_24h": 5
+   "titulares_24h": 7
   },
   {
    "nombre": "Bolsamanía (vía Google)",
@@ -851,7 +873,7 @@
   {
    "nombre": "Google News: Inditex",
    "ok": true,
-   "titulares_24h": 3
+   "titulares_24h": 2
   },
   {
    "nombre": "Google Noticias: Visa Inc",
@@ -861,7 +883,7 @@
   {
    "nombre": "Google News: Visa Inc",
    "ok": true,
-   "titulares_24h": 22
+   "titulares_24h": 23
   },
   {
    "nombre": "Google Noticias: Air Liquide",
@@ -871,47 +893,47 @@
   {
    "nombre": "Google News: Air Liquide",
    "ok": true,
-   "titulares_24h": 7
+   "titulares_24h": 5
   },
   {
    "nombre": "Google Noticias: ASML",
    "ok": true,
-   "titulares_24h": 11
+   "titulares_24h": 8
   },
   {
    "nombre": "Google News: ASML",
    "ok": true,
-   "titulares_24h": 27
+   "titulares_24h": 24
   },
   {
    "nombre": "Google Noticias: Union Pacific",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "titulares_24h": 3
   },
   {
    "nombre": "Google News: Union Pacific",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "titulares_24h": 30
   },
   {
    "nombre": "Google Noticias: Novo Nordisk",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "titulares_24h": 7
   },
   {
    "nombre": "Google News: Novo Nordisk",
    "ok": true,
-   "titulares_24h": 19
+   "titulares_24h": 17
   },
   {
    "nombre": "Google Noticias: TotalEnergies",
    "ok": true,
-   "titulares_24h": 8
+   "titulares_24h": 7
   },
   {
    "nombre": "Google News: TotalEnergies",
    "ok": true,
-   "titulares_24h": 24
+   "titulares_24h": 22
   },
   {
    "nombre": "Google Noticias: Eli Lilly",
