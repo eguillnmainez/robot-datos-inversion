@@ -1,41 +1,41 @@
 {
- "generado_utc": "2026-12-31T13:10+00:00",
+ "generado_utc": "2026-12-31T14:10+00:00",
  "ventana_horas": 24,
- "fuentes_ok": 37,
- "medios_distintos": 215,
- "titulares": 1187,
- "tono_mercado": -0.024,
+ "fuentes_ok": 38,
+ "medios_distintos": 223,
+ "titulares": 1105,
+ "tono_mercado": -0.03,
  "tono_mercado_lectura": "neutro",
- "acuerdo_entre_medios": 0.1,
+ "acuerdo_entre_medios": 0.24,
  "tono_por_medio": {
-  "Expansión": 0.15,
+  "Expansión": 0.13,
   "Cinco Días": 0.03,
   "elEconomista (vía Google)": 0.0,
   "El Confidencial": -0.17,
-  "Investing España": 0.3,
-  "Europa Press Economía": -0.2,
+  "Investing España": 0.4,
+  "Europa Press Economía": -0.1,
   "CNBC": -0.37,
-  "MarketWatch": 0.2,
+  "MarketWatch": 0.0,
   "WSJ Mercados": -0.04,
   "Reuters (vía Google)": -0.07,
-  "Bloomberg (vía Google)": -0.14,
+  "Bloomberg (vía Google)": -0.15,
   "Financial Times": -0.08,
   "New York Times Economía": 0.05,
   "BBC Economía": 0.0,
-  "Investing.com": 0.1,
-  "Seeking Alpha": 0.19,
-  "Les Echos (vía Google)": -0.02,
+  "The Guardian Economía": -0.29,
+  "Investing.com": 0.0,
+  "Seeking Alpha": 0.14,
   "BCE (comunicados)": -0.07,
   "Reserva Federal (comunicados)": 0.05,
-  "Google Noticias: bolsa": 0.11,
-  "Google News: stock market": -0.12
+  "Google Noticias: bolsa": 0.09,
+  "Google News: stock market": -0.11
  },
  "temas": [
   {
    "tema": "Geopolítica y guerras",
-   "titulares": 99,
+   "titulares": 94,
    "medios": 16,
-   "tono": -0.15,
+   "tono": -0.19,
    "ejemplos": [
     {
      "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
@@ -56,9 +56,9 @@
   },
   {
    "tema": "Inteligencia artificial y chips",
-   "titulares": 77,
-   "medios": 19,
-   "tono": -0.2,
+   "titulares": 72,
+   "medios": 18,
+   "tono": -0.23,
    "ejemplos": [
     {
      "titulo": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
@@ -79,10 +79,15 @@
   },
   {
    "tema": "Bancos centrales y tipos",
-   "titulares": 62,
-   "medios": 24,
-   "tono": -0.14,
+   "titulares": 58,
+   "medios": 21,
+   "tono": -0.19,
    "ejemplos": [
+    {
+     "titulo": "El Euríbor despide el año en el 3,335%, su nivel más alto desde julio de 2024",
+     "medio": "Expansión",
+     "tono": -1.0
+    },
     {
      "titulo": "La Fed prevé nuevas subidas de tipos en el futuro, según las actas de su última reunión",
      "medio": "Expansión",
@@ -92,17 +97,12 @@
      "titulo": "Euríbor hoy, 29 de diciembre | El euríbor diario sube al 3,380% y confirma la tendencia al alza del mes",
      "medio": "Expansión",
      "tono": 1.0
-    },
-    {
-     "titulo": "La banca renuncia al mandato de competitividad del BCE",
-     "medio": "Expansión",
-     "tono": 0.0
     }
    ]
   },
   {
    "tema": "Petróleo y energía",
-   "titulares": 40,
+   "titulares": 43,
    "medios": 19,
    "tono": 0.05,
    "ejemplos": [
@@ -126,8 +126,8 @@
   {
    "tema": "Divisas (euro/dólar)",
    "titulares": 28,
-   "medios": 14,
-   "tono": 0.01,
+   "medios": 12,
+   "tono": 0.08,
    "ejemplos": [
     {
      "titulo": "El euro cumple 25 años en circulación con una subida del 17% frente al dólar",
@@ -148,9 +148,9 @@
   },
   {
    "tema": "Aranceles y comercio",
-   "titulares": 18,
-   "medios": 10,
-   "tono": -0.5,
+   "titulares": 20,
+   "medios": 13,
+   "tono": -0.58,
    "ejemplos": [
     {
      "titulo": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
@@ -163,8 +163,8 @@
      "tono": -1.0
     },
     {
-     "titulo": "Copper Jumps After U.S. Imposes New Tariff",
-     "medio": "WSJ Mercados",
+     "titulo": "Jefferies sobre los aranceles del cobre: \"En resumen: comprar FCX\"",
+     "medio": "Investing España",
      "tono": 0.0
     }
    ]
@@ -173,7 +173,7 @@
    "tema": "Inflación",
    "titulares": 18,
    "medios": 9,
-   "tono": -0.83,
+   "tono": -0.81,
    "ejemplos": [
     {
      "titulo": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
@@ -186,17 +186,17 @@
      "tono": -1.0
     },
     {
-     "titulo": "El IPC se modera cinco décimas en diciembre y cierra el año en el 3,5% por la bajada de los carburantes",
-     "medio": "Europa Press Economía",
+     "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+     "medio": "CNBC",
      "tono": -1.0
     }
    ]
   },
   {
    "tema": "Pánico y volatilidad",
-   "titulares": 10,
-   "medios": 10,
-   "tono": -0.3,
+   "titulares": 11,
+   "medios": 9,
+   "tono": -0.36,
    "ejemplos": [
     {
      "titulo": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
@@ -217,9 +217,9 @@
   },
   {
    "tema": "Resultados empresariales",
-   "titulares": 9,
-   "medios": 7,
-   "tono": -0.11,
+   "titulares": 8,
+   "medios": 6,
+   "tono": -0.12,
    "ejemplos": [
     {
      "titulo": "Portada Resultados de la Busqueda Noticias",
@@ -240,9 +240,9 @@
   },
   {
    "tema": "Empleo y crecimiento",
-   "titulares": 4,
-   "medios": 3,
-   "tono": 0.25,
+   "titulares": 3,
+   "medios": 2,
+   "tono": 0.33,
    "ejemplos": [
     {
      "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
@@ -266,10 +266,10 @@
   "itx": {
    "nombre": "Inditex",
    "grupo": "seguimiento",
-   "titulares": 13,
+   "titulares": 12,
    "medios": 10,
-   "tono": 0.0,
-   "lectura": "neutro",
+   "tono": -0.08,
+   "lectura": "negativo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -278,6 +278,12 @@
      "medio": "Mundo Deportivo",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTWtnOXlZTXUtWnZYMnhtcndCOG14NlZ1STAxOU4yS0M4YkRGdjdOSUZGVVJCb21xLXN5Y2p2THZSeVZaaU52bTExdTN5eDBzUzRqdUFyVGtWeDJVYUlYeU9oZWRBMUtPcy1lVS00ODV2SUttSmY2eXplYnNoTDZ1UXYyY2tqMExfa2p5RkIzUFNIbGdwRXpVd2VpWUVBU3hfLXFpX0luNjlZbHVUb0N5enBQUV9FV3NmZ3pFRGxtRUhTYlZfc09xQkRhanJuem5nYXdEQ1pXb1JMSjl5TGdBRk0yTzNzbVcxaFVGNUpDOFZQYmNmTV9MeFcxeHplVGhjY3llUHRoN0hhb2hNNm9Z0gGcAkFVX3lxTE5fbllob2hkellpcklNdHIwWGxlRDlHbjFlVWl5MDB0OW80Y2tsTXVNc2VrbUtsTk01MGZmSGhfX0RaYjJNT3pTbTB5ZkN6RGlxRFNpSVBZcnA0YTBWSkR5LXNwa0s4TE93UGM0bXlOSW1IMmRqSDFjUTdsOXdCYUQyb09XVkl1Xzh6ZEVFTHNFUk8wVVdMU1NKSldTbjdubHlNWUJwLTBSaFU5am9sOHNzR0dQT0E4TUY3NVJscEhlOGFVYXdTRWNjcElDYWJQaEUxY2JPNnVROE1HQXZMZGhOYW1UMUgtOEFla0c5T1FmbTdTTllnNDl3dDhKTm1fUHFVeWxwZkdRWHJDbmpzQ1pGUW8xZFNVdlB3SFR5?oc=5"
+    },
+    {
+     "titulo": "El IBEX 35 cae un 0,24 % en la última sesión del año pero mantiene los 19.500 puntos",
+     "medio": "The Objective",
+     "tono": -1.0,
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkhiWk1TMmRLaUlCMTBWczB5SGY2NFpGbnk3cjlzbDFGeEhsdFNkaXU2bzdlaVJkeHNqWHc1ZXF1OGdueDVscklqRFNRSlpnaUxKOVlqZXJrT19sYUsyRzV2NUU0MmN0a1M2dFhBaGN5UFdVbjhWdUI4MFcxbVFGdNIBhgFBVV95cUxOTkRqelNnUnJ6Zkc4Tm1QbU54VlZRc3BYN1p3LTZYZmxjMzQ1R0E2dzFuV3hpRksyUm1oUXBtQTE1d1RaZ0JxaFF4TWE4TWYwM25CNHZQNkY4Q2RWanpCdE9INFo3YVVwVzgzbXhPYU5kNlEzT0x2T0tGdl9xTGwwMkY0UE9FQQ?oc=5"
     },
     {
      "titulo": "Amancio Ortega bate su récord de inversión este año: casi 3.800 millones entre rascacielos de Chicago, oficinas de París y puertos de Australia",
@@ -290,40 +296,52 @@
      "medio": "Modaes",
      "tono": -1.0,
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORWNqTEhwRkZ3d2pha2xwSWxXX1hUTm9LVFRDdG9TOWg0aWNZSV9wYzVSZXhEaHJBSWZCYWIwU0pTZGxCVzBVQk5tVTJDWkZIRDVEbFBCYjQtWVc3TE9yWlJTa2RQSl9EZC1mdnd3YlcyWm1WZWszcEZPRWlaSVdfaV81Uks4ZDBNMzhyakliMUNNQUwwRXM2ZVpVWUlGS3VYdkZ4c0tLR04xVW5DdDBBak9UNkFPVldfLVE?oc=5"
-    },
-    {
-     "titulo": "January sales 2027: When the hotly-anticipated rebajas start in Spain at Zara, El Corte Ingles, Mango and more",
-     "medio": "Olive Press News Spain",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWVNNV2UzOEJnMHoxTXprN1MyTWFBU3FhWHZaRkg1b28zTmRNRGZqNXlwY3p4b0pOQWZJQldHNWx0V1J2dTJIZi1WenA1MWhXUGtiRkRtVjdsd0F0enpaSFVELUN5MzJnSUV1OS1wbzBuT1JQanlVWHpxWl93dm5QLVplSG1tQ0F6ZlFnLXlGakRMdUhkaVd6QXlKNk0tTTlJUjVhdHJNLTYtaDAtZnhLbGh2bw?oc=5"
     }
    ]
   },
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 1,
-   "medios": 1,
-   "tono": 0.0,
-   "lectura": "pocas noticias",
+   "titulares": 7,
+   "medios": 6,
+   "tono": 0.14,
+   "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
+    {
+     "titulo": "Visa (NYSE:V) Hits New 12-Month High - What's Next?",
+     "medio": "MarketBeat",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSDdtR2R4NmVQRTh3cU5GU0dtcEdCSXQ0TUowelhkSDdGZmJaY3BtZF85Wm1obUlFMVRmZWxiNzQ2aUVMZE9ISHZ4aUFyMUpSdnROTGdOcXllNXpVSFVaN0YxcGROUWVnUUR4SU9pb2t2WFI4VUdMRTBfbTV2aFBrVjhUVWFPZWlYNGEzQk1HaE5zQ2NiNVZaRjlTZ09fM2pSbnZ3bVR3Zmk?oc=5"
+    },
     {
      "titulo": "Where Visa Stock Could Trade by 2030 if Earnings Keep Compounding",
      "medio": "The Motley Fool",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2Z4V21QYXVGZEtKRnp4ZTNvX2ZpQlhoSEtDWVNnV0xRWUpiZ2hvSGd3MHlWOVJ3bXN2d01feHhrY0hQUXMzSm5yOGtEUzdzSnpQRlV0Um4wQ3Y4cE1NeUU1bnc0eS16X0gtcG5MR3dnLVpmeS1FZ3pGQ3FsOHV4NVRqcW9WaTZweGZ6LTJNSFpWV0hmZ1J0VWJ5TENub3JNVTZNWndyUkd2Zm5B?oc=5"
+    },
+    {
+     "titulo": "Ingresos antes de impuestos de Visa Inc. Class A (TAH) – EURONEXT:2V",
+     "medio": "TradingView",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ3hhYkVqZGhXZmxramo4a3dMdWNYYllGbElOSVJrN0FWNkdxNGhLNk5obmJ2SDdMZTVGRGRhdml4bUJWNEZ3RHVBUk02YURBcXEtNnJBd29jUDFMRGhjV2ExMF9SNWNoejZvZGtvYXlvTGtHMENLczZqSDNpcWcyNlF3dHJhUm5tU1NHX0pEZHJpSFE?oc=5"
+    },
+    {
+     "titulo": "Form 8K Visa Inc For: 30 December By Investing.com",
+     "medio": "Investing.com India",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZTVvcmpNRm5EcDhRRDYzRnFfTEo3dnE2TTJoVE52bFEyWWdFSmNVeUF0d3p5ck9BbWFKcVludzN2WUh0YUFjS0hYSUw1WlYzb3IyUklTcjhnSlpQX1BxRU9qdldJQWtnNkpYakFzdS15aV8wUmhKbkM1ZmkxLWtjVW56VWItRk9TOWFUcXFpakxvVm9ZZGllQw?oc=5"
     }
    ]
   },
   "ai": {
    "nombre": "Air Liquide",
    "grupo": "vigilancia",
-   "titulares": 3,
-   "medios": 3,
+   "titulares": 2,
+   "medios": 2,
    "tono": 0.0,
-   "lectura": "neutro",
+   "lectura": "pocas noticias",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -332,12 +350,6 @@
      "medio": "KED Global",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jZVJ1bzVTMEdhNEYzRHgwa1I4TjJ6WTliMnNMOFlEVE9iVmNSYlhQUDB0UlA2dTV2bngtRERzNUJVSUtPRDZlNzk5cWczbjB0bWgtV2pRdWNHNmxqRG01UEd0aXJIVDg2Q3UyQ2Z3MXhQb2M?oc=5"
-    },
-    {
-     "titulo": "PBT Land and Minerals Announces $250 Million Share Repurchase Program",
-     "medio": "Yahoo Finance Singapore",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRjJDTkZwMXNMY2dYSEQ2eEU0RUZiUkppSjJ5M3cwV2I2a2RKMFhPTFdmUFZFOGJ1cklMOC1seGEySVNVelJLcnhQVFZ4ay1ZLXVnOERmSEFYbnl1Tlc2R2ZQNTZ4R0VGM0Fiak1pWEs0M0o5ZE02UkNtWnhPVUdtbV9XWHlMd00?oc=5"
     },
     {
      "titulo": "Lotte advances new businesses in AI, biotech, materials and hydrogen",
@@ -350,8 +362,8 @@
   "asml": {
    "nombre": "ASML",
    "grupo": "vigilancia",
-   "titulares": 71,
-   "medios": 53,
+   "titulares": 70,
+   "medios": 51,
    "tono": 0.2,
    "lectura": "positivo",
    "alarma_confirmada": false,
@@ -370,25 +382,25 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV1BYMVRNUXJMeUZRV0hWbnhKT2lELWhvMkRidnp5X0EzSzhXdWxZTHJQM21jSkRnU3ZMb3BjYWhuZ1NQU1Q4RVNmNEJKd2V5NGU5R0hoNDJSWXgyTkNaOTEtQ3hlZmdoVXA1QmlKcEtlczhwZEdZQWxPSFJ2N29XNG85aVJUWWZxMDdkVXZwMkt3eF9UT0FwOGZObm1UYllKcG50aWJLVlhubGVhbWI0X2hsN0h4ZFg2bTRZbl93Q1RhYzFCX2ZsVXd3?oc=5"
     },
     {
+     "titulo": "SK Hynix busca comprar herramientas de fabricación de chips DUV de ASML por un valor de 6.900 millones de dólares",
+     "medio": "Cryptonews.net",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54eDB5YlhmVGVXb2p4SDZBaUttVmU2UV9QU0JmX2luT21oc1JQbG04OE5ocHJVNms0SFZmYXA3X1lrV1k3RFJsZG5JdUNqdHlCanBNNGdPME1lT19SQkE?oc=5"
+    },
+    {
      "titulo": "SK Hynix comprará escáneres DUV de ASML por $6.9 mil millones",
      "medio": "Investing.com México - Finanzas, Bolsa y Forex",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWhYeXpCU19DSDVIcjBSUjktUkNBZTR4c1YyNnFNZjFuYWFfbmxVR09aWFUxVUNTNzJ6S1poVWNicUNEZUlsaXA3RDF6VmtEWDlBOFd4TllMVXFOSVZKbENhOWE3X2FGWjJUOHNaMzBxY1Y0cjhxSV9oZEVWZHduVWZkcllRUmxMRkJNWi1HejBEMU0zNTU4YXJIMXRwbmYtcm1fdVlOYVkwSVMydXc1SUR2alMxUQ?oc=5"
-    },
-    {
-     "titulo": "Datos clave: SK hynix planea comprar equipos de ASML, presenta resultados del tercer trimestre y respalda un fondo de chips de IA",
-     "medio": "TradingView",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kTEEzNFRBWUxlZkV1Vm5ReVVFQTFyTkxzOF9fYzhJa0dxLWFUcmVvTnlxdjg1WjJvREtJS00weFg4cnM3WDlibkpQZmRaVTBENWxrUXVUdmtBbloyYkhfUloyVzFQWDBZWXZPOQ?oc=5"
     }
    ]
   },
   "unp": {
    "nombre": "Union Pacific",
    "grupo": "vigilancia",
-   "titulares": 11,
-   "medios": 10,
-   "tono": -0.36,
+   "titulares": 13,
+   "medios": 12,
+   "tono": -0.31,
    "lectura": "muy negativo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -458,19 +470,13 @@
   "tte": {
    "nombre": "TotalEnergies",
    "grupo": "vigilancia",
-   "titulares": 30,
-   "medios": 24,
-   "tono": -0.07,
+   "titulares": 28,
+   "medios": 23,
+   "tono": -0.04,
    "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
-    {
-     "titulo": "Le Cac 40 recule avant le réveillon, TotalEnergies se détache avec l'envolée des cours du pétrole",
-     "medio": "Les Echos (vía Google)",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObmtmc1dQUV9Uck4xY1BPUktLdm13aEZrX0JuTFlVRldHbDFLTkZZaGpNbS1ORWJSRkJNMGxoTHVlOEo3WHYxbC1FaFRrbjAxZnZPMU9BMlQyVENZNGxBamVvcVRiTUFkRUxEUFR1bDloN3ZkWExPSUJ1SmZCQWZiQ0ZPRFhEbHFuNHBMOWZyWlVxY0s2SzBRelBqQV9icUhaS0w2WXcyU04zZUVtaWZyR3ZxRU1GUHFJanNDQ0MxbzQ4bnlkQTdKWnVMWVUyTldwSW5JWVB4cnlQRlMwZWtuc0JFTlVjZ1MwT0xmYkFtdUFWSXJra2NKeDFB?oc=5"
-    },
     {
      "titulo": "Susana Cima (TotalEnergies): «El reto no es comunicar más sino mejor, con relevancia, creatividad y voz propia»",
      "medio": "Dircomfidencial",
@@ -488,14 +494,20 @@
      "medio": "Reuters",
      "tono": -1.0,
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjhsaERWdWxEQ2R4UFFIb1lWVTg3ZUNJclNNWEtNVVQ0QkR5RWxfaWdXaldmYTR0a29YNVpxMFJESzNxOTBHYUs1M2lPU3ZHTTVHbk5ZTkFDRkhJR3lvNDVVMnY2Z0Y4MXdqb2hVZGlWdExyZENWbWRWUkdNR3d2WTQ4cDRWZTQxckRzN3UyVjVpeGl6SWRXODFNWEFiMWNia25wNkZ3elROanl2VVljNmVETVNJdXM3Q1psRGFpanRVclBKOE5DY0p3cw?oc=5"
+    },
+    {
+     "titulo": "BP, TotalEnergies Reportedly Reconsider German Wind Projects Amid Rising Costs",
+     "medio": "marketscreener.com",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQXzAwbUVzQzR2Vm1BaUNuQndENGpkeFVPZ3A2cG1fd0F6R3dlS1R5b0I2eHo5bmVDQmpvdFlPM29tbXNaVzM2NlJ4QXd3NnZLcWdNWUY5NGo1UkdfUWNmak9IRWlYeEVPdy1kZlczY3ZfYWRCckZQYlF6d3RYYTlfUXpxNzI1MVc2ZFFaeEFlVTJ1bXVZa2FTUGlUVnY0bUFpOUN3OVkwYjFsdVBmVWFvQW5ZcTlhNV94eE05eWZOQVVEWllHZ1ozU3dn?oc=5"
     }
    ]
   },
   "lly": {
    "nombre": "Eli Lilly",
    "grupo": "vigilancia",
-   "titulares": 25,
-   "medios": 21,
+   "titulares": 26,
+   "medios": 23,
    "tono": 0.08,
    "lectura": "positivo",
    "alarma_confirmada": false,
@@ -514,52 +526,50 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLWJpd3FDNmtaUlNTMFVSbVYxNmpsMnRCWE00Um1ELS05dzc0NktaZHY2SnBCTnNoaUFyV2xNM083MjU4UHp3N0NfMGRLd2xCMzJjMFpSc1d6RHRoN3pwdmtfUEtkYV9Rb2FuaW1ObW90V3IwdkFQS2xZcjI1akhZaWY2QngxMkRKTmc?oc=5"
     },
     {
-     "titulo": "Lilly’s new year gift: $100 discount for new or returning Zepbound users",
-     "medio": "Seeking Alpha",
-     "tono": 0.0,
-     "url": "https://seekingalpha.com/news/4687817-lilly-offers-100-discount-self-paying-zepbound-users?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-    },
-    {
      "titulo": "Eli Lilly vs Novo Nordisk: Who Leads in Weight Loss?",
      "medio": "FourWeekMBA",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11TGRMdVU1LUZ3VTJCaGRsV0VHdEdWUzBXb3BJVlQtSm1PMUJwMTVSaVE3aTRVY2ZvTjNfdG1mV3JzUEpIZFIxV2lvOG01MXVfQlpReXRsQWhZQmFSb21N?oc=5"
+    },
+    {
+     "titulo": "Eli Lilly lanza ofertas promocionales en sus tratamientos contra la obesidad",
+     "medio": "MarketScreener España",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUdhcWdEUkVxU1h0QV9hVFpnTWZFS0l2YncxSlY4RVpBbEZaNXZwQmlQdUdQcG1rVUNseDVGVTBmUGhZVXRNZGJnVFhsYnNSUlE3bm16X0xmeGFCRlR6TWNRRGdtZ2FUMGxJS3gzalROZi1Xc2FrRUE2UGtvTTFIVzlRMEI0bGJLVGpsRFNNS1R4bnJFOWdFMG5ZSTlzdE95UmRVYXhlT25wTEJ5Y2IyMk1BNFVQRTItR1duX2lORVBDZWJVbE94ek92T00?oc=5"
     }
    ]
   }
  },
  "importantes": [
   {
-   "titulo": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
+   "titulo": "Japanese stock market suffers worst year for listings in over a decade",
    "medios": [
-    "Electronics For You BUSINESS",
-    "Eurasia Business News",
-    "KED Global",
-    "KWSN",
-    "The Defiant",
-    "TradingView",
-    "jawlah.co"
+    "Financial Times",
+    "MarketWatch",
+    "NBC 5 Chicago",
+    "Newport Daily News",
+    "Seeking Alpha",
+    "Yahoo Finance"
    ],
-   "n_medios": 7,
-   "tono": 0.29,
+   "n_medios": 6,
+   "tono": 0.0,
    "alarma": false,
-   "importancia": 23,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZVBQTzFZUUItM1lTS1I3VXVfVkFuZkRjeHRiWW5IYUNFREtEMWxKZWQ0dFBEXzZ2dWdQSEVyMHdxZ3Vtdmh3UF81ODJNYVpQZGVJTEhYZVVwMUVVbVhxOTRtNlFaLXp0eWphdzhMaVhISl95WmRlang1TEZObk1hSk5jUUlGTld3eVk0YldrejUxZVZSalNKd0l4WUNpUk1r?oc=5"
+   "importancia": 18,
+   "url": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1"
   },
   {
    "titulo": "SK hynix invertirá 6.530 millones de euros en maquinaria de ASML para fabricar más memoria",
    "medios": [
     "Business Insider España",
-    "Cryptopolitan",
     "Geeknetic",
     "Investing.com México - Finanzas, Bolsa y Forex",
     "Zonamovilidad.es",
     "portalcripto.com.br"
    ],
-   "n_medios": 6,
-   "tono": 0.33,
+   "n_medios": 5,
+   "tono": 0.4,
    "alarma": false,
-   "importancia": 20,
+   "importancia": 17,
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdS1XQ0FYWjJsSUtEeFcwdkU1UEkzWW1qanRrbzJ4NDNZRzFJZTZlVnYzSy16dkJkcldzNk1Nc3hHQ3M3TDgzMV9mbGE3Z3VjSGd3WVhWX25xWE9qQUZRN1h4dHNiRHlyNEJnYTZ1aXpNd3VnQlNKcTJab2FrcG81MlRaQnNKZDloVlNUamlOZi02dmVYcVJvYlVJMUNPMGhDajBac1JKaXR6NTVIOWgzWENGZ2lLblRhVzhHSmxZWFVMNlAyNnBiTTRKMlNoZw?oc=5"
   },
   {
@@ -578,33 +588,61 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY3hqdkdYOVg4X3ZZX2ppRlFQZzJObEYwWUhyR3prRVJlYVJMVTNBMHczSVl3Q0g5MG5adm1FWUtZdDVLamxrMmFjcUNTWjRuTUxRVlh1bEp0VFdSem43dGRyU29XeGljcXJRMm5jdDRTa1FzYTY2cnNhLS1IZml2WVJDMGxvbHVFd2JGTy0wdXM5aEpzaTM0?oc=5"
   },
   {
-   "titulo": "Japanese stock market suffers worst year for listings in over a decade",
+   "titulo": "Trump signs legislation to ban Chinese cars through at least 2042",
    "medios": [
-    "Financial Times",
-    "MarketWatch",
-    "NBC 5 Chicago",
-    "Newport Daily News",
-    "Yahoo Finance"
+    "BBC Economía",
+    "Bloomberg (vía Google)",
+    "New York Times Economía",
+    "Reuters (vía Google)",
+    "The Guardian Economía"
    ],
    "n_medios": 5,
    "tono": 0.0,
    "alarma": false,
    "importancia": 15,
-   "url": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1"
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5"
   },
   {
-   "titulo": "SK Hynix to spend nearly $7bn on ASML DUV scanners",
+   "titulo": "Key facts: SK hynix plans ASML equipment buy; reports Q3 results; backs AI-chip fund",
    "medios": [
-    "Briefs Finance",
-    "Dimsum Daily",
-    "GuruFocus",
-    "Verdict"
+    "Eurasia Business News",
+    "TradingView",
+    "findarticles.com",
+    "jawlah.co"
    ],
    "n_medios": 4,
    "tono": 0.0,
    "alarma": false,
    "importancia": 14,
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lcWw0cWZQTG9QOHJEejR2dC1EbktBVHMyc2lDQ2ZmWkdHTXJpM3hiWFd6ZGM3eF9QRjE1VkRoMDBPc2JNWGZ0YWVjTWN2WHVxWEdmUlpkSmJVbTlhbjRhbEZwMkZLanVaZy1V?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnVtZEl1Q2d1aVpsSm0taVdFWEg5ZkdEQjN2TG9Nd3Rsb2VKcC1sSk9sM3NjRnVhdWZMYjNkSGxrNVBLX3NjMnQ4eU41SFNqSGY0MjZmZ1ZoT3A4UVo2UnpYTUtHaWMtUmVqWTlpV05ZVEVER3ozbzQ5SDVsVXJhUzJxTENZbGFoVmJkWHZ6Q0xDZkNfdFFYeF85Um5tTWx4Z1dIYm5HV3dNV0N5UUljMlk1V0EwZXh6Zk0td01aVXdxVkJ3dGhMYVUydld1T3dWeDNJYlhDNkpxZw?oc=5"
+  },
+  {
+   "titulo": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
+   "medios": [
+    "Electronics For You BUSINESS",
+    "KED Global",
+    "The Defiant",
+    "TradingView"
+   ],
+   "n_medios": 4,
+   "tono": 0.5,
+   "alarma": false,
+   "importancia": 14,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZVBQTzFZUUItM1lTS1I3VXVfVkFuZkRjeHRiWW5IYUNFREtEMWxKZWQ0dFBEXzZ2dWdQSEVyMHdxZ3Vtdmh3UF81ODJNYVpQZGVJTEhYZVVwMUVVbVhxOTRtNlFaLXp0eWphdzhMaVhISl95WmRlang1TEZObk1hSk5jUUlGTld3eVk0YldrejUxZVZSalNKd0l4WUNpUk1r?oc=5"
+  },
+  {
+   "titulo": "SK hynix to buy 6.53 billion euros of ASML DUV lithography equipment, with deliveries through end-2028",
+   "medios": [
+    "Investing.com South Africa",
+    "Pluang",
+    "Shanghai Metals Market",
+    "TradingView"
+   ],
+   "n_medios": 4,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 14,
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdUJrQm10ZUk2QzhzRDVGV01Zb1RUOEFtV25CVEt0cGF4Q196OVNTRU0yYVpTVWI0RU85bEljenpvS2JoN0I3NGVKNzVZVEIxQVlWSFVBM2lUaEFBbGF2aXlVOVF1RjRacWxWRENnT1pJMzJXcE9MNXdkQ0dLUVlfZWZtbWQ3WnpfU3dDcjZvWHlfd2RNSWc2SWV6Rm4wVThwazV0QlVoamV3bW5TSGVLeU5kZHQ3TGNWZnpUUEtKTE1CdGVlTEJvM3U3OVl2X2ZpSnBwc0U4ZzRvNEFwdWNxTzhOUGl4OVpCUGRoSVlfXzlOOTdFQXFHZmQ4VTlzV192NWVQbC1B?oc=5"
   },
   {
    "titulo": "TotalEnergies, OQAE unveil 327MW renewable projects in Oman",
@@ -621,34 +659,21 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPakpKSWdMWVQ3V2ZEcG85UG9oZEwxQmF4ZjdsckNOVmZhdzBOYmVBZ0dmY0JHMUlDb0hnNW92Z2JpQ1RJRjZWdTlpRUFhNms0dFNKNDlDSVViU3JyNUoxU0lZQUNPbGgyVmpYV3lGaXlQWTBLOHNWM2I3U1FrT0FtTUdvXzZaWlBVLV8w?oc=5"
   },
   {
-   "titulo": "Trump signs legislation to ban Chinese cars through at least 2042",
+   "titulo": "Is the Stock Market Open Today? Here Are the Trading Hours for New Year’s Eve and New Year’s Day.",
    "medios": [
-    "BBC Economía",
-    "Bloomberg (vía Google)",
-    "New York Times Economía",
-    "Reuters (vía Google)"
+    "Barron's",
+    "Lansing State Journal",
+    "Stocktwits",
+    "Yahoo Finance"
    ],
    "n_medios": 4,
    "tono": 0.0,
    "alarma": false,
    "importancia": 12,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2tJa2NFT095ZVR1VHJJM3RpRmtrWlBKMnYyWUp1amtYMUcxdVNDV3R6aHJiaWhfaWYwSjhiMmczX3gycUpnSWZqSldLN3NHVlJGOVB3WXp6dnEtNFlzLTZsdTdXT1JITmNIamJwMGRXT1dTVWJneGw1V2Zxb2JSalZtUUtXQU01NUhFd0tkRlA4N1pzOTlwTXhKM0lCVTZyUVVxZjRka1J2RF9TUWhSSl9EYjR2RWhjTVpxSHJSdHFCWENveVQw?oc=5"
   },
   {
-   "titulo": "ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028",
-   "medios": [
-    "Investing.com South Africa",
-    "Pluang",
-    "TradingView"
-   ],
-   "n_medios": 3,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZXEtWnVXNUJTamEtZm5iY09fSGZNajE2aHdSa0lPZ0NIVWNIejhWU25NM2ZxcHpubzR6eWJVd2NwemtGVGF2SkFtN0VjRktZaXNicXowYk9XeVNHUzJmQUdJWEVwSGxFcFgzUkF1YmpaZTBvX0F5X1pZNHdXVi1mRmRGSzgyYUZUZjY1UGRaVHd3QUZZSy1jdnlVTWtjQWJHSVB6SE1hQzFaMTJVdDRXeVZCY28wZFpQeUc2UW5kQWQ3dw?oc=5"
-  },
-  {
-   "titulo": "SK hynix ASML order adds €6.5bn of DUV lithography scanners",
+   "titulo": "SK Hynix Stock Rises Premarket After $7B ASML Order",
    "medios": [
     "Stocktwits",
     "TipRanks",
@@ -658,33 +683,33 @@
    "tono": 0.67,
    "alarma": false,
    "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTZ3hRRE9qMEYzbDU1YkF3Wm1VX0N3QldfaFhIZC1pVm1xdzJkdFhaRkQ1Rllncjh0dGstdXY0X0E0T2JuVnlCOV8xS2hoNGYyRk5oVlFxSzJ3Q3p4aGVLWXpHZFE2Qnc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3dsMnRjUWdiWDIzcXhsaTdpS0c2elF1ZzlGWVMydF9YanZ2M2x0TVFRckF5LWg4bWhfV0Z3WnZhTDRTZE1SUVM3THc4VmFlOU1LYktCTkRPUlkta2VwVmF6ektXSHdhODI3dVdFdXpTVEV2U19ySnUwUDg2RjlEY2ZMdlRYMC1RclRVbGRZRVlYMHQyZU9MQUFRdnFjQUpLUDdwX3ZJNElYcU9Uc0tzalhsVHdNdw?oc=5"
   },
   {
-   "titulo": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",
+   "titulo": "SK Hynix to spend nearly $7bn on ASML DUV scanners",
    "medios": [
-    "Cryptopolitan",
-    "SiliconANGLE",
-    "StreetInsider"
+    "Briefs Finance",
+    "GuruFocus",
+    "Verdict"
    ],
    "n_medios": 3,
    "tono": 0.0,
    "alarma": false,
    "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDZWQS12OXNRUFlRcTFqT2RpT3RXeUdCQUNZQVZSZjBzdFZzcEFJaVZDRVFRajdZZlFGR3Z4Sk1BOW1qQjVINTZWQVlsYWZ6eUtJMnEwYkJHTkJZSW5pSW5pcHhBN3JhOUkzTGQzRVNES0wwVHIyTjBfQW5wSk84MVhjd1ZwRkZvMWt1amNSd2dHTGRoUFQtdjRncTdwZmM3cnVXMHZjRndWbGYwWTVTYmRBSEN2QQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lcWw0cWZQTG9QOHJEejR2dC1EbktBVHMyc2lDQ2ZmWkdHTXJpM3hiWFd6ZGM3eF9QRjE1VkRoMDBPc2JNWGZ0YWVjTWN2WHVxWEdmUlpkSmJVbTlhbjRhbEZwMkZLanVaZy1V?oc=5"
   },
   {
-   "titulo": "SK Hynix Commits $6.94 Billion to ASML Chipmaking Equipment Amid Rising AI Memory Demand.",
+   "titulo": "Eli Lilly Lilly Offers $100 Discount on Zepbound for Self-Pay Patients Starting January",
    "medios": [
-    "CXO Digitalpulse",
-    "Korea IT Times",
-    "Social News XYZ"
+    "grafa.com",
+    "kalkine.com",
+    "marketscreener.com"
    ],
    "n_medios": 3,
-   "tono": 0.33,
+   "tono": 0.0,
    "alarma": false,
    "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHhEMUNXMERmVUZqSW9uWHU2MWZYYUczT1RFRGZSTW9yZmVxVUNLUG1OWlFGckxrdHJ5bFMxNkhOckJRUk9OalI2UGxlZTAtRXQ0dGN5ZVhKbmhvRkpyWWVwZlptdFl1S3pyUmFJX21aNlQxOFh4VlUyS3VhQ1AtN3RiYXM4RlpTTVZNalBNMmxwMklDRS12QzNqeVl6RmlXSktleWZrU1FxTnkySERrUW9qZXp0SVVNYmNjTA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSGdJemZFSFNhWHlUaVJyNlJMNm4wc2x5NXdqRVdUU0NBdENlV3h0U3VndHhsbjlXdGdDZk5LLTJPR3o5Um44M19jU0E1a0xBemw4WnJpR2hEdmtJR0dPRVdpX25aLXVrTXpsbXppMHhtVm5Sejh2NnFGd1d1Q2EtREtQdkZ2WGFuaHNUczc5X0gtRW9nbU5BTTExUlh1MnM3N2V6SUlSNzYzQlIwWk9GMVFnOFdWeGtHUm9LNkstOHpYc1BPcko3TFg5MVRJaVhmaGxoZVRB?oc=5"
   },
   {
    "titulo": "El Ibex salva los 19.500 puntos en la penúltima sesión del año a la espera de las actas de la Fed",
@@ -700,6 +725,19 @@
    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html"
   },
   {
+   "titulo": "El Ibex 35 cierra 2026 con un alza del 12,79% y encadena cuatro ejercicios consecutivos de subidas",
+   "medios": [
+    "El Boletín",
+    "El Mundo",
+    "Europa Press Economía"
+   ],
+   "n_medios": 3,
+   "tono": 1.0,
+   "alarma": false,
+   "importancia": 9,
+   "url": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-2026-alza-1279-encadena-cuatro-ejercicios-consecutivos-subidas-20261231142332.html"
+  },
+  {
    "titulo": "El Ibex 35 amanece con una caída del 0,39%, hasta 19.485 puntos, en la última jornada del año",
    "medios": [
     "Diario Financiero",
@@ -711,32 +749,6 @@
    "alarma": false,
    "importancia": 9,
    "url": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-amanece-caida-039-19485-puntos-ultima-jornada-ano-20261231093008.html"
-  },
-  {
-   "titulo": "US stocks slip after Fed minutes hint at further rate rises",
-   "medios": [
-    "CoinCodex",
-    "Financial Times",
-    "TradingView"
-   ],
-   "n_medios": 3,
-   "tono": -0.67,
-   "alarma": false,
-   "importancia": 9,
-   "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1"
-  },
-  {
-   "titulo": "Is the Stock Market Open Today? Here Are the Trading Hours for New Year’s Eve and New Year’s Day.",
-   "medios": [
-    "Barron's",
-    "Lansing State Journal",
-    "Stocktwits"
-   ],
-   "n_medios": 3,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 9,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2tJa2NFT095ZVR1VHJJM3RpRmtrWlBKMnYyWUp1amtYMUcxdVNDV3R6aHJiaWhfaWYwSjhiMmczX3gycUpnSWZqSldLN3NHVlJGOVB3WXp6dnEtNFlzLTZsdTdXT1JITmNIamJwMGRXT1dTVWJneGw1V2Zxb2JSalZtUUtXQU01NUhFd0tkRlA4N1pzOTlwTXhKM0lCVTZyUVVxZjRka1J2RF9TUWhSSl9EYjR2RWhjTVpxSHJSdHFCWENveVQw?oc=5"
   }
  ],
  "fuentes": [
@@ -753,7 +765,7 @@
   {
    "nombre": "elEconomista (vía Google)",
    "ok": true,
-   "titulares_24h": 95
+   "titulares_24h": 94
   },
   {
    "nombre": "El Confidencial",
@@ -818,7 +830,7 @@
   {
    "nombre": "The Guardian Economía",
    "ok": true,
-   "titulares_24h": 2
+   "titulares_24h": 7
   },
   {
    "nombre": "Investing.com",
@@ -832,8 +844,8 @@
   },
   {
    "nombre": "Les Echos (vía Google)",
-   "ok": true,
-   "titulares_24h": 100
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "nombre": "BCE (comunicados)",
@@ -858,7 +870,7 @@
   {
    "nombre": "Google Noticias: Inditex",
    "ok": true,
-   "titulares_24h": 10
+   "titulares_24h": 9
   },
   {
    "nombre": "Google News: Inditex",
@@ -867,13 +879,13 @@
   },
   {
    "nombre": "Google Noticias: Visa Inc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "titulares_24h": 1
   },
   {
    "nombre": "Google News: Visa Inc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "titulares_24h": 14
   },
   {
    "nombre": "Google Noticias: Air Liquide",
@@ -883,27 +895,27 @@
   {
    "nombre": "Google News: Air Liquide",
    "ok": true,
-   "titulares_24h": 3
+   "titulares_24h": 2
   },
   {
    "nombre": "Google Noticias: ASML",
    "ok": true,
-   "titulares_24h": 16
+   "titulares_24h": 18
   },
   {
    "nombre": "Google News: ASML",
    "ok": true,
-   "titulares_24h": 64
+   "titulares_24h": 63
   },
   {
    "nombre": "Google Noticias: Union Pacific",
    "ok": true,
-   "titulares_24h": 3
+   "titulares_24h": 2
   },
   {
    "nombre": "Google News: Union Pacific",
    "ok": true,
-   "titulares_24h": 35
+   "titulares_24h": 33
   },
   {
    "nombre": "Google Noticias: Novo Nordisk",
@@ -913,7 +925,7 @@
   {
    "nombre": "Google News: Novo Nordisk",
    "ok": true,
-   "titulares_24h": 12
+   "titulares_24h": 11
   },
   {
    "nombre": "Google Noticias: TotalEnergies",
@@ -933,7 +945,7 @@
   {
    "nombre": "Google News: Eli Lilly",
    "ok": true,
-   "titulares_24h": 29
+   "titulares_24h": 32
   }
  ],
  "aviso": "Tono automático de titulares (-1 muy negativo, +1 muy positivo) con diccionario financiero. Es un termómetro, no una orden: la interpretación la hace el informe."
