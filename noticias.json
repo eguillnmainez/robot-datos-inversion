@@ -1,12 +1,12 @@
 {
- "generado_utc": "2027-01-01T19:54+00:00",
+ "generado_utc": "2027-01-01T20:53+00:00",
  "ventana_horas": 24,
  "fuentes_ok": 39,
- "medios_distintos": 173,
- "titulares": 1016,
- "tono_mercado": 0.003,
+ "medios_distintos": 162,
+ "titulares": 996,
+ "tono_mercado": 0.0,
  "tono_mercado_lectura": "neutro",
- "acuerdo_entre_medios": 0.09,
+ "acuerdo_entre_medios": 0.05,
  "tono_por_medio": {
   "Expansión": 0.13,
   "Cinco Días": 0.02,
@@ -17,25 +17,24 @@
   "CNBC": -0.37,
   "MarketWatch": 0.0,
   "WSJ Mercados": 0.02,
-  "Reuters (vía Google)": -0.08,
+  "Reuters (vía Google)": -0.1,
   "Bloomberg (vía Google)": -0.06,
   "Financial Times": -0.04,
   "New York Times Economía": -0.05,
   "BBC Economía": 0.06,
-  "The Guardian Economía": -0.02,
   "Investing.com": 0.14,
   "Seeking Alpha": 0.0,
   "Les Echos (vía Google)": 0.0,
   "BCE (comunicados)": -0.07,
   "Reserva Federal (comunicados)": 0.05,
-  "Google Noticias: bolsa": 0.09,
-  "Google News: stock market": 0.12
+  "Google Noticias: bolsa": 0.05,
+  "Google News: stock market": 0.14
  },
  "temas": [
   {
    "tema": "Geopolítica y guerras",
-   "titulares": 71,
-   "medios": 22,
+   "titulares": 62,
+   "medios": 19,
    "tono": -0.18,
    "ejemplos": [
     {
@@ -58,7 +57,7 @@
   {
    "tema": "Inteligencia artificial y chips",
    "titulares": 62,
-   "medios": 20,
+   "medios": 19,
    "tono": -0.15,
    "ejemplos": [
     {
@@ -80,7 +79,7 @@
   },
   {
    "tema": "Bancos centrales y tipos",
-   "titulares": 45,
+   "titulares": 44,
    "medios": 14,
    "tono": -0.09,
    "ejemplos": [
@@ -98,29 +97,6 @@
      "titulo": "Euríbor hoy, 29 de diciembre | El euríbor diario sube al 3,380% y confirma la tendencia al alza del mes",
      "medio": "Expansión",
      "tono": 1.0
-    }
-   ]
-  },
-  {
-   "tema": "Petróleo y energía",
-   "titulares": 34,
-   "medios": 18,
-   "tono": 0.0,
-   "ejemplos": [
-    {
-     "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
-     "medio": "Expansión",
-     "tono": 1.0
-    },
-    {
-     "titulo": "Europa dice adiós a las importaciones de gas natural licuado procedentes de Rusia",
-     "medio": "Cinco Días",
-     "tono": 0.0
-    },
-    {
-     "titulo": "Del colapso de la IA al petróleo a 30 dólares: los expertos señalan los principales riesgos del mercado en 2027",
-     "medio": "elEconomista (vía Google)",
-     "tono": -1.0
     }
    ]
   },
@@ -144,6 +120,29 @@
      "titulo": "El dólar roza máximos del año tras el ataque a Cuba",
      "medio": "Expansión",
      "tono": 1.0
+    }
+   ]
+  },
+  {
+   "tema": "Petróleo y energía",
+   "titulares": 29,
+   "medios": 17,
+   "tono": -0.1,
+   "ejemplos": [
+    {
+     "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
+     "medio": "Expansión",
+     "tono": 1.0
+    },
+    {
+     "titulo": "Europa dice adiós a las importaciones de gas natural licuado procedentes de Rusia",
+     "medio": "Cinco Días",
+     "tono": 0.0
+    },
+    {
+     "titulo": "Del colapso de la IA al petróleo a 30 dólares: los expertos señalan los principales riesgos del mercado en 2027",
+     "medio": "elEconomista (vía Google)",
+     "tono": -1.0
     }
    ]
   },
@@ -241,9 +240,9 @@
   },
   {
    "tema": "Resultados empresariales",
-   "titulares": 5,
+   "titulares": 6,
    "medios": 4,
-   "tono": -0.2,
+   "tono": -0.17,
    "ejemplos": [
     {
      "titulo": "Portada Resultados de la Busqueda Noticias",
@@ -267,10 +266,10 @@
   "itx": {
    "nombre": "Inditex",
    "grupo": "seguimiento",
-   "titulares": 13,
-   "medios": 12,
-   "tono": 0.08,
-   "lectura": "positivo",
+   "titulares": 12,
+   "medios": 11,
+   "tono": 0.0,
+   "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -303,19 +302,13 @@
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 4,
-   "medios": 4,
+   "titulares": 3,
+   "medios": 3,
    "tono": 0.0,
    "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
-    {
-     "titulo": "VISA INC. (VCL1.SN) insider ownership and holdings",
-     "medio": "Yahoo Finance UK",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MZkg1OEc3THpQZFZZdnVsdnptTnY0OGdBMDFNLWVoWmV4SzlUSTVNWWtLb3cxb1JpUExYVnB6aWNTSUFPdGctcF9mR2hFdmJrS1VENHJLeExYUGJfNFlVd3VYVGEtRUUzQWc?oc=5"
-    },
     {
      "titulo": "Visa Shares Retreat Two Percent on Wall Street Amid Market Pullback",
      "medio": "재경일보",
@@ -323,10 +316,10 @@
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03RUk4UE9UZ0p2VWJURmt3QXM5cTRxcXU4cFlvNVNqV0EzdlJ6YS1uVHV6cFB0eVN3Q3lleF8weV9LcFBxUDRybUstWUJuVVVLLUliU2pEOHktZTNmN0FZUWV3?oc=5"
     },
     {
-     "titulo": "Visa (V) Wins Even When You Don’t Pay with Visa",
-     "medio": "Yahoo Finance",
+     "titulo": "Visa Inc. (V) Stock Forecasts",
+     "medio": "Yahoo! Finance Canada",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmJINFhRNlo3YVRUZWNFOHFQMzlrbHNWVmdXczNuWGVra1JpSkR1dTJTV0VSc1dodFlaMTZsam5TaVV2aGptaTREQWoxbzZ1NVV1eDQyVzVQdTB6WTM3ajRTR0ZGVldkWjJCUVVyMy1KbXBURnJvNkNVQWZTOUo2dmk4bXRsLU5aQWdsN3Bn?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkxQTGUtV0RYVjJPTHVJRVJmMFBvcGItaDdmYm02TUxyUDlCQ1NnWHdXOTBCNGNfOHZHY2QtUjA2U1NmMGwwWW0zaGtNZC1tME40TjU2cDZVMVloY25wWUx3ZTJ4M3dpdTNLbnpwTHJxZEZXOXEtaDl3YW1OMWZMUURKMF9zOHptWHVqMU1EcVdkZmc?oc=5"
     },
     {
      "titulo": "Visa (NYSE:V) Stock Price Down 1.9% - Here's Why",
@@ -347,16 +340,16 @@
    "alarmas": [],
    "ejemplos": [
     {
-     "titulo": "Air Liquide — Empresa de energía",
-     "medio": "energynews.pro",
+     "titulo": "Q3 2026 L'Air Liquide Societe Anonyme pour l'Etude et l'Exploitation des Procedes Georges Claude SA Corporate Sales Call Transcript",
+     "medio": "GuruFocus",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LZzY4RXhyY2x3WDJZNld5bVc1b0dYM3c2SE5KdTRHVGJmZGNhYWx2di1lOUpnNTU1SG1wbldVMzhpb3FhYkUtLUZKVFFsVEFzSHlZVng0S1Y?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pWXpGV3h5ZW8zdWw2TFhEYjhzZ0tMVVFROHcxV0pOSEFBTXRfLVRVNW15NjJYcmpodHNuRUFhd1llTkxEX1ZIVXRNanRNWERYMlBhMUFsMDhpM0FkbHVQT242S0p4YWY4aVptbg?oc=5"
     },
     {
-     "titulo": "Notes for editors",
-     "medio": "ESA",
+     "titulo": "Airbus — Energy company",
+     "medio": "energynews.pro",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVVl6cElLNnV4ZUY1eDRBWHg1N0JfaVUxV1BVNHJHRUZWNEFNVDFKM0ZfdDBKaTU1YkxPTU50NV90dDlrYnpBZ19MOGJGZkZkUTh1WXQ4VV91M1U5V1VCdUQ0ZGsyUDV1eDJqZVk2dnJMZTBhU1lkOUJVdTNpRHh5VE1uTlpRaklFQkE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lcjBfTzN0WEY2b2pZNE94M19xSHVkR0kxa1cydmFGVEpURW56d3BlRWJEMWxUS3BRVk9NMDZjY24wSEJudWtqaU1QVjkxUQ?oc=5"
     },
     {
      "titulo": "Pertamina — Energy company",
@@ -369,9 +362,9 @@
   "asml": {
    "nombre": "ASML",
    "grupo": "vigilancia",
-   "titulares": 39,
+   "titulares": 38,
    "medios": 24,
-   "tono": 0.03,
+   "tono": 0.0,
    "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -406,9 +399,9 @@
    "nombre": "Union Pacific",
    "grupo": "vigilancia",
    "titulares": 12,
-   "medios": 9,
-   "tono": 0.08,
-   "lectura": "positivo",
+   "medios": 10,
+   "tono": 0.0,
+   "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -425,25 +418,25 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkhLbTg3SXRLVllhRlR0RU5lalhVczVOS29JZS15dlA2OEwzdS1JcjBRck9CNEJBWENLR3Voc21vSTV6N192RnczMmR0UEVZSzlFNExRYVJUU0VmSFFFSWlwSjdhYU9IQUNNYktqWFlCcXlDTUV5ZHlLUk9ocTNVU09KdmtRZm8?oc=5"
     },
     {
-     "titulo": "Key facts: Norfolk Southern merger under review; agrees to over $165 million; gains freight",
-     "medio": "TradingView",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQWo0S04yMlZ6aTJVSVJ6QVVLa05GR09Uam52WGU0OTFQRnhxTHpoQkhCUDVoa00xZGVfUGQ0ODczdW1YclFFaGViYy1XQ3JPUEV4d1VsVURLVng3TzJlWC0zREJWSzlQZlZBb202SVBpM3R4amhPcWRIQXZsZUdmRUhHS1pNdTI5Z1Zwei1sdjVaTmVXZlR0YVZnUlRmX1RETnBUakRnU0pGZFNEcVpRM0Znbmk0eHR2UE9YYWYwX2NUUGh5Q2E0cXZfa2NYTkVDampqZUxqQjluLTlrUy0tNjRfVQ?oc=5"
-    },
-    {
      "titulo": "Datos clave: Union Pacific fija la publicación de resultados para el 28 de enero; la propuesta de fusión con Norfolk Southern está en revisión",
      "medio": "TradingView",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KRFpENTVhTjVwRWRtYURRVFdTbzBIeU96N0JadjZiVERYQjlNU2ZzczFKdUY3Vnl4Q3g0RERKZXE0SmJ0VTVnV0hSVTlBSWpmLTllYkE3S0NLWE5DWkUwNzJmU1dDbzVQUFRpXw?oc=5"
+    },
+    {
+     "titulo": "Union Pacific will report quarterly results January 28",
+     "medio": "Railway Supply",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5ZWpqRGZPSnZ4eEVUYTRqTWhHNEd1UEpyWkV6d0FNbWlMcThpdWVudFQ0VWdSS2hPVVlKU3VWQ3JqNXktWVR0Sm1TV2tPN05oRjVNUmgyRng3VTNLTjFVUVlCOG93U2xxX3c?oc=5"
     }
    ]
   },
   "novo": {
    "nombre": "Novo Nordisk",
    "grupo": "vigilancia",
-   "titulares": 17,
-   "medios": 14,
-   "tono": 0.22,
+   "titulares": 19,
+   "medios": 13,
+   "tono": 0.19,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -477,9 +470,9 @@
   "tte": {
    "nombre": "TotalEnergies",
    "grupo": "vigilancia",
-   "titulares": 41,
-   "medios": 33,
-   "tono": 0.12,
+   "titulares": 40,
+   "medios": 32,
+   "tono": 0.1,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
    "alarmas": [
@@ -561,17 +554,16 @@
   {
    "titulo": "TotalEnergies to invest another $166 million in JV with India's Adani Green",
    "medios": [
-    "GuruFocus",
     "Investing.com",
     "Investing.com México - Finanzas, Bolsa y Forex",
     "MillenniumPost",
-    "Rediff MoneyWiz",
-    "Reuters (vía Google)"
+    "Reuters (vía Google)",
+    "The Economic Times"
    ],
-   "n_medios": 6,
+   "n_medios": 5,
    "tono": 0.0,
    "alarma": false,
-   "importancia": 20,
+   "importancia": 17,
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5"
   },
   {
@@ -589,46 +581,61 @@
    "url": "https://es.investing.com/news/stock-market-news/totalenergies-invertira-16582-millones-de-dolares-mas-en-su-jv-con-adani-green-93CH-3976919"
   },
   {
-   "titulo": "Adani Green, TotalEnergies sign pact for ₹1,550 crore investment",
+   "titulo": "Is the stock market open today? New Year's Day 2027 trading hours and reopening",
    "medios": [
-    "ET EnergyWorld",
+    "AgroLatam",
+    "Cincinnati Enquirer",
+    "Stocktwits",
+    "The Independent",
+    "The Motley Fool"
+   ],
+   "n_medios": 5,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 15,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalRhckVGRkhpQVJTOG54RE9PZUdyRlRsbjFyR3U3WV96OTZsMUtWa3BkcHlCSXMzVHpkcmpOWDNkYjZwTEFzYWhjWHZlYWhPa1lhNFdxU0ZxenJzWFJEN252NlZneTFJcTRvUUtwbDFwT09aVVg1ZTFFa2trOTlYY1JzZ1ZWN0h3UDNwbW1XbUo3NHRPOFZrWXJXOA?oc=5"
+  },
+  {
+   "titulo": "TotalEnergies to invest Rs 1,550 crore more in Adani Green JV, partnership extended till 2031",
+   "medios": [
+    "Arise News",
+    "Finimize",
     "FlipItMoney",
-    "TipRanks",
     "TradingView"
    ],
    "n_medios": 4,
    "tono": 0.25,
    "alarma": false,
    "importancia": 14,
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQXBJSXI1dzFCTFlEcVpZMzZQcjBsQmVjejZReEZTZDV2UV9TTWpLeHZOeWhRYUNhWU5Dcl81bzhiZ0YyMnFVanEtT21RaEZzd054cXNqaGE0N1A0dDNIOTU1WURUWFlzLVJvWUFyOVpfbWtkdWhQTXU5QUxyaGk1Ymc0dF9uRVpzeWZheTJ0R1ljLUluT3djVnI0VWZQS3FfYllUbEJCUDV5bFZ5OW1FYXgtTHFOSmdPcGl4cE9JNGZDX0FWbk9BYW5R0gHPAUFVX3lxTFBpeEgwS000UFpzdFVqQkV5Q0U4RlRRb2RTVXBERzhaZDFjX282OGhQSHE1VGUxMVZHMldKRHEybjJzOEoyNWE3TmxQYkZzOF9zb1ZKTDdNU1hGdFpWY0s2UWxBNWFCUmsxLTBuYXQtV2ZRdk5tYTJXX3J5RXM2X3FnUk1zM3ktSWdFX3U2S0s2M3RUMGdLc3hpVkwybVFlby15ekxUODk2VjJrM3FWb3pwc0txN3NNT053VXp0UW0zSDdaWFpZaVI1Qmg5cjhZUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSzNaOWhtY3dyalZNVTl4OGZCU0JqckNBNEo1cWVQand2dGhGdER6U0ItRTVIaU1LRUNfTFJlZEpfaWVrVlNuYUloOEZzRXZaVWJNLTVraEEwRXZLMm1kSkNHaTN0UC1IVUJlUXhOOXViXzlVeGZFbzRJSDBoSVQzLWxwTlc0YjV3QjJ4MjAwdmpaQl9NRVllMV9OM3B6a3FfcWdOM3pCMlhiX3VsaEQ3bWlHQWl1MEwxWTRFUEpROFd2WlVVbm1seFlGMVNGbjhQb2d6NkJ4Mmx4Q1djaDcyaGs5ZnJxeFlZaFE?oc=5"
   },
   {
-   "titulo": "Bolsa Mexicana de Valores: las 23 acciones ganadoras del IPC en 2026",
+   "titulo": "TTE: TotalEnergies Invests $166M More in Adani Green JV",
    "medios": [
-    "Amexi",
-    "EL CEO",
-    "El Informador",
-    "Infobae"
-   ],
-   "n_medios": 4,
-   "tono": 0.75,
-   "alarma": false,
-   "importancia": 12,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHNBZ1NQOGRxR2EzWmF6ZS15VzRzam1qZVkyT3VVYVc5M0hVTVdHNEYyRXRXZnVCcWJFU1B5cjNVUklKNkp6LVQ4ZWpmOXBTNkdjMC0wYkxYQ2dJQ045ZndUb2d6ZDZ5LVlIMkVEUmJiNkUtSzZHZEJ6dW9zdHQ1N3RIWUFEcy0yRG0yYWF0Nml6a3JNMlh6azJ3MA?oc=5"
-  },
-  {
-   "titulo": "Is the stock market open today? New Year's Day 2027 trading hours and reopening",
-   "medios": [
-    "AgroLatam",
-    "Cincinnati Enquirer",
-    "Stocktwits",
-    "The Motley Fool"
+    "Business Upturn",
+    "ET EnergyWorld",
+    "GuruFocus",
+    "Urban Acres"
    ],
    "n_medios": 4,
    "tono": 0.0,
    "alarma": false,
-   "importancia": 12,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalRhckVGRkhpQVJTOG54RE9PZUdyRlRsbjFyR3U3WV96OTZsMUtWa3BkcHlCSXMzVHpkcmpOWDNkYjZwTEFzYWhjWHZlYWhPa1lhNFdxU0ZxenJzWFJEN252NlZneTFJcTRvUUtwbDFwT09aVVg1ZTFFa2trOTlYY1JzZ1ZWN0h3UDNwbW1XbUo3NHRPOFZrWXJXOA?oc=5"
+   "importancia": 14,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdHk0ZzNDdGtsTGVGNkxpdjZuVVZJUUFoelYxNlZJY0VxUk9uaEo3Z2F5a1JyX0RjTk5xMGJuSms1S053Z3AxLWJ4YlJ3NWpKazVCQzA0RG51RjJaaTc0aGpSZTlkZHNuNzFxSmd0ck1jLThpcEtHeFI3ZTNhQmtHa1luVXdqaXN4MmFSTlE2eUlWRGdvQy1V?oc=5"
+  },
+  {
+   "titulo": "Fallece el expresidente de la CNMV Julio Segura",
+   "medios": [
+    "Cinco Días",
+    "Diario de Pontevedra",
+    "Expansión",
+    "elEconomista (vía Google)"
+   ],
+   "n_medios": 4,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 13,
+   "url": "https://www.expansion.com/mercados/2027/01/01/fallece-expresidente-cnmv-julio-segura.html"
   },
   {
    "titulo": "Cuándo empiezan las rebajas 2027: los descuentos que llegan en enero a Zara, Mango y el resto de tiendas",
@@ -670,43 +677,30 @@
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLVJKSzRiSGlseW52OEtjM0hacHhGSTRqM0txMDdSUGpPTk1IVmZpZEpiVHpkZkNvY015TkZSNTh1R1l2NlRUWTBkOGlNRHlaWFB2OWFHUGp1SG5pNnFkdEZreElWVTFCY3lxalNoeXpEZktoaHRkS0dFMmw4SUFtcEZBanhSMHBtaGRWVVhuZE41ZkRtWWNPUFA2d3E3RHBVTFFabFdyS0JKR3UzTkR3UHl2UEtnSXAtRFZKWWV1SlR5MmcyT3AtYlJoRUYyMzhmcThZWU9VLWZmcGtRTkk2ZlZPYUNVdlU?oc=5"
   },
   {
-   "titulo": "Fallece el expresidente de la CNMV Julio Segura",
-   "medios": [
-    "Cinco Días",
-    "Expansión",
-    "elEconomista (vía Google)"
-   ],
-   "n_medios": 3,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 10,
-   "url": "https://www.expansion.com/mercados/2027/01/01/fallece-expresidente-cnmv-julio-segura.html"
-  },
-  {
-   "titulo": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-   "medios": [
-    "Bloomberg (vía Google)",
-    "Financial Times",
-    "Reuters (vía Google)"
-   ],
-   "n_medios": 3,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 9,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
-  },
-  {
    "titulo": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
    "medios": [
     "Investing.com",
-    "The Motley Fool",
-    "WFAA"
+    "WFAA",
+    "Yahoo Finance"
    ],
    "n_medios": 3,
    "tono": 0.0,
    "alarma": false,
    "importancia": 9,
    "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708"
+  },
+  {
+   "titulo": "Bolsa Mexicana de Valores: las 23 acciones ganadoras del IPC en 2026",
+   "medios": [
+    "Amexi",
+    "EL CEO",
+    "Infobae"
+   ],
+   "n_medios": 3,
+   "tono": 0.67,
+   "alarma": false,
+   "importancia": 9,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHNBZ1NQOGRxR2EzWmF6ZS15VzRzam1qZVkyT3VVYVc5M0hVTVdHNEYyRXRXZnVCcWJFU1B5cjNVUklKNkp6LVQ4ZWpmOXBTNkdjMC0wYkxYQ2dJQ045ZndUb2d6ZDZ5LVlIMkVEUmJiNkUtSzZHZEJ6dW9zdHQ1N3RIWUFEcy0yRG0yYWF0Nml6a3JNMlh6azJ3MA?oc=5"
   },
   {
    "titulo": "Winter storm batters California, cuts power as flooding threatens",
@@ -771,7 +765,7 @@
   {
    "nombre": "elEconomista (vía Google)",
    "ok": true,
-   "titulares_24h": 30
+   "titulares_24h": 31
   },
   {
    "nombre": "El Confidencial",
@@ -836,7 +830,7 @@
   {
    "nombre": "The Guardian Economía",
    "ok": true,
-   "titulares_24h": 15
+   "titulares_24h": 1
   },
   {
    "nombre": "Investing.com",
@@ -866,7 +860,7 @@
   {
    "nombre": "Google Noticias: bolsa",
    "ok": true,
-   "titulares_24h": 66
+   "titulares_24h": 62
   },
   {
    "nombre": "Google News: stock market",
@@ -876,7 +870,7 @@
   {
    "nombre": "Google Noticias: Inditex",
    "ok": true,
-   "titulares_24h": 10
+   "titulares_24h": 9
   },
   {
    "nombre": "Google News: Inditex",
@@ -891,27 +885,27 @@
   {
    "nombre": "Google News: Visa Inc",
    "ok": true,
-   "titulares_24h": 10
+   "titulares_24h": 9
   },
   {
    "nombre": "Google Noticias: Air Liquide",
    "ok": true,
-   "titulares_24h": 1
+   "titulares_24h": 0
   },
   {
    "nombre": "Google News: Air Liquide",
    "ok": true,
-   "titulares_24h": 2
+   "titulares_24h": 3
   },
   {
    "nombre": "Google Noticias: ASML",
    "ok": true,
-   "titulares_24h": 13
+   "titulares_24h": 15
   },
   {
    "nombre": "Google News: ASML",
    "ok": true,
-   "titulares_24h": 30
+   "titulares_24h": 27
   },
   {
    "nombre": "Google Noticias: Union Pacific",
@@ -921,7 +915,7 @@
   {
    "nombre": "Google News: Union Pacific",
    "ok": true,
-   "titulares_24h": 27
+   "titulares_24h": 23
   },
   {
    "nombre": "Google Noticias: Novo Nordisk",
@@ -931,7 +925,7 @@
   {
    "nombre": "Google News: Novo Nordisk",
    "ok": true,
-   "titulares_24h": 10
+   "titulares_24h": 12
   },
   {
    "nombre": "Google Noticias: TotalEnergies",
@@ -941,7 +935,7 @@
   {
    "nombre": "Google News: TotalEnergies",
    "ok": true,
-   "titulares_24h": 43
+   "titulares_24h": 42
   },
   {
    "nombre": "Google Noticias: Eli Lilly",
