@@ -1,41 +1,41 @@
 {
- "generado_utc": "2027-01-01T14:06+00:00",
+ "generado_utc": "2027-01-01T14:59+00:00",
  "ventana_horas": 24,
- "fuentes_ok": 38,
- "medios_distintos": 192,
- "titulares": 1092,
- "tono_mercado": -0.007,
+ "fuentes_ok": 39,
+ "medios_distintos": 185,
+ "titulares": 1072,
+ "tono_mercado": -0.012,
  "tono_mercado_lectura": "neutro",
- "acuerdo_entre_medios": 0.19,
+ "acuerdo_entre_medios": 0.24,
  "tono_por_medio": {
   "Expansión": 0.13,
   "Cinco Días": 0.04,
-  "elEconomista (vía Google)": 0.04,
+  "elEconomista (vía Google)": 0.02,
   "El Confidencial": -0.17,
   "Investing España": -0.1,
   "Europa Press Economía": 0.3,
   "CNBC": -0.37,
   "MarketWatch": -0.2,
   "WSJ Mercados": 0.02,
-  "Reuters (vía Google)": -0.09,
-  "Bloomberg (vía Google)": -0.12,
+  "Reuters (vía Google)": -0.11,
+  "Bloomberg (vía Google)": -0.1,
   "Financial Times": -0.04,
-  "New York Times Economía": -0.02,
+  "New York Times Economía": -0.05,
   "BBC Economía": 0.06,
-  "Investing.com": -0.14,
-  "Seeking Alpha": 0.0,
-  "Les Echos (vía Google)": 0.0,
+  "Investing.com": -0.4,
+  "Seeking Alpha": -0.14,
+  "Les Echos (vía Google)": 0.02,
   "BCE (comunicados)": -0.07,
   "Reserva Federal (comunicados)": 0.05,
-  "Google Noticias: bolsa": 0.17,
-  "Google News: stock market": 0.02
+  "Google Noticias: bolsa": 0.2,
+  "Google News: stock market": -0.01
  },
  "temas": [
   {
    "tema": "Geopolítica y guerras",
-   "titulares": 79,
+   "titulares": 75,
    "medios": 19,
-   "tono": -0.16,
+   "tono": -0.18,
    "ejemplos": [
     {
      "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
@@ -56,9 +56,9 @@
   },
   {
    "tema": "Inteligencia artificial y chips",
-   "titulares": 64,
-   "medios": 19,
-   "tono": -0.1,
+   "titulares": 63,
+   "medios": 20,
+   "tono": -0.08,
    "ejemplos": [
     {
      "titulo": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
@@ -80,8 +80,8 @@
   {
    "tema": "Petróleo y energía",
    "titulares": 39,
-   "medios": 19,
-   "tono": 0.05,
+   "medios": 20,
+   "tono": 0.03,
    "ejemplos": [
     {
      "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
@@ -127,7 +127,7 @@
    "tema": "Divisas (euro/dólar)",
    "titulares": 30,
    "medios": 15,
-   "tono": 0.18,
+   "tono": 0.14,
    "ejemplos": [
     {
      "titulo": "El euro cumple 25 años en circulación con una subida del 17% frente al dólar",
@@ -148,9 +148,9 @@
   },
   {
    "tema": "Aranceles y comercio",
-   "titulares": 22,
+   "titulares": 21,
    "medios": 12,
-   "tono": -0.65,
+   "tono": -0.63,
    "ejemplos": [
     {
      "titulo": "Copper Jumps After U.S. Imposes New Tariff",
@@ -171,15 +171,10 @@
   },
   {
    "tema": "Inflación",
-   "titulares": 14,
+   "titulares": 13,
    "medios": 9,
-   "tono": -0.63,
+   "tono": -0.65,
    "ejemplos": [
-    {
-     "titulo": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
-     "medio": "Cinco Días",
-     "tono": -0.33
-    },
     {
      "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
      "medio": "Cinco Días",
@@ -189,14 +184,19 @@
      "titulo": "El IPC de la eurozona abre 2027 estancado en el 3,7% y da margen al BCE para más subidas de tipos",
      "medio": "elEconomista (vía Google)",
      "tono": 1.0
+    },
+    {
+     "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+     "medio": "CNBC",
+     "tono": -1.0
     }
    ]
   },
   {
    "tema": "Pánico y volatilidad",
-   "titulares": 8,
+   "titulares": 9,
    "medios": 8,
-   "tono": -0.62,
+   "tono": -0.56,
    "ejemplos": [
     {
      "titulo": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
@@ -217,9 +217,9 @@
   },
   {
    "tema": "Empleo y crecimiento",
-   "titulares": 4,
-   "medios": 3,
-   "tono": 0.25,
+   "titulares": 5,
+   "medios": 4,
+   "tono": 0.4,
    "ejemplos": [
     {
      "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
@@ -240,9 +240,9 @@
   },
   {
    "tema": "Resultados empresariales",
-   "titulares": 4,
-   "medios": 3,
-   "tono": -0.5,
+   "titulares": 5,
+   "medios": 4,
+   "tono": -0.4,
    "ejemplos": [
     {
      "titulo": "Portada Resultados de la Busqueda Noticias",
@@ -268,7 +268,7 @@
    "grupo": "seguimiento",
    "titulares": 12,
    "medios": 12,
-   "tono": 0.0,
+   "tono": 0.03,
    "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -302,19 +302,13 @@
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 14,
-   "medios": 12,
-   "tono": 0.14,
+   "titulares": 12,
+   "medios": 10,
+   "tono": 0.08,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
-    {
-     "titulo": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?",
-     "medio": "The Motley Fool",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU2E1MG1tU2dEaDFQV2VLZWFxRnBYUmdHOHNHRU5vME05c01MR19VZ3VlTkxoaTR4YzRuWFlxMG1US0JPTVBMYXZrZW1TRXoyYXpLUFN0aVNQeDdtd1lCMWIxZ2QybTZOaVlEWGlDRWJoR0ZLY3Q0a1lpUThoQ3BaXzN6T2dpREllNjNFbk5XYmRYV3FFZjVYZGtldFBQaE9vb2pCTHZvQ1JGaFkwRm1UYw?oc=5"
-    },
     {
      "titulo": "GreensKeeper Flags Visa Stablecoin Push as Stock Gains 23.5%",
      "medio": "JournalArta",
@@ -332,15 +326,21 @@
      "medio": "Bloomberg Law News",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXd2YzJ3bmxSS2NTdU02Q0JaSTdUa2V4OHlpRi1YN3Uxck85amRoZll3OUFwSkhmTmVzejdfaWg1R2dBZ2xqakJhaHhWbXpRZTI3bGZNWXQzbms1ZU5JRkdOU3J5WXBTa1lZQktPU0Nic0VoTWdtZkJadzRrODBTOU5JSFFIRVBvTzZYbVJCSlFRSVNGNGZSeTNkYVhQTXkwV3ZzbjlvZXdlUWlnSjBpVnR3?oc=5"
+    },
+    {
+     "titulo": "Visa Inc. Closes Lower at $439.86 Amidst Broader Market Uncertainties",
+     "medio": "재경일보",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NZ09GMnNWQVMyWVh4UGJUOUJmVmFkcFZnUDR2el9GYnhRSnlOUUpFLXF5NkEzVFJ1Nnl5LUFMS2dvbm52YjFuNnRMNEZLbndUMWt1eTdvWWx3SFJNM2ZEcjhR?oc=5"
     }
    ]
   },
   "ai": {
    "nombre": "Air Liquide",
    "grupo": "vigilancia",
-   "titulares": 9,
-   "medios": 5,
-   "tono": 0.11,
+   "titulares": 5,
+   "medios": 3,
+   "tono": 0.2,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -358,25 +358,25 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LZzY4RXhyY2x3WDJZNld5bVc1b0dYM3c2SE5KdTRHVGJmZGNhYWx2di1lOUpnNTU1SG1wbldVMzhpb3FhYkUtLUZKVFFsVEFzSHlZVng0S1Y?oc=5"
     },
     {
-     "titulo": "Moody's — Empresa de energía",
+     "titulo": "Airbus — Energy company",
      "medio": "energynews.pro",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6TlFobEtaS1pZRGZKUTRRdUtiaF8tSWpaU1ZSOVh0blZCcWI2YTlSTkp2WjZtYWRpMlNmby1pT1Awb1hKbE5XbjlPZmR4bkVFSHc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lcjBfTzN0WEY2b2pZNE94M19xSHVkR0kxa1cydmFGVEpURW56d3BlRWJEMWxUS3BRVk9NMDZjY24wSEJudWtqaU1QVjkxUQ?oc=5"
     },
     {
-     "titulo": "Air Liquide Shares Close 2026 Up 27% Over One Year, After a December Dip",
-     "medio": "Idéal Investisseur",
+     "titulo": "Carbon Capture Edges Forward Despite Cost Challenge",
+     "medio": "EnergyNow.com",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTUxDVVpUODdzRmNfRDlBVjVwS0NPRmo5Tm80V0VrWjExMGFpczJhQUNYT3NXemRiTS1kN2ZsM0VXN1lMQUdFRXdTOURVd0lHWXFYZ0ZGQ0JiNWpUWWxYeW1lX1pId3V5OURFcEVFY0hfdzdfQzhGNUtjMXhBallyY09MaVpGM1pOQ1dyZEw3T3EyMlVDTGV3aW1NYjR4WUpKYm1ZUFFwak1tWE90ZXp0di12Y202ZWdvSW9ndlBzaEJrenR2RExmZQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcUxaR1N5YUxLNHE2dXI4Zk1wSDJHUWZkbzktMUlWb3VwaF9zYzljYnpTNHN2dHAzMmpJRHZfeFdnZWo3RDF3ajBCLTZOOWRJU3d0Yk5RNVJiRDZrWThlblZsclVJckRUV0dJaWJpWmo3V1RUYi1sNG5wSVNGTGVwUC1BXzQydkRjM0E?oc=5"
     }
    ]
   },
   "asml": {
    "nombre": "ASML",
    "grupo": "vigilancia",
-   "titulares": 50,
-   "medios": 34,
-   "tono": 0.12,
+   "titulares": 47,
+   "medios": 32,
+   "tono": 0.11,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -394,25 +394,25 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00QmpGSVdSOGlZemQyZVpLZHhzTWVBSzU2MkFwa1NCOUp0eXlqUHFGRWVfX3RsRDZGN0w0UVVMWUg1cHduRW5vMk1qLVpBQk4xVkx2c1RYRHI1azVJT3VtemphWG1vZWpzTWxzTQ?oc=5"
     },
     {
+     "titulo": "Las restricciones de EE. UU. a los chips para China están a punto de convertirse en ley, con el riesgo de reactivar las tensiones comerciales",
+     "medio": "MarketScreener España",
+     "tono": -1.0,
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNODVhdHJ6VHpyQ0I0bDVQR3pyUU1ZX0hOVVhiaDlpVF93dGZBUU1ZS2hma2VUWjhnRHZfc3JrSXl5RDczdWRQRGJaOVVYc29XSF9tOU1GZGlUaEJWSG4xMHNGM0FSYlBEM0xVS0dPWlRtUTZwQzRtRUVkVDhreHFmNUhxaVl0dVpuaGcyT29sNGR4MWs0RHJVcUtGVHZkZ1hjU3dCVzV3YlRWQkdzNzJFLXl3TzJXdE5aSG5DbzY4a09uMjZCUHZGRGk2Z3pqbE04SlNXenB1Ynd1ektKbDhxdm1nSUw2RU1f?oc=5"
+    },
+    {
      "titulo": "Mejores ETF de semiconductores 2027: rentabilidad, coste y cuál elegir",
      "medio": "Rankia",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQlpXcWtuQ0kwU3o4U1BqUTB3dURrZTVIREVXb0NkcVZvM1A3UlhPSlJ1REp5QjhVTlZCdzBReldhS09XQU1IVUF4bndTaGxtem5QQUQwNjJ1LTI4S2RQdVp6bG91NHZRM0F4dk1LQXR2bEdyckhOQUEwYXlpSGphZXB1VXpKcnI1WGpOLUZyWFRjd2RRbWFYQld6U0t1N0U?oc=5"
-    },
-    {
-     "titulo": "La EUV de alta apertura numérica permite interconexiones curvas en chips con una ganancia de frecuencia del 2,5 % en un estudio de imec",
-     "medio": "news.lavx.hu",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNM1dlbVgyMm5LOUg3MFJJM0J2UDhKVUc1NjFBdmp1aTRFTnVocXhFWFl1LXM4X09RT2VHTmpQYlRmU0tDTmItQXBta1Nkd2REX1pnVWRkVUlMbUtmSlVuNHhUYXFBOC1KRy1Lbkh4SXJUdVlSZl9aX0dPVzJXeU1jbUdwSDB6dnVmWHhyelhnTE9ieDN2QkozVDdjQ3BTTlBEUU1adElNdlhRVzlINHV4QXU5bUhDV2FpNUtveTJtQTl4SUxCREF3aDg2a2VaZk5zYloxandISGFTNEMyM1JDQnJyNlZmNzlkTVdTaGxwaHZhX21EU0l4cQ?oc=5"
     }
    ]
   },
   "unp": {
    "nombre": "Union Pacific",
    "grupo": "vigilancia",
-   "titulares": 12,
-   "medios": 9,
-   "tono": -0.17,
+   "titulares": 13,
+   "medios": 10,
+   "tono": -0.15,
    "lectura": "negativo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -430,16 +430,16 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkplRVpNU01SWUpBMWlTVTJYSjRNbzJ0c0lWcWNvajMxWjU3VTFKZlNLN0VUamZGaGNaTWZOd0dmRjNBeW4yREtWUG03ZjNnRE9LdzA5dmw2cEItcDRqZ2ZjM0JtQ0RYNEdOUC1Fb0UxM1ljZjFxSXljaTZRbTJ1OWF0LUdheUVqTzNNa1ZNR3ZuUnFVcDJPUFphUksxVm1MZWxzd3FuYTljZWdMd3p3bHYtYw?oc=5"
     },
     {
+     "titulo": "Datos clave: Union Pacific fija la publicación de resultados para el 28 de enero; la propuesta de fusión con Norfolk Southern está en revisión",
+     "medio": "TradingView",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KRFpENTVhTjVwRWRtYURRVFdTbzBIeU96N0JadjZiVERYQjlNU2ZzczFKdUY3Vnl4Q3g0RERKZXE0SmJ0VTVnV0hSVTlBSWpmLTllYkE3S0NLWE5DWkUwNzJmU1dDbzVQUFRpXw?oc=5"
+    },
+    {
      "titulo": "Union Pacific will report quarterly results January 28",
      "medio": "Railway Supply",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5ZWpqRGZPSnZ4eEVUYTRqTWhHNEd1UEpyWkV6d0FNbWlMcThpdWVudFQ0VWdSS2hPVVlKU3VWQ3JqNXktWVR0Sm1TV2tPN05oRjVNUmgyRng3VTNLTjFVUVlCOG93U2xxX3c?oc=5"
-    },
-    {
-     "titulo": "A drone view shows Union Pacific railroad crews clearing snow from railroad tracks in historic downtown Truckee",
-     "medio": "The Lufkin Daily News",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQa1c5ZnZIR0tlVTlVVzcyVHRJLTBISTdPMXZ1TmVBVUZIOVBZQjZxLV9aOGFMRDZIZFQ1NncwNG1nbE45WDM0RUw2Mi1WbHVibGR3bHMxbXRNcUx0Z2FGRzRlNmV3NnZiaEgxcDNvRmxjVUwwSi15c3Z6UUx3b2JlNmI2bUg2WFV3a2FrR0NySjFYM1BiZkdsNWtUTnFLc2pldGtVUEp2bGlRdWxxUnVGV0ROT1h2aFNpeFI0T2tkWmFkR0VSWGN5TWV2ZVhLUGhmTFhUZmtSZEY5TDItczNocmtOTmV3WlFZSlhhUUwwNk9WckxJYkkyeFpmRkh1a0lVM0dwN0I3LWRiTnk5cHFoLTFESkszSi1iUkl4NA?oc=5"
     }
    ]
   },
@@ -447,8 +447,8 @@
    "nombre": "Novo Nordisk",
    "grupo": "vigilancia",
    "titulares": 23,
-   "medios": 19,
-   "tono": 0.0,
+   "medios": 18,
+   "tono": -0.01,
    "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -482,8 +482,8 @@
   "tte": {
    "nombre": "TotalEnergies",
    "grupo": "vigilancia",
-   "titulares": 42,
-   "medios": 32,
+   "titulares": 43,
+   "medios": 33,
    "tono": 0.07,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
@@ -528,10 +528,10 @@
   "lly": {
    "nombre": "Eli Lilly",
    "grupo": "vigilancia",
-   "titulares": 28,
-   "medios": 20,
-   "tono": -0.11,
-   "lectura": "negativo",
+   "titulares": 25,
+   "medios": 17,
+   "tono": -0.04,
+   "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -635,6 +635,20 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQXBJSXI1dzFCTFlEcVpZMzZQcjBsQmVjejZReEZTZDV2UV9TTWpLeHZOeWhRYUNhWU5Dcl81bzhiZ0YyMnFVanEtT21RaEZzd054cXNqaGE0N1A0dDNIOTU1WURUWFlzLVJvWUFyOVpfbWtkdWhQTXU5QUxyaGk1Ymc0dF9uRVpzeWZheTJ0R1ljLUluT3djVnI0VWZQS3FfYllUbEJCUDV5bFZ5OW1FYXgtTHFOSmdPcGl4cE9JNGZDX0FWbk9BYW5R0gHPAUFVX3lxTFBpeEgwS000UFpzdFVqQkV5Q0U4RlRRb2RTVXBERzhaZDFjX282OGhQSHE1VGUxMVZHMldKRHEybjJzOEoyNWE3TmxQYkZzOF9zb1ZKTDdNU1hGdFpWY0s2UWxBNWFCUmsxLTBuYXQtV2ZRdk5tYTJXX3J5RXM2X3FnUk1zM3ktSWdFX3U2S0s2M3RUMGdLc3hpVkwybVFlby15ekxUODk2VjJrM3FWb3pwc0txN3NNT053VXp0UW0zSDdaWFpZaVI1Qmg5cjhZUQ?oc=5"
   },
   {
+   "titulo": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+   "medios": [
+    "Bloomberg (vía Google)",
+    "Financial Times",
+    "Reuters (vía Google)",
+    "Seeking Alpha"
+   ],
+   "n_medios": 4,
+   "tono": -0.25,
+   "alarma": false,
+   "importancia": 12,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
+  },
+  {
    "titulo": "Bolsa Mexicana de Valores: las 23 acciones ganadoras del IPC en 2026",
    "medios": [
     "Amexi",
@@ -647,19 +661,6 @@
    "alarma": false,
    "importancia": 12,
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHNBZ1NQOGRxR2EzWmF6ZS15VzRzam1qZVkyT3VVYVc5M0hVTVdHNEYyRXRXZnVCcWJFU1B5cjNVUklKNkp6LVQ4ZWpmOXBTNkdjMC0wYkxYQ2dJQ045ZndUb2d6ZDZ5LVlIMkVEUmJiNkUtSzZHZEJ6dW9zdHQ1N3RIWUFEcy0yRG0yYWF0Nml6a3JNMlh6azJ3MA?oc=5"
-  },
-  {
-   "titulo": "‘You may qualify’: Who can claim part of Visa and Mastercard’s $167.5 million ATM fee settlement",
-   "medios": [
-    "Fortune",
-    "JournalArta",
-    "TOKENPOST"
-   ],
-   "n_medios": 3,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjJOYzNuUERSdlZmX0lBS0tCWW9leGtSd054MktJMUk0MHoyUGF0VDBObmNlT2RBbGNBRTU3SGlkWU1xTmR4cmRfMmcybXFNZExCZjNPSjk3UjJzZmN0QkdRbjhWZDhKUEExU1ZNUFhBbDdtUy1OMWJHNVEyU2ZKbXB0NXRpTHFzclliODVkMFFIbnRCOFZybw?oc=5"
   },
   {
    "titulo": "TotalEnergies Signs US$166 Million Adani Deal After Freezing New Investments",
@@ -688,30 +689,17 @@
    "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories"
   },
   {
-   "titulo": "Trump signs legislation to ban Chinese cars through at least 2042",
+   "titulo": "Trump Signs Chinese Car Ban Bill in Fresh Threat to Trade Ties",
    "medios": [
     "BBC Economía",
-    "New York Times Economía",
-    "Reuters (vía Google)"
+    "Bloomberg (vía Google)",
+    "New York Times Economía"
    ],
    "n_medios": 3,
    "tono": 0.0,
    "alarma": false,
    "importancia": 9,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5"
-  },
-  {
-   "titulo": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
-   "medios": [
-    "Bloomberg (vía Google)",
-    "Financial Times",
-    "Seeking Alpha"
-   ],
-   "n_medios": 3,
-   "tono": -0.33,
-   "alarma": false,
-   "importancia": 9,
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnZGa29RQ3VlT2llQ2RrWUZ4Nk5jbW1Fcnhzckt2cUdERDl3cndQMk9JOUJmQ280TmV5UHlBWGxkdlYwN3d0dkNsd3dveUJuTldkWDNWdjZKZkk0SWxNRHYwTDRaZmxrYXdPcWU5b09DbVM3M1FnUVFaMmFGd2JTS2p0cEhKQ0ctU2Jva0puV2ZPRERWUENkTk8xLXlEWUs1a24tY1hsSFFycHlhcGdORV9QRVFldw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FnSV9XVXljUURKN1ZpSlRzZjNRNXVEcHFYaGx3WFlpenBMZUczbzdtRlNMV1BfdXJRN1l0U0JUVzloaEs0VEtMOVhHVXZQVUthUXNPUmRqVjZncVFIUlVDWWxvaTEtajJWN2JfVzJkNEhnQWk2NzBNS3lGSUZaaWhvUGw5U3FKa2wyT2RZSE5waDEtVlpGTmN2VG1NcTRhbFY1b01TS1U3NmNERjBzamtZOA?oc=5"
   },
   {
    "titulo": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
@@ -760,6 +748,18 @@
    "alarma": false,
    "importancia": 8,
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSGhkTHlGckp5a0dnLTZpOThmMzJ5UzZQdzRmOTB3TWZLaktzSkVNWVJBZmpNZkVoNE5XN0xjUVl0c2JSTkJjTXdYN1Mxb2NmUmlfU1haWUo1aVdaRlhiVGl0RkFGdEY2eGM5eVZtbmFaV1VHRHJRc1gtRVN2YVRZcFlEVXAtbEJDcFVVZndoZ3hheE9yNEY4QlIyZjkyVVUtZzFZZElDbVlZQ1JpRHhaU0lzWWxxQnJ2XzM1OFk3ZHHSAcYBQVVfeXFMT2ZtR1VLaGtLdmJiNFkzaEZubHNRUnhWaXRvRXNubmktbXBjM3BMQzBlS29CbzVESjVTWDMwU1dSZnZNYVcyMHJUWXdHWGVkQTViSXhjNTRPekJzVGlpSVQ5U0RsbzJDSk9YVWFmQ3M3dzhtb01IREtRRFdtQlVvc3MzYmZnZjRuLS1wMDFuamdtSkJoaHA0OU81Ujd1Q28ySzllZXFSVmJ5Z2t6MlJ6X1R6WEJzSkJueFBRbnZXcE1FcVh5djJ3?oc=5"
+  },
+  {
+   "titulo": "Visa and Mastercard Reach $167.5 Million ATM Fee Settlement",
+   "medios": [
+    "JournalArta",
+    "TOKENPOST"
+   ],
+   "n_medios": 2,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 8,
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GaU9SUXQ3WFVvUEtjSExacXVWbWZBZF95TXpPdm1STTViVVBpOVVIWEZ4eUVkNGgyaWR1aWJQQVBtekdZSlh6dFE4LUVRdU16c3lqc0dnR1RNU1U?oc=5"
   }
  ],
  "fuentes": [
@@ -776,7 +776,7 @@
   {
    "nombre": "elEconomista (vía Google)",
    "ok": true,
-   "titulares_24h": 45
+   "titulares_24h": 39
   },
   {
    "nombre": "El Confidencial",
@@ -831,7 +831,7 @@
   {
    "nombre": "New York Times Economía",
    "ok": true,
-   "titulares_24h": 43
+   "titulares_24h": 42
   },
   {
    "nombre": "BBC Economía",
@@ -856,7 +856,7 @@
   {
    "nombre": "Les Echos (vía Google)",
    "ok": true,
-   "titulares_24h": 63
+   "titulares_24h": 60
   },
   {
    "nombre": "BCE (comunicados)",
@@ -871,7 +871,7 @@
   {
    "nombre": "Google Noticias: bolsa",
    "ok": true,
-   "titulares_24h": 73
+   "titulares_24h": 71
   },
   {
    "nombre": "Google News: stock market",
@@ -891,42 +891,42 @@
   {
    "nombre": "Google Noticias: Visa Inc",
    "ok": true,
-   "titulares_24h": 0
+   "titulares_24h": 1
   },
   {
    "nombre": "Google News: Visa Inc",
    "ok": true,
-   "titulares_24h": 20
+   "titulares_24h": 19
   },
   {
    "nombre": "Google Noticias: Air Liquide",
    "ok": true,
-   "titulares_24h": 2
+   "titulares_24h": 1
   },
   {
    "nombre": "Google News: Air Liquide",
    "ok": true,
-   "titulares_24h": 7
+   "titulares_24h": 4
   },
   {
    "nombre": "Google Noticias: ASML",
    "ok": true,
-   "titulares_24h": 16
+   "titulares_24h": 15
   },
   {
    "nombre": "Google News: ASML",
    "ok": true,
-   "titulares_24h": 39
+   "titulares_24h": 36
   },
   {
    "nombre": "Google Noticias: Union Pacific",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "titulares_24h": 2
   },
   {
    "nombre": "Google News: Union Pacific",
    "ok": true,
-   "titulares_24h": 29
+   "titulares_24h": 28
   },
   {
    "nombre": "Google Noticias: Novo Nordisk",
@@ -941,12 +941,12 @@
   {
    "nombre": "Google Noticias: TotalEnergies",
    "ok": true,
-   "titulares_24h": 9
+   "titulares_24h": 10
   },
   {
    "nombre": "Google News: TotalEnergies",
    "ok": true,
-   "titulares_24h": 42
+   "titulares_24h": 43
   },
   {
    "nombre": "Google Noticias: Eli Lilly",
@@ -956,7 +956,7 @@
   {
    "nombre": "Google News: Eli Lilly",
    "ok": true,
-   "titulares_24h": 28
+   "titulares_24h": 25
   }
  ],
  "aviso": "Tono automático de titulares (-1 muy negativo, +1 muy positivo) con diccionario financiero. Es un termómetro, no una orden: la interpretación la hace el informe."
