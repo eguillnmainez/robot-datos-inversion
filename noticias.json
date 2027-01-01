@@ -1,41 +1,41 @@
 {
- "generado_utc": "2027-01-01T15:58+00:00",
+ "generado_utc": "2027-01-01T16:56+00:00",
  "ventana_horas": 24,
- "fuentes_ok": 37,
- "medios_distintos": 180,
+ "fuentes_ok": 39,
+ "medios_distintos": 188,
  "titulares": 1053,
- "tono_mercado": -0.01,
+ "tono_mercado": -0.008,
  "tono_mercado_lectura": "neutro",
- "acuerdo_entre_medios": 0.19,
+ "acuerdo_entre_medios": 0.1,
  "tono_por_medio": {
   "Expansión": 0.13,
-  "Cinco Días": 0.04,
+  "Cinco Días": 0.03,
   "elEconomista (vía Google)": 0.02,
   "El Confidencial": -0.17,
   "Investing España": -0.1,
   "Europa Press Economía": 0.3,
   "CNBC": -0.37,
-  "MarketWatch": -0.2,
+  "MarketWatch": -0.1,
   "WSJ Mercados": 0.02,
-  "Reuters (vía Google)": -0.14,
+  "Reuters (vía Google)": -0.15,
   "Bloomberg (vía Google)": -0.07,
   "Financial Times": -0.04,
   "New York Times Economía": -0.05,
   "BBC Economía": 0.06,
-  "Investing.com": -0.4,
+  "Investing.com": 0.14,
   "Seeking Alpha": 0.0,
-  "Les Echos (vía Google)": 0.02,
+  "Les Echos (vía Google)": 0.0,
   "BCE (comunicados)": -0.07,
   "Reserva Federal (comunicados)": 0.05,
-  "Google Noticias: bolsa": 0.17,
-  "Google News: stock market": 0.02
+  "Google Noticias: bolsa": 0.16,
+  "Google News: stock market": 0.04
  },
  "temas": [
   {
    "tema": "Geopolítica y guerras",
-   "titulares": 72,
-   "medios": 17,
-   "tono": -0.2,
+   "titulares": 74,
+   "medios": 19,
+   "tono": -0.22,
    "ejemplos": [
     {
      "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
@@ -56,9 +56,9 @@
   },
   {
    "tema": "Inteligencia artificial y chips",
-   "titulares": 66,
+   "titulares": 67,
    "medios": 19,
-   "tono": -0.1,
+   "tono": -0.08,
    "ejemplos": [
     {
      "titulo": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
@@ -79,9 +79,9 @@
   },
   {
    "tema": "Petróleo y energía",
-   "titulares": 39,
-   "medios": 19,
-   "tono": 0.05,
+   "titulares": 38,
+   "medios": 21,
+   "tono": 0.03,
    "ejemplos": [
     {
      "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
@@ -102,9 +102,9 @@
   },
   {
    "tema": "Bancos centrales y tipos",
-   "titulares": 48,
+   "titulares": 47,
    "medios": 14,
-   "tono": -0.11,
+   "tono": -0.12,
    "ejemplos": [
     {
      "titulo": "El Euríbor despide el año en el 3,335%, su nivel más alto desde julio de 2024",
@@ -125,9 +125,9 @@
   },
   {
    "tema": "Divisas (euro/dólar)",
-   "titulares": 30,
-   "medios": 15,
-   "tono": 0.14,
+   "titulares": 29,
+   "medios": 16,
+   "tono": 0.11,
    "ejemplos": [
     {
      "titulo": "El euro cumple 25 años en circulación con una subida del 17% frente al dólar",
@@ -148,9 +148,9 @@
   },
   {
    "tema": "Aranceles y comercio",
-   "titulares": 20,
-   "medios": 12,
-   "tono": -0.67,
+   "titulares": 18,
+   "medios": 10,
+   "tono": -0.68,
    "ejemplos": [
     {
      "titulo": "Copper Jumps After U.S. Imposes New Tariff",
@@ -194,9 +194,9 @@
   },
   {
    "tema": "Pánico y volatilidad",
-   "titulares": 8,
-   "medios": 7,
-   "tono": -0.5,
+   "titulares": 9,
+   "medios": 8,
+   "tono": -0.44,
    "ejemplos": [
     {
      "titulo": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
@@ -212,6 +212,29 @@
      "titulo": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
      "medio": "Financial Times",
      "tono": 0.0
+    }
+   ]
+  },
+  {
+   "tema": "Empleo y crecimiento",
+   "titulares": 5,
+   "medios": 4,
+   "tono": 0.4,
+   "ejemplos": [
+    {
+     "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
+     "medio": "Cinco Días",
+     "tono": 1.0
+    },
+    {
+     "titulo": "La otra cara de la IA: la gestora de activos de Deutsche Bank creará más de 100 empleos en Madrid",
+     "medio": "Cinco Días",
+     "tono": 0.0
+    },
+    {
+     "titulo": "Tecnoglass disparó un 62% tras la señal de valor justo de InvestingPro",
+     "medio": "Investing España",
+     "tono": 1.0
     }
    ]
   },
@@ -237,37 +260,14 @@
      "tono": -1.0
     }
    ]
-  },
-  {
-   "tema": "Empleo y crecimiento",
-   "titulares": 4,
-   "medios": 3,
-   "tono": 0.25,
-   "ejemplos": [
-    {
-     "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
-     "medio": "Cinco Días",
-     "tono": 1.0
-    },
-    {
-     "titulo": "La otra cara de la IA: la gestora de activos de Deutsche Bank creará más de 100 empleos en Madrid",
-     "medio": "Cinco Días",
-     "tono": 0.0
-    },
-    {
-     "titulo": "Tecnoglass disparó un 62% tras la señal de valor justo de InvestingPro",
-     "medio": "Investing España",
-     "tono": 1.0
-    }
-   ]
   }
  ],
  "valores": {
   "itx": {
    "nombre": "Inditex",
    "grupo": "seguimiento",
-   "titulares": 12,
-   "medios": 11,
+   "titulares": 13,
+   "medios": 12,
    "tono": 0.0,
    "lectura": "neutro",
    "alarma_confirmada": false,
@@ -302,9 +302,9 @@
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 13,
-   "medios": 10,
-   "tono": 0.08,
+   "titulares": 11,
+   "medios": 8,
+   "tono": 0.09,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -328,10 +328,10 @@
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03RUk4UE9UZ0p2VWJURmt3QXM5cTRxcXU4cFlvNVNqV0EzdlJ6YS1uVHV6cFB0eVN3Q3lleF8weV9LcFBxUDRybUstWUJuVVVLLUliU2pEOHktZTNmN0FZUWV3?oc=5"
     },
     {
-     "titulo": "How Visa Stacks Up Against Mastercard Incorporated And PayPal",
-     "medio": "Benzinga",
+     "titulo": "Visa Loses Bid to Toss Ex-Worker’s Disability, Age Bias Claims",
+     "medio": "Bloomberg Law News",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRGtDcExacVpFdXd1Z3pKQU8wdW9nVk55M3JRVHZDR19td0w4RVRPdjNBUkRiOENQNmVWal9QeGtKVEpPM0NHNDRzc0g1MGtXbF8yczhYRDRqWnEyZVpWRGNieGNTcTV4M3JHOTIzX1pUa21UX2ZLbjlVMWlKOEhrbFk4UnV1NE5TWWZUM01kMGlyU2ppSGpNWjZjaTlId2h6N1BEN00ySVdEQQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXd2YzJ3bmxSS2NTdU02Q0JaSTdUa2V4OHlpRi1YN3Uxck85amRoZll3OUFwSkhmTmVzejdfaWg1R2dBZ2xqakJhaHhWbXpRZTI3bGZNWXQzbms1ZU5JRkdOU3J5WXBTa1lZQktPU0Nic0VoTWdtZkJadzRrODBTOU5JSFFIRVBvTzZYbVJCSlFRSVNGNGZSeTNkYVhQTXkwV3ZzbjlvZXdlUWlnSjBpVnR3?oc=5"
     }
    ]
   },
@@ -374,9 +374,9 @@
   "asml": {
    "nombre": "ASML",
    "grupo": "vigilancia",
-   "titulares": 47,
+   "titulares": 48,
    "medios": 31,
-   "tono": 0.06,
+   "tono": 0.04,
    "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -400,19 +400,19 @@
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNM1dlbVgyMm5LOUg3MFJJM0J2UDhKVUc1NjFBdmp1aTRFTnVocXhFWFl1LXM4X09RT2VHTmpQYlRmU0tDTmItQXBta1Nkd2REX1pnVWRkVUlMbUtmSlVuNHhUYXFBOC1KRy1Lbkh4SXJUdVlSZl9aX0dPVzJXeU1jbUdwSDB6dnVmWHhyelhnTE9ieDN2QkozVDdjQ3BTTlBEUU1adElNdlhRVzlINHV4QXU5bUhDV2FpNUtveTJtQTl4SUxCREF3aDg2a2VaZk5zYloxandISGFTNEMyM1JDQnJyNlZmNzlkTVdTaGxwaHZhX21EU0l4cQ?oc=5"
     },
     {
-     "titulo": "A cierre de 2026, el rendimiento del US Treasury a 10 años supera el 5,2%",
+     "titulo": "Emisora del Grupo Salim adquiere 3,02 millones de acciones mediante recompra",
      "medio": "IDNFinancials",
      "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWHZyZXU5dXZYTjBwX2FaNGc2M2NwazU3amJnOGhpRWM3ak5vdFdTM0pCaXRoS2MzV3J4RGF1aFlQeXRjVXRMUFlHN2Q4NzF4YkRMbnR3SlNJR2o5ZHJ0TWxQOHVzc2ZaZlhKTnlfR0N3el8xOGItT3hXVVhJamU1b29EMFlfbDFIMGhRSk03YWh0T2VNWlY5eG8wVGpFYVJfUW5saUFNUFRGN0luejh1b2w3c1gwQUVuS0kzMw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMnVHNUJRNGUyNzMzT2lFWDlkMXV3ZDJ3aWVDTk42d1RYbFNRelVHMkZfVDh0Y2FhM21kOV81eVc5YWp2ZmxyQWlCdC1Ic2dpay1ZczVaZE12b0ctX25sREhnT0ZaNnI3T0xqWjlVVlhLRGVSTTMyTk54N0prckpwQ0EzTkpWd210YUlvbTZITXVOS0RteXg5aXNJZEF0ZXYyN1hIalFuZ3hsRlJsa21SRGoydEIwYm9fZmNfQw?oc=5"
     }
    ]
   },
   "unp": {
    "nombre": "Union Pacific",
    "grupo": "vigilancia",
-   "titulares": 10,
-   "medios": 7,
-   "tono": -0.2,
+   "titulares": 11,
+   "medios": 9,
+   "tono": -0.09,
    "lectura": "negativo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -424,10 +424,10 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkhLbTg3SXRLVllhRlR0RU5lalhVczVOS29JZS15dlA2OEwzdS1JcjBRck9CNEJBWENLR3Voc21vSTV6N192RnczMmR0UEVZSzlFNExRYVJUU0VmSFFFSWlwSjdhYU9IQUNNYktqWFlCcXlDTUV5ZHlLUk9ocTNVU09KdmtRZm8?oc=5"
     },
     {
-     "titulo": "Road hazard from fallen trees near railroad, Stockton CA",
-     "medio": "NewsBreak: Local News & Alerts",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkplRVpNU01SWUpBMWlTVTJYSjRNbzJ0c0lWcWNvajMxWjU3VTFKZlNLN0VUamZGaGNaTWZOd0dmRjNBeW4yREtWUG03ZjNnRE9LdzA5dmw2cEItcDRqZ2ZjM0JtQ0RYNEdOUC1Fb0UxM1ljZjFxSXljaTZRbTJ1OWF0LUdheUVqTzNNa1ZNR3ZuUnFVcDJPUFphUksxVm1MZWxzd3FuYTljZWdMd3p3bHYtYw?oc=5"
+     "titulo": "Datos clave: Union Pacific fija la publicación de resultados para el 28 de enero; la propuesta de fusión con Norfolk Southern está en revisión",
+     "medio": "TradingView",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KRFpENTVhTjVwRWRtYURRVFdTbzBIeU96N0JadjZiVERYQjlNU2ZzczFKdUY3Vnl4Q3g0RERKZXE0SmJ0VTVnV0hSVTlBSWpmLTllYkE3S0NLWE5DWkUwNzJmU1dDbzVQUFRpXw?oc=5"
     },
     {
      "titulo": "Union Pacific will report quarterly results January 28",
@@ -446,9 +446,9 @@
   "novo": {
    "nombre": "Novo Nordisk",
    "grupo": "vigilancia",
-   "titulares": 10,
-   "medios": 9,
-   "tono": 0.0,
+   "titulares": 22,
+   "medios": 18,
+   "tono": -0.02,
    "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -466,25 +466,25 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGxXUGItUlJOa2Z6ajJTQjRzX3FfRVJEMlp2RUEtaHR6WHp0UDJ5c2VCTmJQeVJiQlp1MDVDdXgtZ3h4c1NnQUZ6M01Xc2J6U2RDcUNoVVdiTEFJYS1HUjlObW43a3VoVU9XdENjZmdXc2xEVnBnMnRNcTNZYk9wcFVSTllxVlIydDFIU0FYckE3dw?oc=5"
     },
     {
-     "titulo": "Director General de Novo Nordisk Vietnam: \"No hay que fijarse solo en el número que marca la báscula para evaluar la obesidad\".",
-     "medio": "Vietnam.vn",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUndNR0U1WDRpajNVa1dhYXBUOFlrZ2lwUmNUYk5iQ3NCTENEbWxLT0ZXaVZTN3hXQnlRMm1POVpsSWRtaDNwR05TYTdLSzY5d1c0eFRfRVBLUkNTUml4bF9JU0NRLWhtTHZDakJHTUdNM0lWNlBpVUFMWk03VjNpaS1LQ1IxNEw2WlZETmJQVVVSeVJoamc?oc=5"
+     "titulo": "Novo Nordisk Sees New Progress in Products and Medical Insurance, but Short-Term Rebound Still Faces Multiple Tests",
+     "medio": "NAI500",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcmc0aElDa1h0MWhPVnFrX21wYXp3ekM3MTV2bnZlZE82TUFuWkZpQUduOWEzd2tnODI1M00xNWN0ODFtbWh5RjU4Q2V5eGUtbWJ5RVduZEVJTGFnZTg0Zmc1ajRwVHg4b3h4ME9DMG4wc0tkVUJOSk9ZWk5CSjU2S2dHdFZxTWRBdmRyT3MwTFJNNjI0ZlB0RmtIb3U1NGxwNUF0MldYc2xIbDQ5X1FmSEJOZzFxcy1Ia09rTTdCdkF1cU1sWnA0SEtSV1FmbEpkSkctcHZHWld6cXplM245LQ?oc=5"
     },
     {
-     "titulo": "El pelotón español 27-30 y la lista de parados",
-     "medio": "Ciclo21",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54TkhNQ1NmT1Rfa1owdUhsMFEtcklXbWhKWkE3WmxpYkxvVU13dXpBQnZBYnFwQ3JtWkJlNm5ZdFZQQ0xlOFAxMzVlWVZzSDREWDYxU1N3enlSUy1yQmxrVW4yaTNCUDVCNnc?oc=5"
+     "titulo": "Option traders moderately bearish in Novo Nordisk with shares down 0.94%",
+     "medio": "TipRanks",
+     "tono": -1.0,
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZno3Wk1OdXI4eXJZanczWTNVZFZmblkyU1BQWF9ueC13bWNVQW10UDMza0RIVUJRUmU1ckdMRG5jbHdGQm5lMkxIMDQyZ0dyQmdoWk02dllVVVhyTDFqRjNpQXVjd29GMklNVm5FUmdyclBkX0JhSUlYRHNEUkhPdE9FdUN0YU9wcXVKQW1FX0x6QjMwNlhYMmhYQnFNbG53NnNBa01aX2hYUlpxdGRnTE8wanoxeXlOckJYbWR3?oc=5"
     }
    ]
   },
   "tte": {
    "nombre": "TotalEnergies",
    "grupo": "vigilancia",
-   "titulares": 42,
-   "medios": 33,
-   "tono": 0.07,
+   "titulares": 43,
+   "medios": 34,
+   "tono": 0.12,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
    "alarmas": [
@@ -499,6 +499,12 @@
     }
    ],
    "ejemplos": [
+    {
+     "titulo": "TotalEnergies Sees Strong Oil Trading Even as Gas Weakens",
+     "medio": "EnergyNow.com",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRGdGMml3NDZoaGZyS1M0MlZKMDhIRDBIOEJxQ01tX2VHM3FQYzMxeE9XNE5QNEtlc0UxTTU1S0ZXbi1wMUNNNldrOVVqb1BQeXNpeGs5Nm5tcDUtaVJ6UjR2ejVPT0gtT21OU3ZENnZvRHBXQkFqdk1ZeHhZaWNqb1NGWGRMVDBnZlliaFN3akxwZw?oc=5"
+    },
     {
      "titulo": "TotalEnergies Signs US$166 Million Adani Deal After Freezing New Investments",
      "medio": "the deep dive",
@@ -516,21 +522,15 @@
      "medio": "FlipItMoney",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZDNoYlFlTTctdWhCeUtfQzdYWFV0VXNqc2dodkZKN2dOM3FDNVI5NzJwMGdYYk1lUHdod280TEFicEYtWm9JZ3VlYzJPVHZRRklLallwcF9HdlRYNDhoNUprU2l6VkZtUERXaDRzUUJhLXZvMmxrZnhFUWtTVjlJaXd2YVMyOWRYZjdxaUlxdVFPaXRtV1RSNEhxVEpqc3BjRnpQNmMxVHVwdDIw?oc=5"
-    },
-    {
-     "titulo": "Assem Korayem Elevated to Chief Operating Officer at TotalEnergies in Egypt",
-     "medio": "https://hrtoday.in/",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdDJJOWttc09JUGk5d3otTmtzZHUwQ01jUWQ5bkZraUpocnRJR1I5czZJRkVFcTVkSTRjeVVqYU96MFVPZmNjTU80M3Z3eDE1UmJhcUdXaUpwc056WXhXWjRvTU1zWHZLZ3RwSWU1d2xGUEs1Rk40ZHl5RVVJeXdKd3VEMlJJdU9KMEp6TEpSX1EtTjc2RWVzUkRNQQ?oc=5"
     }
    ]
   },
   "lly": {
    "nombre": "Eli Lilly",
    "grupo": "vigilancia",
-   "titulares": 23,
-   "medios": 17,
-   "tono": 0.04,
+   "titulares": 22,
+   "medios": 16,
+   "tono": 0.05,
    "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -591,6 +591,21 @@
    "alarma": false,
    "importancia": 16,
    "url": "https://es.investing.com/news/stock-market-news/totalenergies-invertira-16582-millones-de-dolares-mas-en-su-jv-con-adani-green-93CH-3976919"
+  },
+  {
+   "titulo": "10 Stock Market Predictions for 2027",
+   "medios": [
+    "AgroLatam",
+    "Cincinnati Enquirer",
+    "Stocktwits",
+    "The Independent",
+    "The Motley Fool"
+   ],
+   "n_medios": 5,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 15,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQllaSDlDdTN0Zm9BbUFJMndLX0E5alhGRUpVQW8xb0g1cFhvRV9Eczc0Q0pUQTAtcGYyRWgzNVBCWmtMRkxyaWNncllBbURqbXFBRFBEOGUwU1VpVExZc3lVWGlaeGdaemtoRDUteWU5VWlLZGFQV2xnbzNBdTduV1BPSVhjdw?oc=5"
   },
   {
    "titulo": "Samsung, imec and ASML Print Curved Chip Wiring in One Shot, Worth 2.5% More Clock Speed on Paper",
@@ -701,19 +716,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
   },
   {
-   "titulo": "Is the stock market open New Year's Day 2027? See NYSE trading hours",
-   "medios": [
-    "Cincinnati Enquirer",
-    "MarketWatch",
-    "Stocktwits"
-   ],
-   "n_medios": 3,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 9,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTVmZHVleGZxWktTYUU3WGpUMlpfNWhYaFlkdVp2czVRUFByWWgycE8xSmlSLV90WC1vcVFiMlF1ZHlOWjR1S2JkV2FvQkprZEZMYzhSZjNIUHNVbzB1MkNMRHVlQ1duYXVBbEhvMjgtRXlxdEo1ZjFPUEZtRGpFUkV2WUdKRWpaNHBLdUdUQmhwYkZUS2x4TFdqbWlnZXduTlpUU1NHQURmRWlrdTl3aHhPb2txTzlocmc?oc=5"
-  },
-  {
    "titulo": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
    "medios": [
     "24/7 Wall St.",
@@ -750,16 +752,16 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFZPT2hVcHFkNi1RU0xfUU5EM0Y2aV9XeWV3ZlNSWlVTWFVyNHJlcUNFM2ZBQXRtU0UxdjdNTUpHdmp2XzlFcmdvZ0hCZXlnNWxXM0NtTlF3clBUTFBrQ0hHUF9qZzZ6Q2d3eHVoQmYwQlhROS1XYXM4MUJBV04zUkxsQkZ0bk1zemtiVTFSekZRc3BvTVhSNHllYUl0TU5XemN6bFhOZG14bC1y?oc=5"
   },
   {
-   "titulo": "Cuándo empiezan las rebajas 2027: los descuentos que llegan en enero a Zara, Mango y el resto de tiendas",
+   "titulo": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
    "medios": [
-    "OkDiario",
-    "elDiario.es"
+    "24/7 Wall St.",
+    "Yahoo Finance"
    ],
    "n_medios": 2,
-   "tono": -1.0,
+   "tono": 0.0,
    "alarma": false,
    "importancia": 8,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSGhkTHlGckp5a0dnLTZpOThmMzJ5UzZQdzRmOTB3TWZLaktzSkVNWVJBZmpNZkVoNE5XN0xjUVl0c2JSTkJjTXdYN1Mxb2NmUmlfU1haWUo1aVdaRlhiVGl0RkFGdEY2eGM5eVZtbmFaV1VHRHJRc1gtRVN2YVRZcFlEVXAtbEJDcFVVZndoZ3hheE9yNEY4QlIyZjkyVVUtZzFZZElDbVlZQ1JpRHhaU0lzWWxxQnJ2XzM1OFk3ZHHSAcYBQVVfeXFMT2ZtR1VLaGtLdmJiNFkzaEZubHNRUnhWaXRvRXNubmktbXBjM3BMQzBlS29CbzVESjVTWDMwU1dSZnZNYVcyMHJUWXdHWGVkQTViSXhjNTRPekJzVGlpSVQ5U0RsbzJDSk9YVWFmQ3M3dzhtb01IREtRRFdtQlVvc3MzYmZnZjRuLS1wMDFuamdtSkJoaHA0OU81Ujd1Q28ySzllZXFSVmJ5Z2t6MlJ6X1R6WEJzSkJueFBRbnZXcE1FcVh5djJ3?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVd5Q182aUtONXpuQmZubUJSR1BmRlROa0QtRzFHS1R3U282WEFCOThiRWlnYUc2OVFHbUVIRWJqbHhoTkt5Rm81XzlqN2lDdXV4Y3Z6WFJGYWp6Sy1DSkxmUzBJZU02NHpYNjMwekszR2k4eUFjTWlBV1VwRTlvOWxNZ1VOVjNmSXNoSmVaYk5xV1dxYzc5ZVNTQzE?oc=5"
   }
  ],
  "fuentes": [
@@ -776,7 +778,7 @@
   {
    "nombre": "elEconomista (vía Google)",
    "ok": true,
-   "titulares_24h": 36
+   "titulares_24h": 33
   },
   {
    "nombre": "El Confidencial",
@@ -816,7 +818,7 @@
   {
    "nombre": "Reuters (vía Google)",
    "ok": true,
-   "titulares_24h": 100
+   "titulares_24h": 97
   },
   {
    "nombre": "Bloomberg (vía Google)",
@@ -856,7 +858,7 @@
   {
    "nombre": "Les Echos (vía Google)",
    "ok": true,
-   "titulares_24h": 61
+   "titulares_24h": 55
   },
   {
    "nombre": "BCE (comunicados)",
@@ -881,7 +883,7 @@
   {
    "nombre": "Google Noticias: Inditex",
    "ok": true,
-   "titulares_24h": 9
+   "titulares_24h": 10
   },
   {
    "nombre": "Google News: Inditex",
@@ -896,7 +898,7 @@
   {
    "nombre": "Google News: Visa Inc",
    "ok": true,
-   "titulares_24h": 20
+   "titulares_24h": 17
   },
   {
    "nombre": "Google Noticias: Air Liquide",
@@ -911,7 +913,7 @@
   {
    "nombre": "Google Noticias: ASML",
    "ok": true,
-   "titulares_24h": 15
+   "titulares_24h": 16
   },
   {
    "nombre": "Google News: ASML",
@@ -920,13 +922,13 @@
   },
   {
    "nombre": "Google Noticias: Union Pacific",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "titulares_24h": 2
   },
   {
    "nombre": "Google News: Union Pacific",
    "ok": true,
-   "titulares_24h": 26
+   "titulares_24h": 27
   },
   {
    "nombre": "Google Noticias: Novo Nordisk",
@@ -935,28 +937,28 @@
   },
   {
    "nombre": "Google News: Novo Nordisk",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "titulares_24h": 14
   },
   {
    "nombre": "Google Noticias: TotalEnergies",
    "ok": true,
-   "titulares_24h": 9
+   "titulares_24h": 10
   },
   {
    "nombre": "Google News: TotalEnergies",
    "ok": true,
-   "titulares_24h": 43
+   "titulares_24h": 44
   },
   {
    "nombre": "Google Noticias: Eli Lilly",
    "ok": true,
-   "titulares_24h": 9
+   "titulares_24h": 10
   },
   {
    "nombre": "Google News: Eli Lilly",
    "ok": true,
-   "titulares_24h": 22
+   "titulares_24h": 21
   }
  ],
  "aviso": "Tono automático de titulares (-1 muy negativo, +1 muy positivo) con diccionario financiero. Es un termómetro, no una orden: la interpretación la hace el informe."
