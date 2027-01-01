@@ -1,64 +1,41 @@
 {
- "generado_utc": "2027-01-01T20:53+00:00",
+ "generado_utc": "2027-01-01T21:47+00:00",
  "ventana_horas": 24,
  "fuentes_ok": 39,
- "medios_distintos": 162,
- "titulares": 996,
- "tono_mercado": 0.0,
+ "medios_distintos": 164,
+ "titulares": 985,
+ "tono_mercado": 0.007,
  "tono_mercado_lectura": "neutro",
- "acuerdo_entre_medios": 0.05,
+ "acuerdo_entre_medios": 0.14,
  "tono_por_medio": {
   "Expansión": 0.13,
   "Cinco Días": 0.02,
-  "elEconomista (vía Google)": -0.01,
+  "elEconomista (vía Google)": 0.0,
   "El Confidencial": -0.17,
   "Investing España": 0.1,
   "Europa Press Economía": 0.3,
   "CNBC": -0.37,
   "MarketWatch": 0.0,
   "WSJ Mercados": 0.02,
-  "Reuters (vía Google)": -0.1,
-  "Bloomberg (vía Google)": -0.06,
+  "Reuters (vía Google)": -0.09,
+  "Bloomberg (vía Google)": -0.04,
   "Financial Times": -0.04,
   "New York Times Economía": -0.05,
   "BBC Economía": 0.06,
   "Investing.com": 0.14,
   "Seeking Alpha": 0.0,
-  "Les Echos (vía Google)": 0.0,
+  "Les Echos (vía Google)": 0.02,
   "BCE (comunicados)": -0.07,
   "Reserva Federal (comunicados)": 0.05,
-  "Google Noticias: bolsa": 0.05,
-  "Google News: stock market": 0.14
+  "Google Noticias: bolsa": 0.1,
+  "Google News: stock market": 0.11
  },
  "temas": [
   {
-   "tema": "Geopolítica y guerras",
-   "titulares": 62,
-   "medios": 19,
-   "tono": -0.18,
-   "ejemplos": [
-    {
-     "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
-     "medio": "Expansión",
-     "tono": 1.0
-    },
-    {
-     "titulo": "El dólar roza máximos del año tras el ataque a Cuba",
-     "medio": "Expansión",
-     "tono": 1.0
-    },
-    {
-     "titulo": "Cómo puede afectar a los mercados el ataque de EEUU contra Cuba",
-     "medio": "Expansión",
-     "tono": 0.0
-    }
-   ]
-  },
-  {
    "tema": "Inteligencia artificial y chips",
-   "titulares": 62,
-   "medios": 19,
-   "tono": -0.15,
+   "titulares": 64,
+   "medios": 21,
+   "tono": -0.12,
    "ejemplos": [
     {
      "titulo": "Solaria y Merlin aceleran en el Ibex con el nuevo decreto de centros de datos",
@@ -78,10 +55,33 @@
    ]
   },
   {
+   "tema": "Geopolítica y guerras",
+   "titulares": 57,
+   "medios": 18,
+   "tono": -0.16,
+   "ejemplos": [
+    {
+     "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
+     "medio": "Expansión",
+     "tono": 1.0
+    },
+    {
+     "titulo": "El dólar roza máximos del año tras el ataque a Cuba",
+     "medio": "Expansión",
+     "tono": 1.0
+    },
+    {
+     "titulo": "Cómo puede afectar a los mercados el ataque de EEUU contra Cuba",
+     "medio": "Expansión",
+     "tono": 0.0
+    }
+   ]
+  },
+  {
    "tema": "Bancos centrales y tipos",
    "titulares": 44,
    "medios": 14,
-   "tono": -0.09,
+   "tono": -0.07,
    "ejemplos": [
     {
      "titulo": "El Euríbor despide el año en el 3,335%, su nivel más alto desde julio de 2024",
@@ -104,7 +104,7 @@
    "tema": "Divisas (euro/dólar)",
    "titulares": 31,
    "medios": 18,
-   "tono": -0.02,
+   "tono": -0.05,
    "ejemplos": [
     {
      "titulo": "El euro cumple 25 años en circulación con una subida del 17% frente al dólar",
@@ -125,9 +125,9 @@
   },
   {
    "tema": "Petróleo y energía",
-   "titulares": 29,
-   "medios": 17,
-   "tono": -0.1,
+   "titulares": 27,
+   "medios": 16,
+   "tono": -0.11,
    "ejemplos": [
     {
      "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
@@ -148,9 +148,9 @@
   },
   {
    "tema": "Aranceles y comercio",
-   "titulares": 14,
-   "medios": 8,
-   "tono": -0.64,
+   "titulares": 17,
+   "medios": 10,
+   "tono": -0.67,
    "ejemplos": [
     {
      "titulo": "Copper Jumps After U.S. Imposes New Tariff",
@@ -170,33 +170,10 @@
    ]
   },
   {
-   "tema": "Inflación",
-   "titulares": 12,
-   "medios": 8,
-   "tono": -0.67,
-   "ejemplos": [
-    {
-     "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-     "medio": "Cinco Días",
-     "tono": -1.0
-    },
-    {
-     "titulo": "El IPC de la eurozona abre 2027 estancado en el 3,7% y da margen al BCE para más subidas de tipos",
-     "medio": "elEconomista (vía Google)",
-     "tono": 1.0
-    },
-    {
-     "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-     "medio": "CNBC",
-     "tono": -1.0
-    }
-   ]
-  },
-  {
    "tema": "Empleo y crecimiento",
-   "titulares": 8,
-   "medios": 7,
-   "tono": 0.12,
+   "titulares": 9,
+   "medios": 8,
+   "tono": 0.11,
    "ejemplos": [
     {
      "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
@@ -216,10 +193,33 @@
    ]
   },
   {
-   "tema": "Pánico y volatilidad",
-   "titulares": 8,
+   "tema": "Inflación",
+   "titulares": 10,
    "medios": 7,
-   "tono": -0.5,
+   "tono": -0.6,
+   "ejemplos": [
+    {
+     "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+     "medio": "Cinco Días",
+     "tono": -1.0
+    },
+    {
+     "titulo": "El IPC de la eurozona abre 2027 estancado en el 3,7% y da margen al BCE para más subidas de tipos",
+     "medio": "elEconomista (vía Google)",
+     "tono": 1.0
+    },
+    {
+     "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+     "medio": "CNBC",
+     "tono": -1.0
+    }
+   ]
+  },
+  {
+   "tema": "Pánico y volatilidad",
+   "titulares": 7,
+   "medios": 7,
+   "tono": -0.43,
    "ejemplos": [
     {
      "titulo": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
@@ -241,8 +241,8 @@
   {
    "tema": "Resultados empresariales",
    "titulares": 6,
-   "medios": 4,
-   "tono": -0.17,
+   "medios": 3,
+   "tono": 0.0,
    "ejemplos": [
     {
      "titulo": "Portada Resultados de la Busqueda Noticias",
@@ -266,19 +266,13 @@
   "itx": {
    "nombre": "Inditex",
    "grupo": "seguimiento",
-   "titulares": 12,
-   "medios": 11,
-   "tono": 0.0,
-   "lectura": "neutro",
+   "titulares": 13,
+   "medios": 12,
+   "tono": -0.08,
+   "lectura": "negativo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
-    {
-     "titulo": "Inditex and Puig stock market year: highs, lows and gains",
-     "medio": "FashionUnited",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNW9tOGZSSWZpbHBwLXVpeXdPTWtxN0NNWklRSGtGUnB0TUhJWGlWNHVMR04zVGNwbU9uVFRoVktrOGc1c1FMdXZMR0ZsdmhzRWlPY2V1LWJMXzU1WWl4UzFUUkxwS0hKLW9pbWN5UzR0YmllbUdxcmlUTEp0MDJZY2tWLVlVVk5KSzJrT3JHMm04SXZfRXA5WjMwOW9MQm9HbHo1dWQ2bV81RFFYS1E?oc=5"
-    },
     {
      "titulo": "Cuándo empiezan las rebajas 2027: los descuentos que llegan en enero a Zara, Mango y el resto de tiendas",
      "medio": "elDiario.es",
@@ -296,19 +290,31 @@
      "medio": "OkDiario",
      "tono": -1.0,
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWG9zdDVRbklhYkphS0JLM0ZSbXhxd1pUeWxLNWtUdEJRdmUzdFhJdlFPYXdpMG9mbmRrTWkwbGtUVEhqOHQwTjJpb2ZUbUxxSm1pRGVtbUtJb2lqbEJqQ2FodE9Rd2VvRHBiSE43cXlhNEJlYWV6WndoX1ZiYllyOHJjZHdXY0gyaGp1MnUxTk84elJ4UUJOc2tIdkVrdlRsdGR0WlRiZXUwSkhUNDV3WWZIQ21QeTAwRlk0MHZINEhCQdIBxwFBVV95cUxQd05ZeEdKdktyNGhlSE9PeDBwNy1kNHZDOVQ4UTdWMGR3T0U5b0ZaMk9PZ3FOMVAtTmRKYTRSVmlVM29wZExUYnRvYmZMSUs0V0t3X0g2cnZMa1FWQko1T1p3cUFOZmNMMjRXMkFoSWdLZ1hwNmZERmhURnZiUXA5bVBkemVsZE9EVzB2QTBQSjZFbERPcXBmal9HTUNwY3dCWS1lcHhHQUpSMGRxLW11LWg0V2sweEJPN1dESUVrd2szZTFpVm1z?oc=5"
+    },
+    {
+     "titulo": "¿Cuándo empiezan las rebajas de enero en 2027?",
+     "medio": "GranadaDigital",
+     "tono": -1.0,
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45d0hka0NVWHcybzZkWHRmREt2dTZKaGt4Y1hrcE9ZbWNXMWxiQ1dlNHNQLXJDWEpfU1pFbHM2dkcwWElQMTZsUERoY2tROWt5RlRpQTlTZ3NjQ3VzOG5yVE5iNXVheE0?oc=5"
     }
    ]
   },
   "v": {
    "nombre": "Visa",
    "grupo": "seguimiento",
-   "titulares": 3,
-   "medios": 3,
+   "titulares": 4,
+   "medios": 4,
    "tono": 0.0,
    "lectura": "neutro",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
+    {
+     "titulo": "VISA INC. (VCL1.SN) insider ownership and holdings",
+     "medio": "Yahoo Finance UK",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MZkg1OEc3THpQZFZZdnVsdnptTnY0OGdBMDFNLWVoWmV4SzlUSTVNWWtLb3cxb1JpUExYVnB6aWNTSUFPdGctcF9mR2hFdmJrS1VENHJLeExYUGJfNFlVd3VYVGEtRUUzQWc?oc=5"
+    },
     {
      "titulo": "Visa Shares Retreat Two Percent on Wall Street Amid Market Pullback",
      "medio": "재경일보",
@@ -316,24 +322,24 @@
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03RUk4UE9UZ0p2VWJURmt3QXM5cTRxcXU4cFlvNVNqV0EzdlJ6YS1uVHV6cFB0eVN3Q3lleF8weV9LcFBxUDRybUstWUJuVVVLLUliU2pEOHktZTNmN0FZUWV3?oc=5"
     },
     {
-     "titulo": "Visa Inc. (V) Stock Forecasts",
-     "medio": "Yahoo! Finance Canada",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkxQTGUtV0RYVjJPTHVJRVJmMFBvcGItaDdmYm02TUxyUDlCQ1NnWHdXOTBCNGNfOHZHY2QtUjA2U1NmMGwwWW0zaGtNZC1tME40TjU2cDZVMVloY25wWUx3ZTJ4M3dpdTNLbnpwTHJxZEZXOXEtaDl3YW1OMWZMUURKMF9zOHptWHVqMU1EcVdkZmc?oc=5"
-    },
-    {
      "titulo": "Visa (NYSE:V) Stock Price Down 1.9% - Here's Why",
      "medio": "MarketBeat",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN0tkc2Y4N05ISGhDQThJWFJZbV9naExZZFhiTnBXWnAyclpLUzk4ME02bFdJU3EzLVZZdEJ4Nl9iNndaVnpkZTMyWG5DSjREZGFwaktRcE8yME04TEY4c1V0NXpLb29Beml6OTN1dDU2UVBaVGhZUUMza3NrNVktLWNucnpER1pUenB2b0w0TW1DSW5hVVVTV0ZyOXc5aEhVbXg0?oc=5"
+    },
+    {
+     "titulo": "Visa hisseleri 2026'da yüzde 25'e yakın yükseldi",
+     "medio": "Borsatek",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQb0o5eXJRUVUwVmlKVzNmQmlRZ1BrU0wxZ002My1PNXFXV2dkWWRLUUZHMjNRQXlpdmtseFdZRU5SbDNvTnAwVDFOZUlhbjkyRy1LWGVZU0hzaG9LaUhZZ1dTNHM4VzF1MW9WTjJrTWRWMHc?oc=5"
     }
    ]
   },
   "ai": {
    "nombre": "Air Liquide",
    "grupo": "vigilancia",
-   "titulares": 3,
-   "medios": 2,
+   "titulares": 4,
+   "medios": 4,
    "tono": 0.0,
    "lectura": "neutro",
    "alarma_confirmada": false,
@@ -346,10 +352,16 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pWXpGV3h5ZW8zdWw2TFhEYjhzZ0tMVVFROHcxV0pOSEFBTXRfLVRVNW15NjJYcmpodHNuRUFhd1llTkxEX1ZIVXRNanRNWERYMlBhMUFsMDhpM0FkbHVQT242S0p4YWY4aVptbg?oc=5"
     },
     {
-     "titulo": "Airbus — Energy company",
-     "medio": "energynews.pro",
+     "titulo": "Notes for editors",
+     "medio": "ESA",
      "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lcjBfTzN0WEY2b2pZNE94M19xSHVkR0kxa1cydmFGVEpURW56d3BlRWJEMWxUS3BRVk9NMDZjY24wSEJudWtqaU1QVjkxUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVVl6cElLNnV4ZUY1eDRBWHg1N0JfaVUxV1BVNHJHRUZWNEFNVDFKM0ZfdDBKaTU1YkxPTU50NV90dDlrYnpBZ19MOGJGZkZkUTh1WXQ4VV91M1U5V1VCdUQ0ZGsyUDV1eDJqZVk2dnJMZTBhU1lkOUJVdTNpRHh5VE1uTlpRaklFQkE?oc=5"
+    },
+    {
+     "titulo": "Stock market indicators: Three companies join Tunindex",
+     "medio": "Nessma TV",
+     "tono": 0.0,
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON1poS3AtZ09vdEVGd3hJU0ZMMEJWMVVmeGdvXzlfcThJY0ZLb3hEd0lldWl0dTZWVmE4SEJEZjRQc2gzUVpNVDJ1bW5NdmJ5d1lJaVZweC1zMFVHVG1lRTQ3SkhzSUd0RGl2cmNNTkFIVnptSjZxbXFEa21RRFR6OFdscFlXaXI3NzdjR3NzZlZBUHgxR2dJNUNwWUtCQWZw0gGmAUFVX3lxTE4tWmNrM0lPendzWTVkYTEzTkswandzYmpEQUpJRkx0Nk9kUW5vWWRScEkxa3VmcVZ4N3Z4eUl5bEZ5X08tdFd6TVUwaVhadWlyeW0wSWVENG1HY2Q4TkdlMFdNdm0weWRlRjRqeGhiN0RoSjRLcmZoYUtaWUt2UFBZbFRmMl9iNVJBeGhYUlRZdEpUaVFBeU1PQTVxejJKTlRMUnRxZVE?oc=5"
     },
     {
      "titulo": "Pertamina — Energy company",
@@ -400,8 +412,8 @@
    "grupo": "vigilancia",
    "titulares": 12,
    "medios": 10,
-   "tono": 0.0,
-   "lectura": "neutro",
+   "tono": 0.08,
+   "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
    "ejemplos": [
@@ -418,16 +430,16 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkhLbTg3SXRLVllhRlR0RU5lalhVczVOS29JZS15dlA2OEwzdS1JcjBRck9CNEJBWENLR3Voc21vSTV6N192RnczMmR0UEVZSzlFNExRYVJUU0VmSFFFSWlwSjdhYU9IQUNNYktqWFlCcXlDTUV5ZHlLUk9ocTNVU09KdmtRZm8?oc=5"
     },
     {
+     "titulo": "Key facts: Norfolk Southern merger under review; agrees to over $165 million; gains freight",
+     "medio": "TradingView",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQWo0S04yMlZ6aTJVSVJ6QVVLa05GR09Uam52WGU0OTFQRnhxTHpoQkhCUDVoa00xZGVfUGQ0ODczdW1YclFFaGViYy1XQ3JPUEV4d1VsVURLVng3TzJlWC0zREJWSzlQZlZBb202SVBpM3R4amhPcWRIQXZsZUdmRUhHS1pNdTI5Z1Zwei1sdjVaTmVXZlR0YVZnUlRmX1RETnBUakRnU0pGZFNEcVpRM0Znbmk0eHR2UE9YYWYwX2NUUGh5Q2E0cXZfa2NYTkVDampqZUxqQjluLTlrUy0tNjRfVQ?oc=5"
+    },
+    {
      "titulo": "Datos clave: Union Pacific fija la publicación de resultados para el 28 de enero; la propuesta de fusión con Norfolk Southern está en revisión",
      "medio": "TradingView",
      "tono": 0.0,
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KRFpENTVhTjVwRWRtYURRVFdTbzBIeU96N0JadjZiVERYQjlNU2ZzczFKdUY3Vnl4Q3g0RERKZXE0SmJ0VTVnV0hSVTlBSWpmLTllYkE3S0NLWE5DWkUwNzJmU1dDbzVQUFRpXw?oc=5"
-    },
-    {
-     "titulo": "Union Pacific will report quarterly results January 28",
-     "medio": "Railway Supply",
-     "tono": 0.0,
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5ZWpqRGZPSnZ4eEVUYTRqTWhHNEd1UEpyWkV6d0FNbWlMcThpdWVudFQ0VWdSS2hPVVlKU3VWQ3JqNXktWVR0Sm1TV2tPN05oRjVNUmgyRng3VTNLTjFVUVlCOG93U2xxX3c?oc=5"
     }
    ]
   },
@@ -435,7 +447,7 @@
    "nombre": "Novo Nordisk",
    "grupo": "vigilancia",
    "titulares": 19,
-   "medios": 13,
+   "medios": 14,
    "tono": 0.19,
    "lectura": "positivo",
    "alarma_confirmada": false,
@@ -470,8 +482,8 @@
   "tte": {
    "nombre": "TotalEnergies",
    "grupo": "vigilancia",
-   "titulares": 40,
-   "medios": 32,
+   "titulares": 42,
+   "medios": 34,
    "tono": 0.1,
    "lectura": "aviso de un solo medio: comprobar",
    "alarma_confirmada": false,
@@ -479,7 +491,7 @@
     {
      "titulo": "'Climaticide' lawsuit against TotalEnergies ruled inadmissible",
      "medio": "AFP.com",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUNzJRMFJxMWxyeUNXRGZHVlA4bDJsMGNQNURKMTJka1BvMUZGVm0xSTF3YWI3WnFVVHg4SzRPSlFPdWJobmduZ3JRWQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IeGZsaGgyUm40aHBQVWxjZlFXZlg0YThaWDdxTW10TzR2ZWZXQ0dxRHBKbjY4Sy1ZWDVhOHpQcTJKd2haWGhORHZiVQ?oc=5",
      "fecha": null,
      "motivo": [
       "lawsuit"
@@ -494,16 +506,16 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRGdGMml3NDZoaGZyS1M0MlZKMDhIRDBIOEJxQ01tX2VHM3FQYzMxeE9XNE5QNEtlc0UxTTU1S0ZXbi1wMUNNNldrOVVqb1BQeXNpeGs5Nm5tcDUtaVJ6UjR2ejVPT0gtT21OU3ZENnZvRHBXQkFqdk1ZeHhZaWNqb1NGWGRMVDBnZlliaFN3akxwZw?oc=5"
     },
     {
+     "titulo": "'Climaticide' lawsuit against TotalEnergies ruled inadmissible",
+     "medio": "AFP.com",
+     "tono": -1.0,
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IeGZsaGgyUm40aHBQVWxjZlFXZlg0YThaWDdxTW10TzR2ZWZXQ0dxRHBKbjY4Sy1ZWDVhOHpQcTJKd2haWGhORHZiVQ?oc=5"
+    },
+    {
      "titulo": "TotalEnergies Signs US$166 Million Adani Deal After Freezing New Investments",
      "medio": "the deep dive",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOUY4NjR1b2tVOUJJUE1fYzlQdnM0SjdFSVV1WUJJVU92UmJQWVdyd094MWhORWItamdPbzRNTEZJYXVteHR1OWR6UEtTTEpKSmFiSUIwTTB6bkREbnViRC1COFlVdDhTYjVUT0diUzMySkZvV2NIWDZyUElWTGk4UzRidEpNZUFnaEt6ZGtkV2VmZlQzb2xIV2E5dzlob29w?oc=5"
-    },
-    {
-     "titulo": "'Climaticide' lawsuit against TotalEnergies ruled inadmissible",
-     "medio": "AFP.com",
-     "tono": -1.0,
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUNzJRMFJxMWxyeUNXRGZHVlA4bDJsMGNQNURKMTJka1BvMUZGVm0xSTF3YWI3WnFVVHg4SzRPSlFPdWJobmduZ3JRWQ?oc=5"
     },
     {
      "titulo": "TotalEnergies to invest Rs 1,550 crore more in Adani Green JV, extends deal to 2031",
@@ -516,9 +528,9 @@
   "lly": {
    "nombre": "Eli Lilly",
    "grupo": "vigilancia",
-   "titulares": 24,
-   "medios": 18,
-   "tono": 0.17,
+   "titulares": 21,
+   "medios": 15,
+   "tono": 0.14,
    "lectura": "positivo",
    "alarma_confirmada": false,
    "alarmas": [],
@@ -528,12 +540,6 @@
      "medio": "TradingView",
      "tono": 1.0,
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82N0hTelp3cTl6LVUxTXFrdk1uckh1TmhBM25GM2dSVkg3VjB3Q0wtTGQ1ZDdwUHlrY1RfT2UzUDFCNWlPQUtUdHFJRkRZdnZ5b3VDRUswRUNYYVVQZXNVSGpMcG1XU1RsUDR6RDJR?oc=5"
-    },
-    {
-     "titulo": "Holdings de HARVEST ELI LILLY ENHANCED HIGH (LLHE.NE)",
-     "medio": "Yahoo",
-     "tono": 1.0,
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kZXhwdXFfcWtfM21pcmFSazJONW9BTGN4OWR3clBYSG85WTkzWFhZQk9MRllsWHJmeHZTRm80VnJwMGh1VzFYY3A5d2UtMW5lQkg1bElqMHlwRG53TnNzRnJR?oc=5"
     },
     {
      "titulo": "Does Eli Lilly (LLY) New Obesity Savings Push Change The Growth Story?",
@@ -546,6 +552,12 @@
      "medio": "Pluang",
      "tono": -1.0,
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1l0SlhsTkg5Rkg1MHVMUjM2X1NoV0Z0QVhxMGJTSlhTVjRiWEtaMmZaUW5KVENhaXo3dHFOaW5Sc2syZ29TSUxKZmpWLWhVbS0yS2ZWSkdDWmM4cElPZnBRVUtkSnVWNHozM3VQSDUxUjVVVzZSRDBkeTJPUTh3dnhoZHJBcUV2V3c?oc=5"
+    },
+    {
+     "titulo": "Two Drugmakers, Two Dividend Hikes: 15% at Lilly, 55 Straight Years at Abbott",
+     "medio": "NAI500",
+     "tono": 1.0,
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUGdEcDhsRUhxU3lvMk83Y21xYTFGRkY3a0pNQUF3dXFteDlCMm9KLXFBVDM0MVc0SHdWNHhxQ2tIVFYzMlhaTVV0VjZNeXdSRTd6Sl9jcmYtbW5uMUNsV1JlZmw5TU9yNzBiOERYcnJnTktTaHlnYi10RDNCdldla3EyUnQzNlUxWTNOaFJQWmlBenRJampaRTNGdjRSTVJJbGM1b21yNlNMQQ?oc=5"
     }
    ]
   }
@@ -615,13 +627,27 @@
     "Business Upturn",
     "ET EnergyWorld",
     "GuruFocus",
-    "Urban Acres"
+    "Multibagg AI"
    ],
    "n_medios": 4,
    "tono": 0.0,
    "alarma": false,
    "importancia": 14,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdHk0ZzNDdGtsTGVGNkxpdjZuVVZJUUFoelYxNlZJY0VxUk9uaEo3Z2F5a1JyX0RjTk5xMGJuSms1S053Z3AxLWJ4YlJ3NWpKazVCQzA0RG51RjJaaTc0aGpSZTlkZHNuNzFxSmd0ck1jLThpcEtHeFI3ZTNhQmtHa1luVXdqaXN4MmFSTlE2eUlWRGdvQy1V?oc=5"
+  },
+  {
+   "titulo": "Adani Green Energy signs a binding joint venture term sheet with TotalEnergies, which will invest 15.50 billion rupees in the ARE64L joint venture",
+   "medios": [
+    "Business Upturn",
+    "Dailyhunt",
+    "marketscreener.com",
+    "scanx.trade"
+   ],
+   "n_medios": 4,
+   "tono": 0.0,
+   "alarma": false,
+   "importancia": 14,
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLVJKSzRiSGlseW52OEtjM0hacHhGSTRqM0txMDdSUGpPTk1IVmZpZEpiVHpkZkNvY015TkZSNTh1R1l2NlRUWTBkOGlNRHlaWFB2OWFHUGp1SG5pNnFkdEZreElWVTFCY3lxalNoeXpEZktoaHRkS0dFMmw4SUFtcEZBanhSMHBtaGRWVVhuZE41ZkRtWWNPUFA2d3E3RHBVTFFabFdyS0JKR3UzTkR3UHl2UEtnSXAtRFZKWWV1SlR5MmcyT3AtYlJoRUYyMzhmcThZWU9VLWZmcGtRTkk2ZlZPYUNVdlU?oc=5"
   },
   {
    "titulo": "Fallece el expresidente de la CNMV Julio Segura",
@@ -638,6 +664,20 @@
    "url": "https://www.expansion.com/mercados/2027/01/01/fallece-expresidente-cnmv-julio-segura.html"
   },
   {
+   "titulo": "Bolsa Mexicana de Valores: las 23 acciones ganadoras del IPC en 2026",
+   "medios": [
+    "Amexi",
+    "EL CEO",
+    "El Informador",
+    "Infobae"
+   ],
+   "n_medios": 4,
+   "tono": 0.75,
+   "alarma": false,
+   "importancia": 12,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHNBZ1NQOGRxR2EzWmF6ZS15VzRzam1qZVkyT3VVYVc5M0hVTVdHNEYyRXRXZnVCcWJFU1B5cjNVUklKNkp6LVQ4ZWpmOXBTNkdjMC0wYkxYQ2dJQ045ZndUb2d6ZDZ5LVlIMkVEUmJiNkUtSzZHZEJ6dW9zdHQ1N3RIWUFEcy0yRG0yYWF0Nml6a3JNMlh6azJ3MA?oc=5"
+  },
+  {
    "titulo": "Cuándo empiezan las rebajas 2027: los descuentos que llegan en enero a Zara, Mango y el resto de tiendas",
    "medios": [
     "GranadaDigital",
@@ -651,30 +691,17 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSGhkTHlGckp5a0dnLTZpOThmMzJ5UzZQdzRmOTB3TWZLaktzSkVNWVJBZmpNZkVoNE5XN0xjUVl0c2JSTkJjTXdYN1Mxb2NmUmlfU1haWUo1aVdaRlhiVGl0RkFGdEY2eGM5eVZtbmFaV1VHRHJRc1gtRVN2YVRZcFlEVXAtbEJDcFVVZndoZ3hheE9yNEY4QlIyZjkyVVUtZzFZZElDbVlZQ1JpRHhaU0lzWWxxQnJ2XzM1OFk3ZHHSAcYBQVVfeXFMT2ZtR1VLaGtLdmJiNFkzaEZubHNRUnhWaXRvRXNubmktbXBjM3BMQzBlS29CbzVESjVTWDMwU1dSZnZNYVcyMHJUWXdHWGVkQTViSXhjNTRPekJzVGlpSVQ5U0RsbzJDSk9YVWFmQ3M3dzhtb01IREtRRFdtQlVvc3MzYmZnZjRuLS1wMDFuamdtSkJoaHA0OU81Ujd1Q28ySzllZXFSVmJ5Z2t6MlJ6X1R6WEJzSkJueFBRbnZXcE1FcVh5djJ3?oc=5"
   },
   {
-   "titulo": "TotalEnergies Signs US$166 Million Adani Deal After Freezing New Investments",
+   "titulo": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney",
    "medios": [
-    "Dalal Street Investment Journal",
-    "Multibagg AI",
-    "the deep dive"
+    "BBC Economía",
+    "Bloomberg (vía Google)",
+    "The Guardian Economía"
    ],
    "n_medios": 3,
-   "tono": 0.67,
+   "tono": -0.55,
    "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOUY4NjR1b2tVOUJJUE1fYzlQdnM0SjdFSVV1WUJJVU92UmJQWVdyd094MWhORWItamdPbzRNTEZJYXVteHR1OWR6UEtTTEpKSmFiSUIwTTB6bkREbnViRC1COFlVdDhTYjVUT0diUzMySkZvV2NIWDZyUElWTGk4UzRidEpNZUFnaEt6ZGtkV2VmZlQzb2xIV2E5dzlob29w?oc=5"
-  },
-  {
-   "titulo": "Adani Green Energy signs a binding joint venture term sheet with TotalEnergies, which will invest 15.50 billion rupees in the ARE64L joint venture",
-   "medios": [
-    "Business Upturn",
-    "marketscreener.com",
-    "scanx.trade"
-   ],
-   "n_medios": 3,
-   "tono": 0.0,
-   "alarma": false,
-   "importancia": 11,
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLVJKSzRiSGlseW52OEtjM0hacHhGSTRqM0txMDdSUGpPTk1IVmZpZEpiVHpkZkNvY015TkZSNTh1R1l2NlRUWTBkOGlNRHlaWFB2OWFHUGp1SG5pNnFkdEZreElWVTFCY3lxalNoeXpEZktoaHRkS0dFMmw4SUFtcEZBanhSMHBtaGRWVVhuZE41ZkRtWWNPUFA2d3E3RHBVTFFabFdyS0JKR3UzTkR3UHl2UEtnSXAtRFZKWWV1SlR5MmcyT3AtYlJoRUYyMzhmcThZWU9VLWZmcGtRTkk2ZlZPYUNVdlU?oc=5"
+   "importancia": 9,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5"
   },
   {
    "titulo": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
@@ -690,23 +717,22 @@
    "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708"
   },
   {
-   "titulo": "Bolsa Mexicana de Valores: las 23 acciones ganadoras del IPC en 2026",
+   "titulo": "Eli Lilly offers new self-paying Zepbound patie...",
    "medios": [
-    "Amexi",
-    "EL CEO",
-    "Infobae"
+    "AD HOC NEWS",
+    "Pluang"
    ],
-   "n_medios": 3,
-   "tono": 0.67,
+   "n_medios": 2,
+   "tono": 0.0,
    "alarma": false,
    "importancia": 9,
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHNBZ1NQOGRxR2EzWmF6ZS15VzRzam1qZVkyT3VVYVc5M0hVTVdHNEYyRXRXZnVCcWJFU1B5cjNVUklKNkp6LVQ4ZWpmOXBTNkdjMC0wYkxYQ2dJQ045ZndUb2d6ZDZ5LVlIMkVEUmJiNkUtSzZHZEJ6dW9zdHQ1N3RIWUFEcy0yRG0yYWF0Nml6a3JNMlh6azJ3MA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWW1odThvWDBtWTF3YVNFR3NJYUtOWUtvY19MZWpaR3ZudHFFVjhXblVVa1locERoazNuR0hUcFotSUk4M1lsaFVVb0RNd2FUdF8tQTZ0OWpEbnpPMFFNRHlWM3JqYkdXbUlBTzVvaERxVVdoNDdQUU1HcEdHRzk3LXdkMmF0dm5HdS1Z?oc=5"
   },
   {
-   "titulo": "Winter storm batters California, cuts power as flooding threatens",
+   "titulo": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
    "medios": [
-    "PUKmedia",
-    "Reuters (vía Google)"
+    "Reuters (vía Google)",
+    "U.S. News & World Report"
    ],
    "n_medios": 2,
    "tono": -1.0,
@@ -737,18 +763,6 @@
    "alarma": false,
    "importancia": 8,
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcTYwRUw5TTM4OXlxdnVOMkZjWFQ3dEw3ZFNtcE5uX2xmTE5sZVRFX051ZFBOSkNWMXhHUUZ2SHpESHJkZENzdF9ZVGtvSXItallNUVVfUkhSZWp0UWhuMF83SzRPcVhod3BMeXdiVy1LeXp3cnFXZFFwY1RqbVlVZlg1Y0R3ZHNCSkFmRzRtTlhkMk5CZEFVcnI5YjZ5TWRySFhSQnJBQnBwM3NWX2dpR19FNnpRa2Q1MFlmTEcwVjEyWHBmdWVWSXNMbWlvLU1qdEktZVY3d185MkZMOWhZ?oc=5"
-  },
-  {
-   "titulo": "Key facts: ASML's $7 billion DUV order from SK Hynix; U.S. rules threaten China shipments",
-   "medios": [
-    "AD HOC NEWS",
-    "TradingView"
-   ],
-   "n_medios": 2,
-   "tono": -0.5,
-   "alarma": false,
-   "importancia": 8,
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORmFDNHp6QVpXWGtRUjFUZG43NXIyZjdRSEJ0dTNZS1F4dGdsSk5hMV94dENvUEZwQ2Zkdlp0cW5hVWw2TVlfRlV5dWZrZ1AwTE41SWJSbUw3a291Y3RzdXBlQS1UUUtOYzJQa0dJQmNkVXJsTmZmNldtQ3V2bFpOOGYwb2Q0eFVpd1d5SzUxQUVOclhORE45U1lTdWt6clNpSlZhNU9ycWFXNWQzQXFzVTQ1WUxaR0tVYjBQZk41c1V1Ql9qZGtfSGdTSE1ZRHBEcENaQ2FfYUgzOXdwOFJzaA?oc=5"
   }
  ],
  "fuentes": [
@@ -765,7 +779,7 @@
   {
    "nombre": "elEconomista (vía Google)",
    "ok": true,
-   "titulares_24h": 31
+   "titulares_24h": 25
   },
   {
    "nombre": "El Confidencial",
@@ -805,7 +819,7 @@
   {
    "nombre": "Reuters (vía Google)",
    "ok": true,
-   "titulares_24h": 91
+   "titulares_24h": 85
   },
   {
    "nombre": "Bloomberg (vía Google)",
@@ -845,7 +859,7 @@
   {
    "nombre": "Les Echos (vía Google)",
    "ok": true,
-   "titulares_24h": 48
+   "titulares_24h": 46
   },
   {
    "nombre": "BCE (comunicados)",
@@ -860,17 +874,17 @@
   {
    "nombre": "Google Noticias: bolsa",
    "ok": true,
-   "titulares_24h": 62
+   "titulares_24h": 61
   },
   {
    "nombre": "Google News: stock market",
    "ok": true,
-   "titulares_24h": 100
+   "titulares_24h": 99
   },
   {
    "nombre": "Google Noticias: Inditex",
    "ok": true,
-   "titulares_24h": 9
+   "titulares_24h": 10
   },
   {
    "nombre": "Google News: Inditex",
@@ -895,17 +909,17 @@
   {
    "nombre": "Google News: Air Liquide",
    "ok": true,
-   "titulares_24h": 3
+   "titulares_24h": 4
   },
   {
    "nombre": "Google Noticias: ASML",
    "ok": true,
-   "titulares_24h": 15
+   "titulares_24h": 14
   },
   {
    "nombre": "Google News: ASML",
    "ok": true,
-   "titulares_24h": 27
+   "titulares_24h": 29
   },
   {
    "nombre": "Google Noticias: Union Pacific",
@@ -915,7 +929,7 @@
   {
    "nombre": "Google News: Union Pacific",
    "ok": true,
-   "titulares_24h": 23
+   "titulares_24h": 21
   },
   {
    "nombre": "Google Noticias: Novo Nordisk",
@@ -935,17 +949,17 @@
   {
    "nombre": "Google News: TotalEnergies",
    "ok": true,
-   "titulares_24h": 42
+   "titulares_24h": 44
   },
   {
    "nombre": "Google Noticias: Eli Lilly",
    "ok": true,
-   "titulares_24h": 10
+   "titulares_24h": 9
   },
   {
    "nombre": "Google News: Eli Lilly",
    "ok": true,
-   "titulares_24h": 23
+   "titulares_24h": 21
   }
  ],
  "aviso": "Tono automático de titulares (-1 muy negativo, +1 muy positivo) con diccionario financiero. Es un termómetro, no una orden: la interpretación la hace el informe."
