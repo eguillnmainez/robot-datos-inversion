@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-11T11:10+00:00",
+ "generado_utc": "2027-01-02T06:26+00:00",
  "metodo": "Prueba larga de la nota (pedida el 11-dic-2026: 2023-2025 es poco).\nParte A, solo precios (63 empresas, desde 2000 o lo más antiguo de Yahoo, en euros): cada fin de mes se ordena el grupo\npor momentum 12-1 y por tendencia (precio frente a su media de 200 sesiones) y se mira la rentabilidad de los 12 meses\nsiguientes frente a la media del grupo ese mes.\nParte B, cuentas oficiales de la SEC (empresas de EE. UU. del buscador, 10-K desde 2009): calidad (ROE, margen,\ndeuda, F-Score, rentabilidad bruta) y valoración (beneficio/capitalización, EBIT/valor empresa) con las cuentas que se\nconocían el día que se publicaron (fecha de presentación del 10-K), y la rentabilidad de los 12 meses siguientes.\nLímites: el grupo está elegido hoy (empresas que han ido bien: sesgo de supervivencia), así que lo que se mide es si la\nnota ordena bien DENTRO del grupo, no si el grupo bate al índice. Escribe prueba_nota_larga.json.",
  "estudios": [
   {
@@ -63,8 +63,8 @@
      "2021": -9.9,
      "2022": -6.7,
      "2023": 16.5,
-     "2024": 15.2,
-     "2025": 0.6
+     "2024": 15.0,
+     "2025": 1.0
     },
     "que_es": "Momentum 12-1 (Jegadeesh y Titman)"
    },
@@ -72,7 +72,7 @@
     "casos": 18772,
     "desde": 2000,
     "hasta": 2025,
-    "tercio_mejor_pct": 1.1,
+    "tercio_mejor_pct": 1.0,
     "tercio_peor_pct": -0.2,
     "diferencia_pct": 1.1,
     "anos_a_favor": "13 de 26",
@@ -101,20 +101,20 @@
      "2021": -7.7,
      "2022": -2.9,
      "2023": 17.4,
-     "2024": 6.6,
-     "2025": 7.0
+     "2024": 6.5,
+     "2025": 7.1
     },
     "que_es": "Tendencia: precio frente a su media de 200 sesiones"
    }
   },
   "filtro_media200": {
    "sobre_media200": {
-    "casos": 12857,
-    "exceso_12m_pct": 0.41
+    "casos": 12849,
+    "exceso_12m_pct": 0.42
    },
    "bajo_media200": {
-    "casos": 5915,
-    "exceso_12m_pct": -0.89
+    "casos": 5923,
+    "exceso_12m_pct": -0.91
    }
   },
   "empresas": 63,
